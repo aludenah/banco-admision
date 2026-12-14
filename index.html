@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Banco UNI · Exámenes de admisión</title>
-<meta name="description" content="Archivo de acceso libre de exámenes de admisión de la Universidad Nacional de Ingeniería, en las modalidades Ingreso Escolar Nacional (IEN) y admisión ordinaria.">
+<title>Banco de exámenes · UNI y San Marcos</title>
+<meta name="description" content="Exámenes de admisión de la Universidad Nacional de Ingeniería y la Universidad Nacional Mayor de San Marcos. IEN y admisión ordinaria por año y área.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%232750dd'/%3E%3Cpath fill='white' d='M5 8q7 0 12 4v17q-5-4-12-4zm26 0q-7 0-12 4v17q5-4 12-4z'/%3E%3C/svg%3E">
 <script>try { if(localStorage.getItem('banco-tema')==='oscuro') document.documentElement.dataset.theme='dark' } catch {}</script>
 <style>
@@ -135,6 +135,65 @@ footer{color:var(--sub);font-size:13px}
  .choice{padding:17px 12px;gap:11px}.choice small{font-size:13px}
  .choice .symbol{width:45px;height:45px;border-radius:12px}.symbol svg{width:28px;height:28px}
 }
+
+/* Portada y navegación de universidades */
+.brand{font-size:22px;letter-spacing:-.9px}
+#catalog[data-university="sm"],.school.sm,body[data-institution="sm"]{
+ --blue:#992744;--wash:#fff2ee;--sky:#ffe2cc;--outline:#ae4655;--light:#fffaf3;--shade:#ffd3b8;--glass:#ea9c83;--shadow:#d47869;--ghost:#ffebe2;--hover:#fffbf9;--focus:#c94766
+}
+[data-theme=dark] #catalog[data-university="sm"],[data-theme=dark] .school.sm,[data-theme=dark] body[data-institution="sm"]{
+ --blue:#ffa49e;--wash:#382230;--sky:#532933;--outline:#f49e9b;--light:#43293a;--shade:#753748;--glass:#b55d64;--shadow:#d88480;--hover:#362531;--ghost:#532b38;--focus:#ffaaa6
+}
+#catalog[data-university="home"] .hero,#catalog[data-university="saved"] .hero{min-height:0;background:none;margin:clamp(38px,7vh,80px) 0 32px;padding:0}
+#catalog[data-university="home"] .overline,#catalog[data-university="home"] .campus,#catalog[data-university="saved"] .campus{display:none}
+#catalog[data-university="home"] .hero-copy{margin:auto;text-align:center}
+#catalog[data-university="home"] h1{margin-top:0;font-size:clamp(29px,3.6vw,46px)}
+#catalog[data-university="home"] .hero p{font-size:clamp(16px,1.55vw,19px)}
+#universities{gap:26px;max-width:1020px;margin:0 auto 52px;width:100%}
+.school{position:relative;display:flex;flex-direction:column;isolation:isolate;border:1px solid var(--line);border-radius:23px;overflow:hidden;background:var(--paper);transition:transform .18s,border-color .18s,box-shadow .18s}
+.school:hover,.school:focus-visible{transform:translateY(-3px);border-color:var(--outline);box-shadow:0 14px 34px #15305110}
+.school-sky{padding:14px 8px 0;display:flex;align-items:flex-end;justify-content:center;background:linear-gradient(145deg,var(--wash),var(--sky));color:var(--outline);border-bottom:1px solid var(--line)}
+.school-sky svg{width:98%}
+.school.uni .school-sky svg{transform:translateX(-4.5%)}
+.school-copy{position:relative;padding:25px 28px 27px}
+.school h2{font-size:clamp(26px,2.5vw,32px);letter-spacing:-.045em;line-height:1.18}
+.school-copy p{margin-top:5px;font-size:15px;color:var(--sub);line-height:1.35}
+.school .forward{position:absolute;right:24px;top:21px;display:grid;place-items:center;border-radius:50%;width:40px;height:40px;color:var(--blue);background:var(--wash)}
+.school:hover .forward,.school:focus-visible .forward{background:var(--blue);color:var(--paper)}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:19px;color:var(--blue);font-size:13px;font-weight:650}
+.tags span{border-radius:7px;background:var(--wash);padding:5px 11px}
+#catalog[data-university=sm] #results:not(.list){grid-template-columns:repeat(auto-fill,minmax(min(100%,385px),1fr))}
+#catalog[data-university=sm] .overline{line-height:1.5}
+#change{order:-1;margin:23px 0 -14px;z-index:1}
+#change + .tools{margin-top:0}
+#catalog[data-university="sm"] h1{font-size:clamp(27px,3.35vw,43px)}
+@media (min-width:761px) and (max-width:920px){
+ .school-copy{padding:20px}.school .forward{width:32px;height:32px;right:18px;top:15px}.school-copy p{font-size:13px}
+ .brand{font-size:19px}
+ #catalog[data-university="sm"] .hero-copy{width:55%}
+}
+@media(max-width:760px){
+ .brand{font-size:20px}
+ #universities{gap:15px;margin-bottom:29px;max-width:460px}
+ #catalog[data-university="home"] .hero,#catalog[data-university="saved"] .hero{margin:28px 0 23px}
+ #catalog[data-university="home"] h1{font-size:clamp(24px,6.4vw,31px)}
+ .school{border-radius:17px}
+ .school-sky{padding:6px 0 0}.school-sky svg{max-height:119px;width:min(100%,312px)}
+ .school-copy{padding:15px 18px 16px}
+ .school h2{font-size:24px}.school-copy p{font-size:13.25px;margin-top:5px}
+ .school .forward{width:29px;height:29px;right:15px;top:13px}
+ .school .arrow{width:17px;height:17px}
+ .tags{margin-top:10px;font-size:12px}.tags span{padding:3px 9px}
+ #change{margin:13px 0 -7px}
+ #catalog[data-university="sm"] h1{font-size:clamp(23px,6.5vw,33px)}
+ #catalog[data-university="sm"] .overline{padding-inline:10px}
+ .hero-copy{padding-inline:8px}
+}
+@media(max-width:400px){
+ .school .school-copy p{font-size:12.2px}
+ .foot{flex-wrap:wrap;gap:6px 10px;padding-block:14px;font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.school{transition:none}.school:hover,.school:focus-visible{transform:none}}
 </style>
 </head>
 <body>
@@ -142,33 +201,7 @@ footer{color:var(--sub);font-size:13px}
  <symbol id="docs" viewBox="0 0 24 24"><path d="M14 2.8H6a2 2 0 0 0-2 2V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h6M8 9h2"/></symbol>
  <symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.8L5 21z"/></symbol>
  <symbol id="magnify" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
-</svg>
-<header>
- <div class="bar flex wrap">
-  <a class="brand" href="#examenes" aria-label="Banco UNI, inicio">
-   <svg class="mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M5 5q8 0 14 5v22Q13 27 5 27zM35 5q-8 0-14 5v22q6-5 14-5z"/><path d="M1 10h2v20q10 0 16 5v2Q11 33 1 33zM39 10h-2v20q-10 0-16 5v2q8-4 18-4z"/><path d="M25 4v13l3-2 3 1V3z" fill="var(--paper)"/></svg>
-   <span>Banco <b>UNI</b></span>
-  </a>
-  <nav class="flex" aria-label="Secciones">
-   <a class="tab" href="#examenes" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#docs"/></svg>Exámenes</a>
-   <a class="tab" href="#guardados"><svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>Guardados</a>
-  </nav>
-  <button class="square" id="theme" aria-label="Activar modo oscuro">
-   <svg viewBox="0 0 24 24" class="icon moon" aria-hidden="true"><path d="M20.8 14a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg>
-   <svg viewBox="0 0 24 24" class="icon sun" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
-  </button>
- </div>
-</header>
-<main class="wrap">
- <section id="catalog" aria-labelledby="title">
-  <div class="hero">
-   <div class="hero-copy">
-    <div class="overline">Universidad Nacional de Ingeniería</div>
-    <h1 id="title" tabindex="-1">Exámenes de admisión</h1>
-    <p id="subtitle">Selecciona una modalidad</p>
-   </div>
-   <!-- Pabellón central, ilustración vectorial -->
-   <svg class="campus" aria-hidden="true" viewBox="0 0 560 230" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<symbol id="pabellon" viewBox="0 0 560 230" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
     <defs>
      <pattern id="mesh" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke-width=".65"/></pattern>
      <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".35" stop-color="white"/></linearGradient>
@@ -224,9 +257,94 @@ footer{color:var(--sub);font-size:13px}
     <path fill="var(--shade)" d="M36 222h157v8H36m392-8h132v8H428"/>
     <use href="#bush" x="64" y="197"/><use href="#bush" transform="translate(140 204) scale(.72)"/><use href="#bush" x="445" y="197"/><use href="#bush" transform="translate(504 192) scale(1.2)"/>
     <path d="M22 222h176m225 0h137M57 227h503"/>
-   </svg>
+   </symbol>
+<symbol id="casona" viewBox="0 0 560 230" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+ <defs>
+  <g id="patio">
+   <path d="M0 0h49v127H0z" fill="var(--shade)"/>
+   <path d="M7 52V29a17.5 17.5 0 0 1 35 0v23M6 127V92a18.5 18.5 0 0 1 37 0v35" fill="var(--shadow)"/>
+   <path d="M13 52V32a11.5 11.5 0 1 1 23 0v20M12 127V94a12.5 12.5 0 1 1 25 0v33" fill="var(--glass)"/>
+   <path d="M15 97h19v30H15zM15 100h19m-9.5 0v27M5 41h39v11H5z" fill="var(--shade)"/>
+   <path d="M8 42v10m5-10v10m5-10v10m6-10v10m6-10v10m6-10v10m5-10v10"/>
+   <path fill="var(--light)" d="M-4 28h10v26H-4zM-5 26H7v4H-5zM-4 92h10v35H-4zM-5 89H7v4H-5zM-6 119h14v9H-6z"/>
+   <path d="M0 52h49v8H0zM0 0h49v6H0z" fill="var(--light)"/>
+  </g>
+  <g id="ala">
+   <use href="#patio"/><use href="#patio" x="49"/><use href="#patio" x="98"/>
+   <path d="M-8-5h157v5H-8zM-7 51h158v3H-7zM-7 60h158v3H-7zM-7 127h159v4H-7z" fill="var(--light)"/>
+   <path d="M-7-6h154M-6 56h151M-2 133h148"/>
+  </g>
+  <g id="cypress">
+   <path d="M0 0v30" stroke-width="4"/><path d="M-1 6Q-18 4-13-20Q-12-40-1-66Q7-56 11-25Q17 2-1 6Z" fill="var(--glass)"/><path d="M-1 6L0-46M0-5l7-12m-7 2-7-11m7-2 4-8"/>
+  </g>
+ </defs>
+ <g opacity=".66">
+  <path d="M40 0h510v224H40z" stroke="none" fill="url(#mesh)" opacity=".14"/>
+  <circle cx="288" cy="195" r="177" stroke-dasharray="3 5"/><circle cx="288" cy="195" r="165" opacity=".46"/>
+  <path d="M420 55h68q-4-10-18-8c-2-15-26-17-30 0q-15-3-20 8zM58 79h61q-3-8-12-7c-5-14-23-14-31 0q-15-1-18 7z" fill="var(--light)"/>
+  <path d="M125 41h10m-5-5v10m308 23h8m-4-4v8M228 14h10m-5-5v10M92 165h421M124 83V40M473 99V28M366 42q6-2 9 3 3-7 10-6M170 60q6-1 8 4 4-8 11-7"/>
+ </g>
+ <path d="M286 61V9"/><path fill="#dd4b59" stroke="none" d="M287 10c16-6 21 6 36 0v18c-15 6-20-6-36 0z"/><path fill="#fff" stroke="none" d="M299 9l12 2.6v18.5L299 27z"/>
+ <use href="#ala" x="78" y="84"/><use href="#ala" transform="translate(494 84) scale(-1 1)"/>
+ <path d="M221 214V72h18q2-20 27-18l20-13 20 13q25-2 27 18h18v142z" fill="var(--shade)"/>
+ <path d="M217 70h19q5-22 28-19l22-14 22 14q23-3 28 19h19v6h-24q-4-21-25-19l-20-13-20 13q-21-2-25 19h-24z" fill="var(--light)"/>
+ <path d="M244 214V126a42 42 0 0 1 84 0v88" fill="var(--shadow)"/>
+ <path d="M252 214V126a34 34 0 0 1 68 0v88" fill="var(--glass)"/>
+ <path d="M260 214v-81a26 26 0 0 1 52 0v81z" fill="var(--shade)"/>
+ <path d="M260 135h52m-26 0v79m-26-52h52m-52 26h52m-26-53-22-15m22 15v-28m0 28 22-15"/>
+ <path d="M226 94h14v120h-14zm106 0h14v120h-14zM222 87h22v8h-22zm106 0h22v8h-22zM222 195h21v20h-21zm107 0h21v20h-21zM217 214h138v5H217zM210 219h152v5H210zM203 224h166v5H203z" fill="var(--light)"/>
+ <circle cx="286" cy="66" r="11" fill="var(--light)"/><path d="M282 60h8v7l-4 4-4-4zm4 1v9m-4-6h8"/>
+ <use href="#cypress" transform="translate(115 189) scale(1.3)"/><use href="#cypress" transform="translate(456 189) scale(1.3)"/>
+ <path d="M25 223h178m166 0h178M77 229h420"/>
+ <use href="#bush" x="57" y="199"/><use href="#bush" x="115" y="199"/><use href="#bush" x="400" y="199"/><use href="#bush" x="459" y="199"/>
+</symbol>
+</svg>
+<header>
+ <div class="bar flex wrap">
+  <a class="brand" href="#examenes" aria-label="Banco de exámenes, inicio">
+   <svg class="mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M5 5q8 0 14 5v22Q13 27 5 27zM35 5q-8 0-14 5v22q6-5 14-5z"/><path d="M1 10h2v20q10 0 16 5v2Q11 33 1 33zM39 10h-2v20q-10 0-16 5v2q8-4 18-4z"/><path d="M25 4v13l3-2 3 1V3z" fill="var(--paper)"/></svg>
+   <span>Banco de <b>exámenes</b></span>
+  </a>
+  <nav class="flex" aria-label="Secciones">
+   <a class="tab" href="#examenes" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#docs"/></svg>Exámenes</a>
+   <a class="tab" href="#guardados"><svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>Guardados</a>
+  </nav>
+  <button class="square" id="theme" aria-label="Activar modo oscuro">
+   <svg viewBox="0 0 24 24" class="icon moon" aria-hidden="true"><path d="M20.8 14a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg>
+   <svg viewBox="0 0 24 24" class="icon sun" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+  </button>
+ </div>
+</header>
+<main class="wrap">
+ <section data-university="home" id="catalog" aria-labelledby="title">
+  <a class="link" id="change" href="#examenes" hidden>← Cambiar universidad</a>
+  <div class="hero">
+   <div class="hero-copy">
+    <div class="overline">Universidad Nacional de Ingeniería</div>
+    <h1 id="title" tabindex="-1">Exámenes de admisión</h1>
+    <p id="subtitle">Selecciona una universidad</p>
+   </div>
+   <svg class="campus" viewBox="0 0 560 230" aria-hidden="true"><use id="building" href="#pabellon"/></svg>
   </div>
-  <div class="choices" id="modalities" role="group" aria-label="Modalidades de admisión">
+  <div class="choices" id="universities" role="group" aria-label="Universidades">
+   <a class="school uni" href="#uni">
+    <div class="school-sky"><svg viewBox="0 0 560 230" aria-hidden="true"><use href="#pabellon"/></svg></div>
+    <div class="school-copy">
+     <h2>UNI</h2><p>Universidad Nacional de Ingeniería</p>
+     <span class="forward" aria-hidden="true"><svg class="icon arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span>
+     <div class="tags"><span>IEN</span><span>Ordinarios</span></div>
+    </div>
+   </a>
+   <a class="school sm" href="#san-marcos">
+    <div class="school-sky"><svg viewBox="0 0 560 230" aria-hidden="true"><use href="#casona"/></svg></div>
+    <div class="school-copy">
+     <h2>San Marcos</h2><p>Universidad Nacional Mayor de San Marcos</p>
+     <span class="forward" aria-hidden="true"><svg class="icon arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span>
+     <div class="tags"><span>Ordinarios</span></div>
+    </div>
+   </a>
+  </div>
+  <div hidden class="choices" id="modalities" role="group" aria-label="Modalidades de admisión">
    <a href="#ien" class="choice">
     <span class="symbol">
      <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 12 16 5l14 7-14 7z" fill="var(--shade)"/><path d="M7 14.5v8q9 7 18 0v-8M29.5 12v9m-1.5 3 1.5-3 1.5 3"/><path d="m16 12 7 3.5"/></svg>
@@ -238,11 +356,10 @@ footer{color:var(--sub);font-size:13px}
     <span class="symbol">
      <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 10 16 3l13 7v2H3z" fill="var(--shade)"/><circle cx="16" cy="8.4" r="1.15"/><path d="M6 12v12m4-12v12m4-12v12m4-12v12m4-12v12m4-12v12M4 24h24v3H4zM2 29h28"/></svg>
     </span>
-    <span><strong>Ordinario</strong><small>Admisión ordinaria</small></span>
+    <span><strong>Ordinarios</strong><small>Admisión ordinaria</small></span>
     <svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
    </a>
   </div>
-  <a class="link" id="change" href="#examenes" hidden>← Cambiar modalidad</a>
   <div class="tools" hidden role="group" aria-label="Controles del archivo">
    <div class="search">
     <svg class="icon" aria-hidden="true"><use href="#magnify"/></svg>
@@ -284,7 +401,7 @@ footer{color:var(--sub);font-size:13px}
  </section>
 </main>
 <footer><div class="wrap flex foot">
- <span>Banco UNI · Proyecto independiente</span>
+ <span>Banco de exámenes · Proyecto independiente</span>
  <span class="footnote"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8-1M12 15v2"/></svg>Acceso libre</span>
 </div></footer>
 <script>
@@ -313,6 +430,7 @@ const escolares = [
   {id:'2027', anio:2027, titulo:'IEN 2027', total:60, url:'ien/2027/'}
 ];
 const examenes = [
+  {id:'unmsm-1990', modalidad:'unmsm', anio:1990, titulo:'San Marcos 1990', desc:'Índice · 140 preguntas · PDF externo', total:140, url:'san-marcos/1990/' },
   ...escolares.map(exam => ({...exam, modalidad:'ien'})),
   {id:'ordinario-1980', modalidad:'ordinario', anio:1980, titulo:'Ordinario 1980', total:120, url:'ordinario/1980/'},
   ...[{"id":"ordinario-1981","anio":1981,"modalidad":"ordinario","titulo":"Ordinario 1981","desc":"4 pruebas · 160 preguntas","total":160,"url":"ordinario/1981/","rank":1},{"id":"ordinario-1982","anio":1982,"modalidad":"ordinario","titulo":"Ordinario 1982","desc":"Examen parcial · 109 preguntas","total":109,"url":"ordinario/1982/","rank":2},{"id":"ordinario-1983-1","anio":1983,"modalidad":"ordinario","titulo":"Ordinario 1983-I","desc":"2 pruebas · 100 preguntas","total":100,"url":"ordinario/1983-1/","rank":3},{"id":"ordinario-1983-2","anio":1983,"modalidad":"ordinario","titulo":"Ordinario 1983-II","desc":"2 pruebas · 100 preguntas","total":100,"url":"ordinario/1983-2/","rank":4},{"id":"ordinario-1984-1","anio":1984,"modalidad":"ordinario","titulo":"Ordinario 1984-I","desc":"2 pruebas · 100 preguntas","total":100,"url":"ordinario/1984-1/","rank":5},{"id":"ordinario-1984-2","anio":1984,"modalidad":"ordinario","titulo":"Ordinario 1984-II","desc":"2 pruebas · 100 preguntas","total":100,"url":"ordinario/1984-2/","rank":6},{"id":"ordinario-1985-1","anio":1985,"modalidad":"ordinario","titulo":"Ordinario 1985-I","desc":"3 pruebas · 140 preguntas","total":140,"url":"ordinario/1985-1/","rank":7},{"id":"ordinario-1985-2","anio":1985,"modalidad":"ordinario","titulo":"Ordinario 1985-II","desc":"3 pruebas · 135 preguntas","total":135,"url":"ordinario/1985-2/","rank":8},{"id":"ordinario-1986","anio":1986,"modalidad":"ordinario","titulo":"Ordinario 1986","desc":"3 pruebas · 135 preguntas","total":135,"url":"ordinario/1986/","rank":9},{"id":"ordinario-1987","anio":1987,"modalidad":"ordinario","titulo":"Ordinario 1987","desc":"3 pruebas · 135 preguntas","total":135,"url":"ordinario/1987/","rank":10},{"id":"ordinario-1988","anio":1988,"modalidad":"ordinario","titulo":"Ordinario 1988","desc":"3 pruebas · 135 preguntas","total":135,"url":"ordinario/1988/","rank":11},{"id":"ordinario-1989","anio":1989,"modalidad":"ordinario","titulo":"Ordinario 1989","desc":"3 pruebas · 135 preguntas","total":135,"url":"ordinario/1989/","rank":12},{"id":"ordinario-1990","anio":1990,"modalidad":"ordinario","titulo":"Ordinario 1990","desc":"3 pruebas · 135 preguntas","total":135,"url":"ordinario/1990/","rank":13},{"id":"ordinario-1991","anio":1991,"modalidad":"ordinario","titulo":"Ordinario 1991","desc":"3 pruebas · 140 preguntas","total":140,"url":"ordinario/1991/","rank":14},{"id":"ordinario-1992","anio":1992,"modalidad":"ordinario","titulo":"Ordinario 1992","desc":"Selección parcial · 6 preguntas","total":6,"url":"ordinario/1992/","rank":15},{"id":"ordinario-1993-1","anio":1993,"modalidad":"ordinario","titulo":"Ordinario 1993-I","desc":"Selección parcial · 5 preguntas","total":5,"url":"ordinario/1993-1/","rank":16},{"id":"ordinario-1993-2","anio":1993,"modalidad":"ordinario","titulo":"Ordinario 1993-II","desc":"Examen parcial · 106 preguntas","total":106,"url":"ordinario/1993-2/","rank":17},{"id":"ordinario-1994-1","anio":1994,"modalidad":"ordinario","titulo":"Ordinario 1994-I","desc":"Selección parcial · 3 preguntas","total":3,"url":"ordinario/1994-1/","rank":18},{"id":"ordinario-1994-2","anio":1994,"modalidad":"ordinario","titulo":"Ordinario 1994-II","desc":"Selección parcial · 4 preguntas","total":4,"url":"ordinario/1994-2/","rank":19},{"id":"ordinario-1995-1","anio":1995,"modalidad":"ordinario","titulo":"Ordinario 1995-I","desc":"3 pruebas · 150 preguntas","total":150,"url":"ordinario/1995-1/","rank":20},{"id":"ordinario-1995-2","anio":1995,"modalidad":"ordinario","titulo":"Ordinario 1995-II","desc":"Selección parcial · 8 preguntas","total":8,"url":"ordinario/1995-2/","rank":21},{"id":"ordinario-1996-1","anio":1996,"modalidad":"ordinario","titulo":"Ordinario 1996-I","desc":"Selección parcial · 7 preguntas","total":7,"url":"ordinario/1996-1/","rank":22},{"id":"ordinario-1996-2","anio":1996,"modalidad":"ordinario","titulo":"Ordinario 1996-II","desc":"Selección parcial · 10 preguntas","total":10,"url":"ordinario/1996-2/","rank":23},{"id":"ordinario-1997-1","anio":1997,"modalidad":"ordinario","titulo":"Ordinario 1997-I","desc":"Selección parcial · 6 preguntas","total":6,"url":"ordinario/1997-1/","rank":24},{"id":"ordinario-1997-2","anio":1997,"modalidad":"ordinario","titulo":"Ordinario 1997-II","desc":"Selección parcial · 9 preguntas","total":9,"url":"ordinario/1997-2/","rank":25},{"id":"ordinario-1998-1","anio":1998,"modalidad":"ordinario","titulo":"Ordinario 1998-I","desc":"Selección parcial · 7 preguntas","total":7,"url":"ordinario/1998-1/","rank":26},{"id":"ordinario-1998-2","anio":1998,"modalidad":"ordinario","titulo":"Ordinario 1998-II","desc":"Selección parcial · 7 preguntas","total":7,"url":"ordinario/1998-2/","rank":27},{"id":"ordinario-1999-1","anio":1999,"modalidad":"ordinario","titulo":"Ordinario 1999-I","desc":"Selección parcial · 4 preguntas","total":4,"url":"ordinario/1999-1/","rank":28},{"id":"ordinario-1999-2","anio":1999,"modalidad":"ordinario","titulo":"Ordinario 1999-II","desc":"Selección parcial · 6 preguntas","total":6,"url":"ordinario/1999-2/","rank":29},{"id":"ordinario-2000-1","anio":2000,"modalidad":"ordinario","titulo":"Ordinario 2000-I","desc":"Selección parcial · 8 preguntas","total":8,"url":"ordinario/2000-1/","rank":30},{"id":"ordinario-2000-2","anio":2000,"modalidad":"ordinario","titulo":"Ordinario 2000-II","desc":"Selección parcial · 13 preguntas","total":13,"url":"ordinario/2000-2/","rank":31},{"id":"ordinario-2001-1","anio":2001,"modalidad":"ordinario","titulo":"Ordinario 2001-I","desc":"3 pruebas · 160 preguntas","total":160,"url":"ordinario/2001-1/","rank":32},{"id":"ordinario-2001-2","anio":2001,"modalidad":"ordinario","titulo":"Ordinario 2001-II","desc":"3 pruebas · 160 preguntas","total":160,"url":"ordinario/2001-2/","rank":33},{"id":"ordinario-2002-1","anio":2002,"modalidad":"ordinario","titulo":"Ordinario 2002-I","desc":"3 pruebas · 160 preguntas","total":160,"url":"ordinario/2002-1/","rank":34},{"id":"ordinario-2002-2","anio":2002,"modalidad":"ordinario","titulo":"Ordinario 2002-II","desc":"3 pruebas · 160 preguntas","total":160,"url":"ordinario/2002-2/","rank":35},{"id":"ordinario-2003-1","anio":2003,"modalidad":"ordinario","titulo":"Ordinario 2003-I","desc":"3 pruebas · 160 preguntas","total":160,"url":"ordinario/2003-1/","rank":36},{"id":"ordinario-2003-2","anio":2003,"modalidad":"ordinario","titulo":"Ordinario 2003-II","desc":"3 pruebas · 160 preguntas","total":160,"url":"ordinario/2003-2/","rank":37},{"id":"ordinario-2004-1","anio":2004,"modalidad":"ordinario","titulo":"Ordinario 2004-I","desc":"3 pruebas · 160 preguntas","total":160,"url":"ordinario/2004-1/","rank":38},{"id":"ordinario-2004-2","anio":2004,"modalidad":"ordinario","titulo":"Ordinario 2004-II","desc":"3 pruebas · 160 preguntas","total":160,"url":"ordinario/2004-2/","rank":39},{"id":"ordinario-2005-1","anio":2005,"modalidad":"ordinario","titulo":"Ordinario 2005-I","desc":"3 pruebas · 160 preguntas","total":160,"url":"ordinario/2005-1/","rank":40},{"id":"ordinario-2005-2","anio":2005,"modalidad":"ordinario","titulo":"Ordinario 2005-II","desc":"3 pruebas · 160 preguntas","total":160,"url":"ordinario/2005-2/","rank":41},{"id":"ordinario-2006-1","anio":2006,"modalidad":"ordinario","titulo":"Ordinario 2006-I","desc":"3 pruebas · 160 preguntas","total":160,"url":"ordinario/2006-1/","rank":42},{"id":"ordinario-2006-2","anio":2006,"modalidad":"ordinario","titulo":"Ordinario 2006-II","desc":"3 pruebas · 160 preguntas","total":160,"url":"ordinario/2006-2/","rank":43},{"id":"ordinario-2007-1","anio":2007,"modalidad":"ordinario","titulo":"Ordinario 2007-I","desc":"3 pruebas · 160 preguntas","total":160,"url":"ordinario/2007-1/","rank":44},{"id":"ordinario-2007-2","anio":2007,"modalidad":"ordinario","titulo":"Ordinario 2007-II","desc":"3 pruebas · 160 preguntas","total":160,"url":"ordinario/2007-2/","rank":45},{"id":"ordinario-2008-1","anio":2008,"modalidad":"ordinario","titulo":"Ordinario 2008-I","desc":"3 pruebas · 160 preguntas","total":160,"url":"ordinario/2008-1/","rank":46},{"id":"ordinario-2008-2","anio":2008,"modalidad":"ordinario","titulo":"Ordinario 2008-II","desc":"3 pruebas · 160 preguntas","total":160,"url":"ordinario/2008-2/","rank":47},{"id":"ordinario-2009-1","anio":2009,"modalidad":"ordinario","titulo":"Ordinario 2009-I","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2009-1/","rank":48},{"id":"ordinario-2009-2","anio":2009,"modalidad":"ordinario","titulo":"Ordinario 2009-II","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2009-2/","rank":49},{"id":"ordinario-2010-1","anio":2010,"modalidad":"ordinario","titulo":"Ordinario 2010-I","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2010-1/","rank":50},{"id":"ordinario-2010-2","anio":2010,"modalidad":"ordinario","titulo":"Ordinario 2010-II","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2010-2/","rank":51},{"id":"ordinario-2011-1","anio":2011,"modalidad":"ordinario","titulo":"Ordinario 2011-I","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2011-1/","rank":52},{"id":"ordinario-2011-2","anio":2011,"modalidad":"ordinario","titulo":"Ordinario 2011-II","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2011-2/","rank":53},{"id":"ordinario-2012-1","anio":2012,"modalidad":"ordinario","titulo":"Ordinario 2012-I","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2012-1/","rank":54},{"id":"ordinario-2012-2","anio":2012,"modalidad":"ordinario","titulo":"Ordinario 2012-II","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2012-2/","rank":55},{"id":"ordinario-2013-1","anio":2013,"modalidad":"ordinario","titulo":"Ordinario 2013-I","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2013-1/","rank":56},{"id":"ordinario-2013-2","anio":2013,"modalidad":"ordinario","titulo":"Ordinario 2013-II","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2013-2/","rank":57},{"id":"ordinario-2014-1","anio":2014,"modalidad":"ordinario","titulo":"Ordinario 2014-I","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2014-1/","rank":58},{"id":"ordinario-2014-2","anio":2014,"modalidad":"ordinario","titulo":"Ordinario 2014-II","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2014-2/","rank":59},{"id":"ordinario-2015-1","anio":2015,"modalidad":"ordinario","titulo":"Ordinario 2015-I","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2015-1/","rank":60},{"id":"ordinario-2015-2","anio":2015,"modalidad":"ordinario","titulo":"Ordinario 2015-II","desc":"3 pruebas · 159 preguntas","total":159,"url":"ordinario/2015-2/","rank":61},{"id":"ordinario-2016-1","anio":2016,"modalidad":"ordinario","titulo":"Ordinario 2016-I","desc":"3 pruebas · 169 preguntas","total":169,"url":"ordinario/2016-1/","rank":62},{"id":"ordinario-2016-2","anio":2016,"modalidad":"ordinario","titulo":"Ordinario 2016-II","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2016-2/","rank":63},{"id":"ordinario-2017-1","anio":2017,"modalidad":"ordinario","titulo":"Ordinario 2017-I","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2017-1/","rank":64},{"id":"ordinario-2017-2","anio":2017,"modalidad":"ordinario","titulo":"Ordinario 2017-II","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2017-2/","rank":65},{"id":"ordinario-2018-1","anio":2018,"modalidad":"ordinario","titulo":"Ordinario 2018-I","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2018-1/","rank":66},{"id":"ordinario-2018-2","anio":2018,"modalidad":"ordinario","titulo":"Ordinario 2018-II","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2018-2/","rank":67},{"id":"ordinario-2019-1","anio":2019,"modalidad":"ordinario","titulo":"Ordinario 2019-I","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2019-1/","rank":68},{"id":"ordinario-2019-2","anio":2019,"modalidad":"ordinario","titulo":"Ordinario 2019-II","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2019-2/","rank":69},{"id":"ordinario-2020-1","anio":2020,"modalidad":"ordinario","titulo":"Ordinario 2020-I","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2020-1/","rank":70},{"id":"ordinario-2020-2","anio":2020,"modalidad":"ordinario","titulo":"Ordinario 2020-II","nota":"Convocatoria cancelada","url":"ordinario/2020-2/","rank":71},{"id":"ordinario-2021-1","anio":2021,"modalidad":"ordinario","titulo":"Ordinario 2021-I","desc":"3 pruebas · 75 preguntas","total":75,"url":"ordinario/2021-1/","rank":72},{"id":"ordinario-2021-2","anio":2021,"modalidad":"ordinario","titulo":"Ordinario 2021-II","desc":"3 pruebas · 75 preguntas","total":75,"url":"ordinario/2021-2/","rank":73},{"id":"ordinario-2022-1-m","anio":2022,"modalidad":"ordinario","titulo":"Ordinario 2022-I · Mañana","desc":"3 pruebas · 120 preguntas","total":120,"url":"ordinario/2022-1-m/","rank":74},{"id":"ordinario-2022-1-t","anio":2022,"modalidad":"ordinario","titulo":"Ordinario 2022-I · Tarde","desc":"3 pruebas · 120 preguntas","total":120,"url":"ordinario/2022-1-t/","rank":75},{"id":"ordinario-2022-2","anio":2022,"modalidad":"ordinario","titulo":"Ordinario 2022-II","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2022-2/","rank":76},{"id":"ordinario-2023-1","anio":2023,"modalidad":"ordinario","titulo":"Ordinario 2023-I","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2023-1/","rank":77},{"id":"ordinario-2023-2","anio":2023,"modalidad":"ordinario","titulo":"Ordinario 2023-II","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2023-2/","rank":78},{"id":"ordinario-2024-1","anio":2024,"modalidad":"ordinario","titulo":"Ordinario 2024-I","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2024-1/","rank":79},{"id":"ordinario-2024-2","anio":2024,"modalidad":"ordinario","titulo":"Ordinario 2024-II","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2024-2/","rank":80},{"id":"ordinario-2025-1","anio":2025,"modalidad":"ordinario","titulo":"Ordinario 2025-I","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2025-1/","rank":81},{"id":"ordinario-2025-2","anio":2025,"modalidad":"ordinario","titulo":"Ordinario 2025-II","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2025-2/","rank":82},{"id":"ordinario-2026-1","anio":2026,"modalidad":"ordinario","titulo":"Ordinario 2026-I","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2026-1/","rank":83},{"id":"ordinario-2026-2","anio":2026,"modalidad":"ordinario","titulo":"Ordinario 2026-II","desc":"3 pruebas · 180 preguntas","total":180,"url":"ordinario/2026-2/","rank":84}]
@@ -349,7 +467,7 @@ function element(tag, label, className){
 }
 function card(exam){
   const row = element('div', null, 'exam flex');
-  const link = element('a', exam.titulo);
+  const link = element('a', (savedOnly && exam.modalidad !== 'unmsm' ? 'UNI · ' : '') + exam.titulo);
   link.href = exam.url + (savedOnly ? '?desde=guardados' : '');
   link.append(element('small', exam.desc || exam.nota || (exam.modalidad === 'ordinario' ? '3 pruebas · ' : exam.anio === 2022 ? 'Reconstrucción del IEN · ' : exam.anio < 2017 ? 'Concurso Nacional Escolar · ' : 'Ingreso Escolar Nacional · ') + exam.total + ' preguntas'));
   const save = element('button', null, 'square');
@@ -396,27 +514,36 @@ function render(){
 }
 function route(event){
   const hash = location.hash;
-  const next = hash === '#ien' ? 'ien' : hash === '#ordinario' ? 'ordinario' : '';
+  const next = ({'#ien':'ien','#ordinario':'ordinario','#san-marcos':'unmsm'})[hash] || '';
   const nextSaved = hash === '#guardados';
   if (next !== modalidad || savedOnly !== nextSaved) query.value = '';
   modalidad = next;
   savedOnly = nextSaved;
-  const ordinary = modalidad === 'ordinario';
-  const home = !savedOnly && !modalidad;
-  $('#modalities').hidden = !home;
-  $('#change').hidden = !modalidad;
-  $('.tools').hidden = home;
-
+  const uni = hash === '#uni';
+  const sm = modalidad === 'unmsm';
+  const home = !uni && !modalidad && !savedOnly;
+  const university = home ? 'home' : savedOnly ? 'saved' : sm ? 'sm' : 'uni';
+  $('#catalog').dataset.university = university;
+  $('#universities').hidden = !home;
+  $('#modalities').hidden = !uni;
+  $('#change').hidden = home || savedOnly;
+  $('#change').href = uni || sm ? '#examenes' : '#uni';
+  $('#change').textContent = uni || sm ? '← Cambiar universidad' : '← Cambiar modalidad';
+  $('.tools').hidden = home || uni;
   document.querySelectorAll('.tab').forEach(tab => {
     if(tab.hash === (savedOnly ? '#guardados' : '#examenes')) tab.setAttribute('aria-current','page');
     else tab.removeAttribute('aria-current');
   });
-  const title = savedOnly ? 'Exámenes guardados' : ordinary ? 'Admisión ordinaria' :
-    modalidad ? 'Exámenes IEN' : 'Exámenes de admisión';
+  const name = sm ? 'Universidad Nacional Mayor de San Marcos' : 'Universidad Nacional de Ingeniería';
+  const title = home || uni ? 'Exámenes de admisión' : savedOnly ? 'Exámenes guardados' :
+    sm ? 'Exámenes ordinarios' : modalidad === 'ordinario' ? 'Admisión ordinaria' : 'Exámenes IEN';
+  $('.overline').textContent = savedOnly ? 'Mi colección' : name;
+  $('#building').setAttribute('href',sm ? '#casona' : '#pabellon');
   $('#title').textContent = title;
-  $('#subtitle').textContent = home ? 'Selecciona una modalidad' : savedOnly ? 'IEN y ordinario' :
-    ordinary ? 'Exámenes por año y convocatoria' : 'Ingreso Escolar Nacional';
-  document.title = 'Banco UNI · ' + title;
+  $('#subtitle').textContent = home ? 'Selecciona una universidad' : uni ? 'Selecciona una modalidad' :
+    savedOnly ? 'UNI y San Marcos' : modalidad === 'ien' ? 'Ingreso Escolar Nacional' :
+    sm ? 'San Marcos · Acceso por año y área' : 'Exámenes por año y convocatoria';
+  document.title = title + ' · ' + (home || savedOnly ? 'UNI y San Marcos' : sm ? 'San Marcos' : 'UNI');
   render();
   if (event) {
     window.scrollTo(0,0);

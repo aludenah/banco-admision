@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IEN 2007 · Banco UNI</title>
+<meta name="description" content="Examen del Concurso Nacional Escolar 2007 de la UNI. Las 100 preguntas con sus alternativas y figuras originales.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%232750dd'/%3E%3Cpath fill='white' d='M5 8q7 0 12 4v17q-5-4-12-4zm26 0q-7 0-12 4v17q5-4 12-4z'/%3E%3C/svg%3E">
+<script>try { if(localStorage.getItem('banco-tema')==='oscuro') document.documentElement.dataset.theme='dark' } catch {}</script>
+<style>
+*{box-sizing:border-box}
+:root{
+ --blue:#2458dc;--ink:#121f3d;--sub:#64718a;--line:#dee4ed;--paper:#fff;--hover:#f5f8fd;
+ --wash:#edf3ff;--sky:#e2edff;--outline:#4876cc;--light:#fafcff;--shade:#c8dcff;
+ --glass:#9dbef9;--shadow:#769fe7;--ghost:#e7efff;--focus:#5688f4;--brand:#2458dc;
+ font:16px/1.5 Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper)
+}
+:root[data-theme=dark]{
+ color-scheme:dark;--paper:#101727;--ink:#eff4ff;--sub:#adbbd4;--line:#303d55;--blue:#8cb1ff;
+ --wash:#1b2a45;--sky:#20355b;--outline:#87a9ee;--light:#233e6b;--shade:#284b80;
+ --glass:#3c609c;--shadow:#577ab2;--ghost:#203356;--hover:#1a2943;--brand:#7ba6ff
+}
+body,h1,h2,p{margin:0}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+a,button,select,input{font:inherit;color:inherit}
+button,a,select{cursor:pointer;-webkit-tap-highlight-color:transparent}
+button{background:none;border:0;padding:0}
+button,a{touch-action:manipulation}
+a{text-decoration:none}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+[hidden]{display:none!important}
+svg{display:block;flex-shrink:0}
+.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(1136px,90%);margin-inline:auto}
+.flex,.brand,.tab,.square,.tools,.search,.sort,.views,.link,.footnote{display:flex;align-items:center}
+header{border-bottom:1px solid var(--line)}
+.bar{height:76px;justify-content:space-between;position:relative}
+.brand{font-size:24px;letter-spacing:-1.05px;font-weight:750;gap:10px;line-height:1}
+.brand b{color:var(--blue);font-weight:inherit}
+.mark{color:var(--brand);width:39px;height:39px}
+nav{position:absolute;inset:0 auto 0 50%;transform:translateX(-50%);gap:32px}
+.tab{position:relative;height:100%;color:var(--sub);gap:9px;font-size:15px;font-weight:550;padding:0 5px}
+.tab[aria-current],.tab:hover,.link,.square:hover{color:var(--blue)}
+.tab[aria-current]:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:3px;border-radius:3px 3px 0 0;background:currentColor}
+.square{height:40px;width:40px;border-radius:9px;justify-content:center;color:var(--sub)}
+.square:hover{background:var(--hover)}
+#theme{color:var(--ink);border:1px solid var(--line);border-radius:50%}
+#theme .icon{width:19px}
+[data-theme=dark] .moon,:root:not([data-theme=dark]) .sun{display:none}
+main{flex:1;display:flex;flex-direction:column}
+.overline{display:flex;align-items:center;gap:10px;letter-spacing:1.55px;color:var(--blue);font-size:11.5px;font-weight:700;text-transform:uppercase}
+.overline:before{content:"";width:24px;height:2px;background:currentColor}
+h1{font-size:clamp(30px,3.72vw,49px);letter-spacing:-.052em;line-height:1.14;margin:14px 0 11px;font-weight:730}
+.link{color:var(--blue);gap:6px;font-weight:550;font-size:14px;margin-top:15px}
+.link:hover{text-decoration:underline}
+footer{color:var(--sub);font-size:13px}
+.foot{border-top:1px solid var(--line);min-height:78px;justify-content:space-between;gap:15px}
+.footnote{gap:8px}
+.footnote .icon{width:16px;height:16px}
+@media(max-width:760px){
+ .bar{height:auto;flex-wrap:wrap;padding-top:16px}.brand{font-size:21px}.mark{width:34px}
+ nav{order:3;position:static;transform:none;flex-basis:100%;height:52px;margin-top:7px;justify-content:space-evenly;gap:0}
+ .tab{font-size:14px;justify-content:center;flex:1}
+ #theme{width:36px;height:36px}
+}
+main{width:min(90%,750px);margin:15px auto 64px}
+#inicio{scroll-margin-top:96px}
+.intro{margin:34px 0 18px}
+.intro p{font-size:14px;letter-spacing:.04em;font-weight:600}
+.source{font-size:14px;color:var(--sub);margin-top:6px}
+.source a, h3 a,.jump a{color:var(--blue)}
+main a:hover{text-decoration:underline}
+.jump{position:sticky;top:0;z-index:3;display:flex;gap:10px;background:var(--paper);padding:14px 0;border-bottom:1px solid var(--line)}
+.jump select,.jump a{height:42px;border-radius:10px;background:var(--paper);border:1px solid var(--line);padding:0 12px;font-size:15px}
+.jump select{flex:1;min-width:0}
+.jump a{display:grid;place-items:center;font-size:22px;width:42px;background:var(--wash);border-color:transparent}
+.jump select:hover,.jump a:hover{border-color:var(--blue);text-decoration:none}
+.area,aside,article{scroll-margin-top:84px}
+.area{margin:44px 0 12px}
+h2{font-size:clamp(20px,3.8vw,26px);letter-spacing:-.03em;line-height:1.25;margin:8px 0}
+aside,.reading{padding:18px 22px;border-radius:12px;background:var(--hover);line-height:1.7}
+aside{margin:16px 0 0}
+aside small{display:block;color:var(--blue);font-weight:600}
+strong{display:block;margin:4px 0}
+.reading{margin:0 0 24px}
+article{font-size:18px;padding:28px 0 32px;line-height:1.72;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+article:target h3 a:first-child{background:var(--wash);padding:2px 10px;border-radius:6px}
+h3{margin:0 0 12px;font-size:16px;display:flex;align-items:center;justify-content:space-between}
+.hint{font-size:14px;font-weight:400;color:var(--sub)}
+ol{display:grid;gap:9px 16px;margin:18px 0 0;padding:0;counter-reset:letter}
+.short{grid-template-columns:repeat(auto-fit,minmax(121px,1fr))}
+li{display:flex;align-items:baseline;gap:9px;counter-increment:letter}
+li:before{content:counter(letter,upper-alpha) ")";font-size:15px;font-weight:600;color:var(--sub);min-width:1.35em}
+img{display:block;max-width:100%;height:auto;margin:20px auto;background:white;border-radius:5px;padding:6px}
+li img{max-width:calc(100% - 34px);margin:0}
+#p76 li{align-items:center}
+#p76 ol{grid-template-columns:repeat(auto-fit,minmax(min(100%,328px),1fr));gap:20px}
+math{font-size:1.13em;math-style:normal}
+li math{margin-block:4px}
+#p58 math,#p66 math{margin:14px 0}
+.op{display:inline-grid;place-items:center;position:relative;font-family:Georgia,serif;vertical-align:middle;min-width:2.1em;min-height:2.1em;padding:.2em .45em;border:1px solid currentColor;margin:.25em}
+.circle{border-radius:50%;padding:.25em}
+.op:has(.op){width:3.4em;height:3.4em;padding:0}
+.triangle{border:none;width:3em;height:3.5em;padding:1em 0 0}
+.triangle svg{position:absolute;inset:0;width:100%;height:100%}
+.table{margin:20px 0}
+table{border-collapse:collapse;max-width:100%;font-size:16px}
+td,th{padding:7px 14px;border:1px solid var(--line);text-align:left}
+th{background:var(--hover)}
+.chem{margin:2.6em 0 1em}
+.chem>div{margin-bottom:1em}
+.carbon,.nitrogen{position:relative}
+.chem span span{position:absolute;left:50%;transform:translateX(-50%);line-height:1.1;text-align:center}
+.carbon span{bottom:100%}
+.nitrogen span{top:100%}
+.name{display:inline-block;margin:1em 0 0 8.5em}
+@media(max-width:600px){
+ .intro{margin-top:24px}.intro p{font-size:13px}
+ .jump{gap:6px}.jump select{padding:0 5px;font-size:14px}
+ .jump a{padding:0;width:34px}
+ .area{margin-top:30px}
+ article{font-size:17px}
+ aside,.reading{padding:14px}
+ .short{grid-template-columns:repeat(2,1fr);column-gap:10px}
+ td,th{font-size:14px;padding:6px}
+ .foot{font-size:11px}
+}
+@media print{
+ header,footer,.jump,.hint,.link{display:none}
+ main{width:100%;display:block}
+ article,aside{break-inside:avoid;font-size:12pt}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="docs" viewBox="0 0 24 24"><path d="M14 2.8H6a2 2 0 0 0-2 2V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h6M8 9h2"/></symbol>
+ <symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.8L5 21z"/></symbol>
+ <symbol id="magnify" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+</svg>
+<header>
+ <div class="bar flex wrap">
+  <a class="brand" href="../../#examenes" aria-label="Banco UNI, inicio">
+   <svg class="mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M5 5q8 0 14 5v22Q13 27 5 27zM35 5q-8 0-14 5v22q6-5 14-5z"/><path d="M1 10h2v20q10 0 16 5v2Q11 33 1 33zM39 10h-2v20q-10 0-16 5v2q8-4 18-4z"/><path d="M25 4v13l3-2 3 1V3z" fill="var(--paper)"/></svg>
+   <span>Banco <b>UNI</b></span>
+  </a>
+  <nav class="flex" aria-label="Secciones">
+   <a class="tab" href="../../#examenes" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#docs"/></svg>Exámenes</a>
+   <a class="tab" href="../../#guardados"><svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>Guardados</a>
+  </nav>
+  <button class="square" id="theme" aria-label="Activar modo oscuro">
+   <svg viewBox="0 0 24 24" class="icon moon" aria-hidden="true"><path d="M20.8 14a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg>
+   <svg viewBox="0 0 24 24" class="icon sun" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+  </button>
+ </div>
+</header>
+<main id="inicio">
+<a id="back" class="link" href="../../#examenes">← Volver a exámenes</a>
+<div class="intro"><div class="overline">UNI · Admisión 2007-I</div>
+<h1>IEN 2007</h1>
+<p>EXAMEN CONCURSO NACIONAL ESCOLAR 2007 · 100 preguntas</p>
+<div class="source">Se conserva la redacción del <a href="https://drive.google.com/file/d/1HiVfHsdS48CM8pyBg8P2FHwSHgczaGxm/view" target="_blank" rel="noopener noreferrer">anexo 5 de la OCAD ↗</a>, incluidas sus erratas.</div></div>
+<div class="jump">
+<select aria-label="Ir a un área"><option value="">Ir a un área</option><option value="area1">Razonamiento verbal</option><option value="area26">Razonamiento matemático</option><option value="area51">Matemática</option><option value="area71">Física</option><option value="area77">Química</option><option value="area83">Humanidades · Cultura general</option></select><select aria-label="Ir a una pregunta"><option value="">Ir a pregunta</option><option value="p1">Pregunta 1</option><option value="p2">Pregunta 2</option><option value="p3">Pregunta 3</option><option value="p4">Pregunta 4</option><option value="p5">Pregunta 5</option><option value="p6">Pregunta 6</option><option value="p7">Pregunta 7</option><option value="p8">Pregunta 8</option><option value="p9">Pregunta 9</option><option value="p10">Pregunta 10</option><option value="p11">Pregunta 11</option><option value="p12">Pregunta 12</option><option value="p13">Pregunta 13</option><option value="p14">Pregunta 14</option><option value="p15">Pregunta 15</option><option value="p16">Pregunta 16</option><option value="p17">Pregunta 17</option><option value="p18">Pregunta 18</option><option value="p19">Pregunta 19</option><option value="p20">Pregunta 20</option><option value="p21">Pregunta 21</option><option value="p22">Pregunta 22</option><option value="p23">Pregunta 23</option><option value="p24">Pregunta 24</option><option value="p25">Pregunta 25</option><option value="p26">Pregunta 26</option><option value="p27">Pregunta 27</option><option value="p28">Pregunta 28</option><option value="p29">Pregunta 29</option><option value="p30">Pregunta 30</option><option value="p31">Pregunta 31</option><option value="p32">Pregunta 32</option><option value="p33">Pregunta 33</option><option value="p34">Pregunta 34</option><option value="p35">Pregunta 35</option><option value="p36">Pregunta 36</option><option value="p37">Pregunta 37</option><option value="p38">Pregunta 38</option><option value="p39">Pregunta 39</option><option value="p40">Pregunta 40</option><option value="p41">Pregunta 41</option><option value="p42">Pregunta 42</option><option value="p43">Pregunta 43</option><option value="p44">Pregunta 44</option><option value="p45">Pregunta 45</option><option value="p46">Pregunta 46</option><option value="p47">Pregunta 47</option><option value="p48">Pregunta 48</option><option value="p49">Pregunta 49</option><option value="p50">Pregunta 50</option><option value="p51">Pregunta 51</option><option value="p52">Pregunta 52</option><option value="p53">Pregunta 53</option><option value="p54">Pregunta 54</option><option value="p55">Pregunta 55</option><option value="p56">Pregunta 56</option><option value="p57">Pregunta 57</option><option value="p58">Pregunta 58</option><option value="p59">Pregunta 59</option><option value="p60">Pregunta 60</option><option value="p61">Pregunta 61</option><option value="p62">Pregunta 62</option><option value="p63">Pregunta 63</option><option value="p64">Pregunta 64</option><option value="p65">Pregunta 65</option><option value="p66">Pregunta 66</option><option value="p67">Pregunta 67</option><option value="p68">Pregunta 68</option><option value="p69">Pregunta 69</option><option value="p70">Pregunta 70</option><option value="p71">Pregunta 71</option><option value="p72">Pregunta 72</option><option value="p73">Pregunta 73</option><option value="p74">Pregunta 74</option><option value="p75">Pregunta 75</option><option value="p76">Pregunta 76</option><option value="p77">Pregunta 77</option><option value="p78">Pregunta 78</option><option value="p79">Pregunta 79</option><option value="p80">Pregunta 80</option><option value="p81">Pregunta 81</option><option value="p82">Pregunta 82</option><option value="p83">Pregunta 83</option><option value="p84">Pregunta 84</option><option value="p85">Pregunta 85</option><option value="p86">Pregunta 86</option><option value="p87">Pregunta 87</option><option value="p88">Pregunta 88</option><option value="p89">Pregunta 89</option><option value="p90">Pregunta 90</option><option value="p91">Pregunta 91</option><option value="p92">Pregunta 92</option><option value="p93">Pregunta 93</option><option value="p94">Pregunta 94</option><option value="p95">Pregunta 95</option><option value="p96">Pregunta 96</option><option value="p97">Pregunta 97</option><option value="p98">Pregunta 98</option><option value="p99">Pregunta 99</option><option value="p100">Pregunta 100</option></select><a href="#inicio" title="Volver al inicio" aria-label="Volver al inicio">↑</a></div>
+<div class="area" id="area1"><div class="overline">PARTE I</div><h2>RAZONAMIENTO VERBAL</h2></div>
+<aside id="grupo1"><small>Preguntas 1–4</small><strong>A. Sinónimos</strong>Elija el sinónimo de la palabra escrita en mayúsculas.</aside>
+<article id="p1">
+<h3><a href="#p1">Pregunta 1</a><a class="hint" href="#grupo1">Ver indicación ↑</a></h3><div class="stem">DESACATAR</div>
+<ol class="short" type="A"><li>salir</li><li>solucionar</li><li>dirigir</li><li>atacar</li><li>incumplir</li></ol>
+</article>
+<article id="p2">
+<h3><a href="#p2">Pregunta 2</a><a class="hint" href="#grupo1">Ver indicación ↑</a></h3><div class="stem">APACIGUAR</div>
+<ol class="short" type="A"><li>inquietar</li><li>observar</li><li>calmar</li><li>animar</li><li>comunicar</li></ol>
+</article>
+<article id="p3">
+<h3><a href="#p3">Pregunta 3</a><a class="hint" href="#grupo1">Ver indicación ↑</a></h3><div class="stem">CAUTELOSO</div>
+<ol class="short" type="A"><li>ruidoso</li><li>sigiloso</li><li>meticuloso</li><li>temeroso</li><li>aplicado</li></ol>
+</article>
+<article id="p4">
+<h3><a href="#p4">Pregunta 4</a><a class="hint" href="#grupo1">Ver indicación ↑</a></h3><div class="stem">ABOLIR</div>
+<ol class="short" type="A"><li>derogar</li><li>instituir</li><li>calmar</li><li>establecer</li><li>permitir</li></ol>
+</article>
+<aside id="grupo5"><small>Preguntas 5–7</small><strong>B. Antónimos</strong>Elija el antónimo de la palabra escrita en mayúsculas.</aside>
+<article id="p5">
+<h3><a href="#p5">Pregunta 5</a><a class="hint" href="#grupo5">Ver indicación ↑</a></h3><div class="stem">AVARO</div>
+<ol class="short" type="A"><li>petulante</li><li>gastador</li><li>ingenuo</li><li>altruista</li><li>sencillo</li></ol>
+</article>
+<article id="p6">
+<h3><a href="#p6">Pregunta 6</a><a class="hint" href="#grupo5">Ver indicación ↑</a></h3><div class="stem">MODESTO</div>
+<ol class="short" type="A"><li>dócil</li><li>soberbio</li><li>leal</li><li>malvado</li><li>tolerante</li></ol>
+</article>
+<article id="p7">
+<h3><a href="#p7">Pregunta 7</a><a class="hint" href="#grupo5">Ver indicación ↑</a></h3><div class="stem">REPRIMENDA</div>
+<ol class="short" type="A"><li>quietud</li><li>indiferencia</li><li>alabanza</li><li>mutismo</li><li>elocuencia</li></ol>
+</article>
+<aside id="grupo8"><small>Preguntas 8–12</small><strong>C. Analogías</strong>Elija la alternativa que presenta una relación análoga a las palabras escritas con mayúsculas.</aside>
+<article id="p8">
+<h3><a href="#p8">Pregunta 8</a><a class="hint" href="#grupo8">Ver indicación ↑</a></h3><div class="stem">INFECCIÓN : FIEBRE::</div>
+<ol class="short" type="A"><li>éxito : constancia</li><li>dulce : sabor</li><li>olvido : recuerdo</li><li>golpe : dolor</li><li>alegría : triunfo</li></ol>
+</article>
+<article id="p9">
+<h3><a href="#p9">Pregunta 9</a><a class="hint" href="#grupo8">Ver indicación ↑</a></h3><div class="stem">FRUTA : MANZANA::</div>
+<ol class="short" type="A"><li>flor : azucena</li><li>eucalipto : árbol</li><li>naranja : cítrico</li><li>coliflor : repollo</li><li>maíz : grano</li></ol>
+</article>
+<article id="p10">
+<h3><a href="#p10">Pregunta 10</a><a class="hint" href="#grupo8">Ver indicación ↑</a></h3><div class="stem">CANGURO : SALTAR::</div>
+<ol class="wide" type="A"><li>pájaro : trinar</li><li>trucha : nadar</li><li>mono : imitar</li><li>caballo : relinchar</li><li>perro : ladrar</li></ol>
+</article>
+<article id="p11">
+<h3><a href="#p11">Pregunta 11</a><a class="hint" href="#grupo8">Ver indicación ↑</a></h3><div class="stem">VENTA : COMPRA::</div>
+<ol class="wide" type="A"><li>deseo : ansia</li><li>dar : recibir</li><li>regalo : oferta</li><li>obsequio : donación</li><li>deuda : interés</li></ol>
+</article>
+<article id="p12">
+<h3><a href="#p12">Pregunta 12</a><a class="hint" href="#grupo8">Ver indicación ↑</a></h3><div class="stem">CARNICERO : CUCHILLO::</div>
+<ol class="short" type="A"><li>chofer : timón</li><li>cirujano : bisturí</li><li>pintor : cuadro</li><li>sastre : tela</li><li>actor : escenario</li></ol>
+</article>
+<aside id="grupo13"><small>Preguntas 13–15</small><strong>D. Oraciones Incompletas</strong>Elija la alternativa cuya(s) palabra(s), al insertarse en los espacios en blanco, le dé sentido adecuado y preciso a la oración.</aside>
+<article id="p13">
+<h3><a href="#p13">Pregunta 13</a><a class="hint" href="#grupo13">Ver indicación ↑</a></h3><div class="stem">Sus adversarios están tramando una _____________ en contra de él.</div>
+<ol class="short" type="A"><li>conjura</li><li>confusión</li><li>idea</li><li>cosa</li><li>magia</li></ol>
+</article>
+<article id="p14">
+<h3><a href="#p14">Pregunta 14</a><a class="hint" href="#grupo13">Ver indicación ↑</a></h3><div class="stem">Ellos clamaban justicia, pero el delito quedó ___________ y el culpable __________ .</div>
+<ol class="wide" type="A"><li>sancionado - apresado</li><li>impune - liberado</li><li>perpetrado - sentenciado</li><li>ignorado - condenado</li><li>reparado - detenido</li></ol>
+</article>
+<article id="p15">
+<h3><a href="#p15">Pregunta 15</a><a class="hint" href="#grupo13">Ver indicación ↑</a></h3><div class="stem">Sin saber hacia dónde se diriglan, por varias horas __________ por la calles de la ciudad.</div>
+<ol class="short" type="A"><li>pernoctaron</li><li>estaban</li><li>durmieron</li><li>deambularon</li><li>divisaron</li></ol>
+</article>
+<aside id="grupo16"><small>Preguntas 16–18</small><strong>e. Conectores Lógico-Textuales</strong>Elija la alternativa que, al insertarse en los espacios en blanco, le dé sentido adecuado y cohesivo al texto.</aside>
+<article id="p16">
+<h3><a href="#p16">Pregunta 16</a><a class="hint" href="#grupo16">Ver indicación ↑</a></h3><div class="stem">Sócrates afirmaba el principio <em>"Conócete a ti mismo"</em>, _________ pensaba que sólo reconociendo la propia ignorancia se la podía superar y, ___________, acceder al conocimiento.</div>
+<ol class="wide" type="A"><li>pues - de este modo</li><li>pero - no obstante</li><li>ya que - ni</li><li>y - sin embargo</li><li>ni - ni</li></ol>
+</article>
+<article id="p17">
+<h3><a href="#p17">Pregunta 17</a><a class="hint" href="#grupo16">Ver indicación ↑</a></h3><div class="stem">El agua acumulada en los surcos ocasionaba un efecto térmico, ___________ mantenía a una temperatura cálida los cultivos ____________ los protegía de las heladas.</div>
+<ol class="short" type="A"><li>ni - ni</li><li>o - o</li><li>pues - y</li><li>pero - ni</li><li>aunque - pero</li></ol>
+</article>
+<article id="p18">
+<h3><a href="#p18">Pregunta 18</a><a class="hint" href="#grupo16">Ver indicación ↑</a></h3><div class="stem">__________, me dices que deseas marcharte, ___________ vete. Así, no tendré más por quién preocuparmequién me dé dolor de cabeza.</div>
+<ol class="wide" type="A"><li>Pues - por tanto - o</li><li>Aunque - pero - y</li><li>Si - entonces - ni</li><li>Porque - es decir - o</li><li>Si bien - en efecto - y</li></ol>
+</article>
+<aside id="grupo19"><small>Preguntas 19–20</small><strong>E. Oración Eliminada</strong>Elija la alternativa donde la oración no expresa el tema desarrollado en el párrafo.</aside>
+<article id="p19">
+<h3><a href="#p19">Pregunta 19</a><a class="hint" href="#grupo19">Ver indicación ↑</a></h3><div class="stem">1. Hay gran cantidad de animales que viven debajo de la arena. 11. Muchos de estos animales se encierran en la arena para protegerse del sol. 111. Uno de los animales que puede enterrarse bajo la arena es el molusco llamado navaja. IV. La araña de mar es un arácnido que vive debajo de la arena a orillas del mar. V. Las orillas del mar son arenosas; otras son fangosas o rocosas.</div>
+<ol class="short" type="A"><li>I</li><li>II</li><li>III</li><li>IV</li><li>V</li></ol>
+</article>
+<article id="p20">
+<h3><a href="#p20">Pregunta 20</a><a class="hint" href="#grupo19">Ver indicación ↑</a></h3><div class="stem">I. Laura, en cierto modo, de pequeña parecía una gran promesa para sus padres. II. Ellos estaban orgullosos de ella porque era una niña muy estudiosa y dedicada. III. Ellos contaban que ella leía novelas de la Literatura Universal cuando sólo tenía once años. IV. La lectura de las obras literarias, a veces, resulta tediosa incluso para las personas adultas. V. Sin embargo, en la adolescencia, Laura se volvió rebelde y se fue de la casa.</div>
+<ol class="short" type="A"><li>I</li><li>II</li><li>III</li><li>IV</li><li>V</li></ol>
+</article>
+<aside id="grupo21"><small>Preguntas 21–22</small><strong>F. Coherencia de Redacción</strong>Elija la alternativa que presenta el orden correcto que deben seguir las oraciones para que el texto resulte cohesivo y coherente.</aside>
+<article id="p21">
+<h3><a href="#p21">Pregunta 21</a><a class="hint" href="#grupo21">Ver indicación ↑</a></h3><div class="stem">DERRAME DE PETRÓLEO<br>I. Ello impide la entrada de radiación solar al océano.<br>II. Al derramarse, el petróleo crudo queda flotando en la superficie marítima.<br>III. Además,detieneel proceso de intercambio de gases con la atmósfera.<br>IV. El petróleo, cuando cae al mar por algún accidente, provoca grandes catástrofes ecológicas.</div>
+<ol class="short" type="A"><li>IV - II - I - III</li><li>II - III - IV - I</li><li>II - IV - III - I</li><li>IV - I - II - III</li><li>IV - III - I - II</li></ol>
+</article>
+<article id="p22">
+<h3><a href="#p22">Pregunta 22</a><a class="hint" href="#grupo21">Ver indicación ↑</a></h3><div class="stem">SÓCRATES<br>I. Nació en Atenas y vivió entre los años 470 y 399 a.C.<br>II. Fundador de la filosofía moral, creía en la importancia del diálogo y la discusión.<br>III. Sócrates fue uno de los filósofos griegos más importantes en la historia del pensamiento universal<br>IV. Fue educado en el campo de la música, la literatura y la gimnasia.</div>
+<ol class="short" type="A"><li>IV - II - I - III</li><li>II - III - IV - I</li><li>II - IV - III - I</li><li>IV - I - IV - II</li><li>I - II - III - IV</li></ol>
+</article>
+<aside id="grupo23"><small>Preguntas 23–25</small><strong>G. Comprensión de Lectura</strong></aside>
+<article id="p23">
+<div class="reading"><strong>Texto 1</strong>Los Rayos X han entrado en el mundo de la empresa. Desarrollados al principio para la diagnosis de dolencias humanas, funcionan ahora en las plantas de empaquetado, en fundiciones, en las estaciones de servicio, contribuyendo de múltiples modos a la precisión de la industria.</div><h3><a href="#p23">Pregunta 23</a></h3><div class="stem">Elija la afirmación que tiene más relación con lo sel'lalado en el texto.</div>
+<ol class="wide" type="A"><li>Fue desarrollado, en un principio, como una ayuda al mundo de la empresa.</li><li>Se utiliza para mejorar el funcionamiento de la industria.</li><li>Es mejor para las plantas de empaquetamiento que para las fundiciones.</li><li>Aumenta el rendimiento de industrias como las estaciones de servicio.</li><li>Se utiliza también en los aeropuertos para revisar a los pasajeros.</li></ol>
+</article>
+<article id="p24">
+<div class="reading"><strong>Texto 2</strong>La contaminación es un serio problema en Europa, pues las fábricas, las centrales térmicas, el tránsito, las calefacciones, etc., lanzan a la atmósfera que la degradan. Una de las manifestaciones de este problema es la lluvia ácida, que se origina principalmente por las emisiones de dióxido de azufre que las industrias y las centrales térmicas envlan a la atmósfera. Esta contaminación ha ocasionado la desaparición de millones de hectáreas de bosques.</div><h3><a href="#p24">Pregunta 24</a></h3><div class="stem">El tema principal del texto es</div>
+<ol class="wide" type="A"><li>la lluvia ácida en el mundo.</li><li>la contaminación en Europa.</li><li>la desaparición de los bosques</li><li>el control de los gases tóxicos.</li><li>el desarrollo de las industrias.</li></ol>
+</article>
+<article id="p25">
+<div class="reading"><strong>Texto 3</strong>Actualmente, existe una búsqueda continua de nuevas fuentes de energla para satisfacer las necesidades en constante aumento. Durante siglos, la madera fue el principal recurso energético del hombre y como consecuencia de ello, los enormes bosques existentes quedaron despoblados. Actualmente, la energla más utilizada es la procedente de los combustibles fósiles, como el carbón, petróleo y gas natural. Sin embargo, incluso con los nuevos hallazgos de nuevos yacimientos, sus reservas sólo durarán poco más de un siglo.</div><h3><a href="#p25">Pregunta 25</a></h3><div class="stem">Se deduce del texto que, en materia energética, debemos</div>
+<ol class="wide" type="A"><li>buscar fuentes energéticas alternativas.</li><li>mantener los yacimientos descubiertos.</li><li>recurrir al petróleo y no al gas natural.</li><li>volver a los bosques aún existentes.</li><li>reciclar los desperdicios y basuras.</li></ol>
+</article>
+<div class="area" id="area26"><h2>RAZONAMIENTO MATEMÁTICO</h2></div>
+<article id="p26">
+<h3><a href="#p26">Pregunta 26</a></h3><div class="stem">A una fiesta asistieron 200 personas. Si todos bailan excepto 42 mujeres, ¿cuántos hombres asistieron a la fiesta?</div>
+<ol class="short" type="A"><li>68</li><li>79</li><li>85</li><li>92</li><li>97</li></ol>
+</article>
+<article id="p27">
+<h3><a href="#p27">Pregunta 27</a></h3><div class="stem">Si el ancho de un rectángulo aumenta en 10% y el largo disminuye en 40%. ¿En qué porcentaje varia su superficie?</div>
+<ol class="short" type="A"><li>Aumenta en 34%.</li><li>Disminuye en 66%.</li><li>Aumenta en 66%.</li><li>Disminuye en 34%.</li><li>Disminuye en 50%.</li></ol>
+</article>
+<article id="p28">
+<h3><a href="#p28">Pregunta 28</a></h3><div class="stem">Pepe cuando va, en su moto, de su casa a la UNI con una velocidad de 30 km/h demora 3,75 horas más que cuando va a 80 km/h. ¿Cuál es la distancia, en km, que existe entre su casa y la UNI?</div>
+<ol class="short" type="A"><li>180</li><li>210</li><li>240</li><li>290</li><li>360</li></ol>
+</article>
+<article id="p29">
+<h3><a href="#p29">Pregunta 29</a></h3><div class="stem">Si la suma de la edad que tendré dentro de 12 al'los con la que tuve hace 8 anos es 110. ¿ Cuántos al'los tengo?</div>
+<ol class="short" type="A"><li>40</li><li>43</li><li>48</li><li>53</li><li>56</li></ol>
+</article>
+<article id="p30">
+<h3><a href="#p30">Pregunta 30</a></h3><div class="stem">Se reparten "z" libros entre "f' alumnos y sobraron "w" libros. La cantidad de libros recibidos por cada alumno es:</div>
+<ol class="short" type="A"><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mrow><mi>z</mi><mo>+</mo><mi>w</mi></mrow><mi>t</mi></mfrac><annotation encoding="application/x-tex">\frac{z+w}{t}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>z</mi><mi>t</mi></mfrac><mo>−</mo><mi>w</mi></mrow><annotation encoding="application/x-tex">\frac zt-w</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>w</mi><mi>t</mi></mfrac><mo>+</mo><mi>z</mi></mrow><annotation encoding="application/x-tex">\frac wt+z</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>z</mi><mi>t</mi></mfrac><mo>+</mo><mi>w</mi></mrow><annotation encoding="application/x-tex">\frac zt+w</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mrow><mi>z</mi><mo>−</mo><mi>w</mi></mrow><mi>t</mi></mfrac><annotation encoding="application/x-tex">\frac{z-w}{t}</annotation></semantics></math></li></ol>
+</article>
+<aside id="grupo31"><small>Preguntas 31–33</small><strong></strong>Determine el número que continúa en las sucesiones mostradas:</aside>
+<article id="p31">
+<h3><a href="#p31">Pregunta 31</a><a class="hint" href="#grupo31">Ver indicación ↑</a></h3><div class="stem">30 36 22 28 15 21 9 ?</div>
+<ol class="short" type="A"><li>4</li><li>6</li><li>10</li><li>12</li><li>15</li></ol>
+</article>
+<article id="p32">
+<h3><a href="#p32">Pregunta 32</a><a class="hint" href="#grupo31">Ver indicación ↑</a></h3><div class="stem">11 8 16 17 14 28 ?</div>
+<ol class="short" type="A"><li>23</li><li>25</li><li>27</li><li>29</li><li>30</li></ol>
+</article>
+<article id="p33">
+<h3><a href="#p33">Pregunta 33</a><a class="hint" href="#grupo31">Ver indicación ↑</a></h3><div class="stem">40, 36, 18, 14, 7, ?</div>
+<ol class="short" type="A"><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li></ol>
+</article>
+<article id="p34">
+<h3><a href="#p34">Pregunta 34</a></h3><div class="stem">Determine el valor de x.<img src="34.png" alt="Cuatro círculos y sus respectivos pares de números" width="659" height="160" style="width:402px"></div>
+<ol class="short" type="A"><li>40</li><li>42</li><li>44</li><li>46</li><li>50</li></ol>
+</article>
+<article id="p35">
+<h3><a href="#p35">Pregunta 35</a></h3><div class="stem">Si <span class="op circle">a</span> = 2a + 1 y <span class="op box">b</span> = 3b - 2<br>Determine el valor de w en:<br>- 2 = <span class="op box"><span class="op circle">w</span></span> - <span class="op circle"><span class="op box">6</span></span></div>
+<ol class="short" type="A"><li>5</li><li>6</li><li>7</li><li>8</li><li>9</li></ol>
+</article>
+<article id="p36">
+<h3><a href="#p36">Pregunta 36</a></h3><div class="stem">Si <span class="op box">x − 4</span> = 2x, determine el valor:<br><span class="op box">8</span> - <span class="op box">2</span></div>
+<ol class="short" type="A"><li>6</li><li>8</li><li>9</li><li>10</li><li>12</li></ol>
+</article>
+<article id="p37">
+<h3><a href="#p37">Pregunta 37</a></h3><div class="stem">Si <span class="op triangle"><svg viewBox="0 0 60 70" aria-hidden="true"><path d="M30 2 59 69H1Z" fill="none" stroke="currentColor"/></svg>3x</span> = 5x + 2, determine el valor de z, en <span class="op triangle"><svg viewBox="0 0 60 70" aria-hidden="true"><path d="M30 2 59 69H1Z" fill="none" stroke="currentColor"/></svg>z</span> = 22</div>
+<ol class="short" type="A"><li>10</li><li>12</li><li>13</li><li>14</li><li>15</li></ol>
+</article>
+<article id="p38">
+<h3><a href="#p38">Pregunta 38</a></h3><div class="stem">Si a * b = <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>a</mi><mi>b</mi></msup><mo>−</mo><msup><mi>b</mi><mi>a</mi></msup></mrow><annotation encoding="application/x-tex">a^b - b^a</annotation></semantics></math>, determine el valor de: 3 * 4 - 3 * 2</div>
+<ol class="short" type="A"><li>12</li><li>13</li><li>14</li><li>15</li><li>16</li></ol>
+</article>
+<article id="p39">
+<h3><a href="#p39">Pregunta 39</a></h3><div class="stem">Indique la figura que continúa en la sucesión mostrada.<img src="39.png" alt="Sucesión de cuadrículas y alternativas A a E" width="662" height="371" style="width:404px"></div>
+</article>
+<article id="p40">
+<h3><a href="#p40">Pregunta 40</a></h3><div class="stem">Indique la figura que continúa en la sucesión mostrada.<img src="40.png" alt="Sucesión de cuadrados con símbolos y alternativas A a E" width="662" height="378" style="width:404px"></div>
+</article>
+<article id="p41">
+<h3><a href="#p41">Pregunta 41</a></h3><div class="stem">Indique la figura que debe ocupar el casillero UNI.<img src="41.png" alt="Casillero UNI y alternativas A a E" width="533" height="770" style="width:325px"></div>
+</article>
+<article id="p42">
+<h3><a href="#p42">Pregunta 42</a></h3><div class="stem">Indique la figura que debe ocupar la posición 9.<img src="42.png" alt="Posiciones 1 a 5 y 9 con alternativas A a E" width="655" height="374" style="width:400px"></div>
+</article>
+<article id="p43">
+<h3><a href="#p43">Pregunta 43</a></h3><div class="stem">Indique la figura que no guarda relación con las demás.<img src="43.png" alt="Las cinco figuras A a E" width="669" height="259" style="width:408px"></div>
+</article>
+<article id="p44">
+<h3><a href="#p44">Pregunta 44</a></h3><div class="stem">En una carrera de maratón, en la meta se recaba la siguiente información.<br>- Tadeo llegó antes que Mario y después que René.<br>- René llegó después que Fico y éste después que Fernando.<br>- Miguel llegó después que Mario.<br>¿Quién llegó en segundo lugar?</div>
+<ol class="short" type="A"><li>Fico</li><li>Fernando</li><li>René</li><li>Tadeo</li><li>Mario</li></ol>
+</article>
+<article id="p45">
+<h3><a href="#p45">Pregunta 45</a></h3><div class="stem">Carlos, Pedro, Humberto y Luis tienen diferente profesión y lugar de nacimiento. Se sabe que uno de ellos es de Trujillo. Luis es tacneño. El ingeniero es limeño. Humberto no es trujillano ni limeño. El actor es de Arequipa y el contador es primo del arquitecto.<br>De acuerdo con la información brindada, es correcto afirmar que:</div>
+<ol class="wide" type="A"><li>Carlos es contador y trujillano.</li><li>Pedro es ingeniero y limeño.</li><li>Humberto es actor y arequipeño.</li><li>Luis es arquitecto y tacneño.</li><li>Luis es contador y trujillano.</li></ol>
+</article>
+<aside id="grupo46"><small>Preguntas 46–47</small><strong>Reporte de la venta de helados del 01 al 07 de enero del 2007</strong><img src="46.png" alt="Gráfico de barras de helados vendidos durante siete días" width="658" height="506" style="width:401px">De acuerdo a la información consignada en la gráfica mostrada, responda las dos siguientes preguntas</aside>
+<article id="p46">
+<h3><a href="#p46">Pregunta 46</a><a class="hint" href="#grupo46">Ver gráfico ↑</a></h3><div class="stem">¿En cuántos días la venta superó el promedio de venta semanal?</div>
+<ol class="short" type="A"><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li></ol>
+</article>
+<article id="p47">
+<h3><a href="#p47">Pregunta 47</a><a class="hint" href="#grupo46">Ver gráfico ↑</a></h3><div class="stem">¿Qué porcentaje de los dos dlas de mayor venta, representa la venta de los dos dras de menor venta?</div>
+<ol class="short" type="A"><li>20,51</li><li>27,27</li><li>29,24</li><li>31,25</li><li>33,42</li></ol>
+</article>
+<article id="p48">
+<h3><a href="#p48">Pregunta 48</a></h3><div class="stem">¿Cuántos segmentos se forman en la figura?<img src="48.png" alt="Puntos sobre dos tramos rectos" width="658" height="137" style="width:401px"></div>
+<ol class="short" type="A"><li>46</li><li>51</li><li>66</li><li>72</li><li>76</li></ol>
+</article>
+<article id="p49">
+<h3><a href="#p49">Pregunta 49</a></h3><div class="stem">¿Cuántos cubos contiene la figura?<img src="49.png" alt="Construcción de cubos" width="533" height="723" style="width:325px"></div>
+<ol class="short" type="A"><li>15</li><li>16</li><li>17</li><li>18</li><li>19</li></ol>
+</article>
+<article id="p50">
+<h3><a href="#p50">Pregunta 50</a></h3><div class="stem">En la siguiente figura, AB = <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>l</mi><annotation encoding="application/x-tex">l</annotation></semantics></math>, AC = r. Al lado AB se le hacen n cortes, obteniéndose partes de igual longitud, asl el área del último triángulo formado es:<img src="50.png" alt="Triángulo ABC con el último triángulo sombreado" width="628" height="296" style="width:383px"></div>
+<ol class="short" type="A"><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mrow><mi>l</mi><mspace width="0.167em"></mspace><mi>r</mi></mrow><mrow><mn>2</mn><mi>n</mi></mrow></mfrac><annotation encoding="application/x-tex">\frac{l\,r}{2n}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>l</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>r</mi></mrow><mrow><mn>2</mn><mi>n</mi></mrow></mfrac><annotation encoding="application/x-tex">\frac{(l+1)r}{2n}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mrow><mi>l</mi><mspace width="0.167em"></mspace><mi>r</mi></mrow><mrow><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><annotation encoding="application/x-tex">\frac{l\,r}{2(n+1)}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mrow><mi>l</mi><mspace width="0.167em"></mspace><mi>r</mi></mrow><mi>n</mi></mfrac><annotation encoding="application/x-tex">\frac{l\,r}{n}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mrow><mi>l</mi><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>r</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><annotation encoding="application/x-tex">\frac{l\,(r+1)}{2(n+1)}</annotation></semantics></math></li></ol>
+</article>
+<div class="area" id="area51"><div class="overline">PARTE II CONOCIMIENTOS</div><h2>A. MATEMÁTICA</h2></div>
+<article id="p51">
+<h3><a href="#p51">Pregunta 51</a></h3><div class="stem">Se repartió manzanas a un grupo de ninos en cantidades que forman una progresión aritmética. Al séptimo nino le tocó la mitad de lo que le tocó al último y a éste el quintuplo de lo que le tocó al primero. ¿Cuántos ninos son?</div>
+<ol class="short" type="A"><li>15</li><li>17</li><li>19</li><li>21</li><li>23</li></ol>
+</article>
+<article id="p52">
+<h3><a href="#p52">Pregunta 52</a></h3><div class="stem">La figura adjunta representa un cuadrado y A, B, puntos medios de sus lados. ¿Qué fracción del área del cuadrado representa el área del triángulo sombreado?<img src="52.png" alt="Cuadrado y triángulo sombreado" width="485" height="483" style="width:296px"></div>
+<ol class="short" type="A"><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>3</mn><mn>4</mn></mfrac><annotation encoding="application/x-tex">\frac{3}{4}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>3</mn><mn>5</mn></mfrac><annotation encoding="application/x-tex">\frac{3}{5}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>3</mn><mn>6</mn></mfrac><annotation encoding="application/x-tex">\frac{3}{6}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>3</mn><mn>7</mn></mfrac><annotation encoding="application/x-tex">\frac{3}{7}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>16</mn><mn>19</mn></mfrac><annotation encoding="application/x-tex">\frac{16}{19}</annotation></semantics></math></li></ol>
+</article>
+<article id="p53">
+<h3><a href="#p53">Pregunta 53</a></h3><div class="stem">En una caja no transparente hay 19 bolitas uniformes; de los cuales 3 son de color negro, 4 son blancas, 5 son azules y 7 son de color rojo. Entonces, la probabilidad de extraer al azar una bolita que no es de color negro es:</div>
+<ol class="short" type="A"><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>3</mn><mn>19</mn></mfrac><annotation encoding="application/x-tex">\frac{3}{19}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>12</mn><mn>19</mn></mfrac><annotation encoding="application/x-tex">\frac{12}{19}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>14</mn><mn>19</mn></mfrac><annotation encoding="application/x-tex">\frac{14}{19}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>15</mn><mn>19</mn></mfrac><annotation encoding="application/x-tex">\frac{15}{19}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>16</mn><mn>19</mn></mfrac><annotation encoding="application/x-tex">\frac{16}{19}</annotation></semantics></math></li></ol>
+</article>
+<article id="p54">
+<h3><a href="#p54">Pregunta 54</a></h3><div class="stem">Para determinar el grado de instrucción de la población de un distrito de Lima que tiene 550 000 habitantes, se realizó una encuesta a 2000 personas. Los resultados obtenidos se muestran en el gráfico adjunto.<img src="54.png" alt="Distribución circular de los niveles de instrucción" width="502" height="502" style="width:306px">I: Primaria Incompleta<br>P: Primaria Completa<br>S: Secundaria Completa<br>U: Universitaria<br>¿Cuántas personas tienen al menos instrucción secundaria?</div>
+<ol class="short" type="A"><li>143 000</li><li>170 500</li><li>187 000</li><li>247 500</li><li>363 000</li></ol>
+</article>
+<article id="p55">
+<h3><a href="#p55">Pregunta 55</a></h3><div class="stem">Tres relojes <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>1</mn></msub><annotation encoding="application/x-tex">R_1</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>2</mn></msub><annotation encoding="application/x-tex">R_2</annotation></semantics></math> y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>3</mn></msub><annotation encoding="application/x-tex">R_3</annotation></semantics></math> marcaron las 12hOO al mismo tiempo. Si sabemos que <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>1</mn></msub><annotation encoding="application/x-tex">R_1</annotation></semantics></math>, siempre marca la hora exacta, que <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mn>2</mn></msub><annotation encoding="application/x-tex">P_2</annotation></semantics></math> adelanta 10 min por dia y que <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>3</mn></msub><annotation encoding="application/x-tex">R_3</annotation></semantics></math> atrasa 15 min por dia; ¿cuántos días deben pasar para que otra vez todos los relojes marquen las 12hOO.</div>
+<ol class="short" type="A"><li>96</li><li>144</li><li>192</li><li>288</li><li>432</li></ol>
+</article>
+<article id="p56">
+<h3><a href="#p56">Pregunta 56</a></h3><div class="stem">Sea el polinomio <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>x</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">P(x)=x^3+2x^2-x-2</annotation></semantics></math> y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">Q(x) = P(x^2)</annotation></semantics></math>. ¿Cuántas raíces reales tiene el polinomio Q(x)?.</div>
+<ol class="short" type="A"><li>0</li><li>2</li><li>3</li><li>4</li><li>6</li></ol>
+</article>
+<article id="p57">
+<h3><a href="#p57">Pregunta 57</a></h3><div class="stem">Se tiene la siguiente región admisible <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>⊂</mo><msup><mi>ℝ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">S \subset \mathbb{R}^2</annotation></semantics></math> (ver figura) y sea <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>:</mo><msup><mi>ℝ</mi><mn>2</mn></msup><mo>→</mo><mi>ℝ</mi></mrow><annotation encoding="application/x-tex">f: \mathbb{R}^2 \to \mathbb{R}</annotation></semantics></math> definida por <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">f(x,y)=a</annotation></semantics></math>. Entonces, el valor máximo que toma f sobre S es:<img src="57.png" alt="Región admisible S en el plano" width="658" height="451" style="width:401px"></div>
+<ol class="short" type="A"><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mi>a</mi><mn>5</mn></mfrac><annotation encoding="application/x-tex">\frac{a}{5}</annotation></semantics></math></li><li>a - 1</li><li>a -2</li><li>a</li><li>a + 1</li></ol>
+</article>
+<article id="p58">
+<h3><a href="#p58">Pregunta 58</a></h3><div class="stem">Al resolver el sistema de ecuaciones<br><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">{</mo><mtable><mtr><mtd columnalign="left" style="text-align: left"><msup><mn>3</mn><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow></msup><mo>+</mo><msup><mn>2</mn><mrow><mn>2</mn><mi>y</mi><mo>+</mo><mn>1</mn></mrow></msup><mo>=</mo><mn>35</mn></mtd></mtr><mtr><mtd columnalign="left" style="text-align: left"><msup><mn>3</mn><mi>x</mi></msup><mo>−</mo><msup><mn>2</mn><mrow><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></msup><mo>+</mo><mn>7</mn><mo>=</mo><mn>0</mn></mtd></mtr></mtable></mrow><annotation encoding="application/x-tex">\begin{cases}3^{x+1}+2^{2y+1}=35\\3^x-2^{2(y+1)}+7=0\end{cases}</annotation></semantics></math><br>obtenemos que x + y es:</div>
+<ol class="short" type="A"><li>1</li><li>3</li><li>5</li><li>7</li><li>9</li></ol>
+</article>
+<article id="p59">
+<h3><a href="#p59">Pregunta 59</a></h3><div class="stem">Se desea construir una escalera para unir el primer y segundo piso de una casa, según las medidas que se muestran en la figura. Si a + b = 0,5 m, entonces el número de peldaños necesarios son:<img src="59.png" alt="Escalera con medidas de los peldaños y dimensiones totales" width="601" height="573" style="width:367px"></div>
+<ol class="short" type="A"><li>8</li><li>10</li><li>11</li><li>12</li><li>14</li></ol>
+</article>
+<article id="p60">
+<h3><a href="#p60">Pregunta 60</a></h3><div class="stem">Indique la secuencia correcta, después de determinar si la proposición es verdadera (V) o falsa (F).<br>I) Toda función exponencial es inyectiva.<br>II) La suma de dos funciones exponenciales es inyectiva.<br>III) Toda función logarftmica es inyectiva.</div>
+<ol class="short" type="A"><li>V V V</li><li>V F V</li><li>V F F</li><li>F V F</li><li>F F V</li></ol>
+</article>
+<article id="p61">
+<h3><a href="#p61">Pregunta 61</a></h3><div class="stem">Un tanque cilfndrico de diámetro 4 m contiene agua hasta una altura de 5 m. Al introducir una esfera metálica maciza de diámetro = 3 m, el nivel del agua sube justamente hasta el borde superior del tanque. Entonces la altura, en metros, del tanque es:</div>
+<ol class="short" type="A"><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>45</mn><mn>8</mn></mfrac><annotation encoding="application/x-tex">\frac{45}{8}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>46</mn><mn>8</mn></mfrac><annotation encoding="application/x-tex">\frac{46}{8}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>47</mn><mn>8</mn></mfrac><annotation encoding="application/x-tex">\frac{47}{8}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>48</mn><mn>8</mn></mfrac><annotation encoding="application/x-tex">\frac{48}{8}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>49</mn><mn>8</mn></mfrac><annotation encoding="application/x-tex">\frac{49}{8}</annotation></semantics></math></li></ol>
+</article>
+<article id="p62">
+<h3><a href="#p62">Pregunta 62</a></h3><div class="stem">En el paralelepfpedo de base cuadrada de la figura adjunta, calcule el área del triángulo sombreado ABC; si su vértice C es punto medio.<img src="62.png" alt="Paralelepípedo con el triángulo ABC sombreado" width="611" height="767" style="width:373px"></div>
+<ol class="short" type="A"><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>12</mn><mn>2</mn></mfrac><annotation encoding="application/x-tex">\frac{12}{2}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>15</mn><mn>2</mn></mfrac><annotation encoding="application/x-tex">\frac{15}{2}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>16</mn><mn>2</mn></mfrac><annotation encoding="application/x-tex">\frac{16}{2}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>18</mn><mn>2</mn></mfrac><annotation encoding="application/x-tex">\frac{18}{2}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>24</mn><mn>2</mn></mfrac><annotation encoding="application/x-tex">\frac{24}{2}</annotation></semantics></math></li></ol>
+</article>
+<article id="p63">
+<h3><a href="#p63">Pregunta 63</a></h3><div class="stem">En una bicicleta antigua, la rueda trasera tiene como radio un tercio del radio de la rueda delantera. Si la rueda delantera da 120 vueltas, determine cuántas vueltas da la rueda pequena.</div>
+<ol class="short" type="A"><li>120</li><li>240</li><li>360</li><li>600</li><li>720</li></ol>
+</article>
+<article id="p64">
+<h3><a href="#p64">Pregunta 64</a></h3><div class="stem">Una mesa de billar rectangular tiene su pano cuadriculado, de modo que los bordes corresponden a los ejes coordenados. Un jugador quiere golpear, de rebote en el borde, con una bola que está situada en el punto A = (7; 20) a una bola que está situada en el punto S = (22; 5). Determine las coordenadas del punto del borde, para que el jugador cumpla su objetivo.</div>
+<ol class="short" type="A"><li>(11 ; O)</li><li>(13 ; O)</li><li>(15 ; O)</li><li>(17 ; O)</li><li>(19 ; O)</li></ol>
+</article>
+<article id="p65">
+<h3><a href="#p65">Pregunta 65</a></h3><div class="stem">En un triángulo isósceles ABC, se tiene AB = 4 u. Por el vértice A se levanta <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mrow><mi>A</mi><mi>P</mi></mrow><mo accent="true">¯</mo></mover><annotation encoding="application/x-tex">\overline{AP}</annotation></semantics></math> perpendicular a <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mrow><mi>A</mi><mi>C</mi></mrow><mo accent="true">¯</mo></mover><annotation encoding="application/x-tex">\overline{AC}</annotation></semantics></math> (en el mismo plano del ∆ASC) tal que AP = AC. Determine el menor PB en unidades u.</div>
+<ol class="short" type="A"><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li></ol>
+</article>
+<article id="p66">
+<h3><a href="#p66">Pregunta 66</a></h3><div class="stem">El menor valor positivo del ángulo a, de modo que<br><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mo>sen</mo><mn>4</mn></msup><mi>α</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>+</mo><msup><mo>cos</mo><mn>2</mn></msup><mi>α</mi></mrow><annotation encoding="application/x-tex">\operatorname{sen}^{4}\alpha=\frac{1}{2}+\cos^2\alpha</annotation></semantics></math><br>es:</div>
+<ol class="short" type="A"><li>37°</li><li>60°</li><li>120°</li><li>150°</li><li>240°</li></ol>
+</article>
+<article id="p67">
+<h3><a href="#p67">Pregunta 67</a></h3><div class="stem">Un mirador sobre la cima de un cerro, mide la doceava parte de la distancia del pie de la perpendicular del cerro a un río. Si la altura del cerro es 33 m y el ángulo de elevación desde el rlo a la parte más alta del mirador es de 45°, entonces la altura en metros del mirador es:</div>
+<ol class="short" type="A"><li>2,53</li><li>3,00</li><li>3,30</li><li>3,60</li><li>4,10</li></ol>
+</article>
+<article id="p68">
+<h3><a href="#p68">Pregunta 68</a></h3><div class="stem">Simplifique la trigonométrica: cos 10° cos 20° cos 40° cos 80° cos 160° csc400</div>
+<ol class="short" type="A"><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mfrac><mrow><mo>csc</mo><msup><mn>10</mn><mo>∘</mo></msup></mrow><msup><mn>2</mn><mn>6</mn></msup></mfrac></mrow><annotation encoding="application/x-tex">-\frac{\csc 10^\circ}{2^6}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mfrac><mrow><mo>csc</mo><msup><mn>10</mn><mo>∘</mo></msup></mrow><msup><mn>2</mn><mn>5</mn></msup></mfrac></mrow><annotation encoding="application/x-tex">-\frac{\csc 10^\circ}{2^5}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mfrac><mrow><mo>csc</mo><msup><mn>10</mn><mo>∘</mo></msup></mrow><msup><mn>2</mn><mn>4</mn></msup></mfrac></mrow><annotation encoding="application/x-tex">-\frac{\csc 10^\circ}{2^4}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mfrac><mrow><mo>csc</mo><msup><mn>10</mn><mo>∘</mo></msup></mrow><msup><mn>2</mn><mn>3</mn></msup></mfrac></mrow><annotation encoding="application/x-tex">-\frac{\csc 10^\circ}{2^3}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mo>csc</mo><msup><mn>10</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">-\csc 10^\circ</annotation></semantics></math></li></ol>
+</article>
+<article id="p69">
+<h3><a href="#p69">Pregunta 69</a></h3><div class="stem">Dada la función f(x) = 3 - sen 2x , x ∈ 〈0, π〉, determine en que punto de su dominio alcanza su valor mlnimo.</div>
+<ol class="short" type="A"><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mi>π</mi><mn>6</mn></mfrac><annotation encoding="application/x-tex">\frac{\pi}{6}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mi>π</mi><mn>4</mn></mfrac><annotation encoding="application/x-tex">\frac{\pi}{4}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mi>π</mi><mn>3</mn></mfrac><annotation encoding="application/x-tex">\frac{\pi}{3}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mrow><mn>2</mn><mi>π</mi></mrow><mn>6</mn></mfrac><annotation encoding="application/x-tex">\frac{2\pi}{6}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mrow><mn>5</mn><mi>π</mi></mrow><mn>6</mn></mfrac><annotation encoding="application/x-tex">\frac{5\pi}{6}</annotation></semantics></math></li></ol>
+</article>
+<article id="p70">
+<h3><a href="#p70">Pregunta 70</a></h3><div class="stem">Determine el valor de β de modo que la función y = 7 senβ x corte en 8 puntos al intervalo [O, 2π〉.</div>
+<ol class="short" type="A"><li>4</li><li>5</li><li>6</li><li>7</li><li>8</li></ol>
+</article>
+<div class="area" id="area71"><h2>FÍSICA</h2></div>
+<article id="p71">
+<h3><a href="#p71">Pregunta 71</a></h3><div class="stem">En la figura se representan la velocidad del viento <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><msub><mover><mi>v</mi><mo accent="true">→</mo></mover><mn>1</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(\vec{v}_1)</annotation></semantics></math> y la velocidad de las aguas de un río <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><msub><mover><mi>v</mi><mo accent="true">→</mo></mover><mn>2</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(\vec{v}_2)</annotation></semantics></math> que actúan sobre un bote. Calcule la velocidad del bote en m/s.<img src="71.png" alt="Vectores de velocidad sobre los ejes Vx y Vy en m/s" width="649" height="543" style="width:396px"></div>
+<ol class="short" type="A"><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mover><mo>ı</mo><mo accent="true">̂</mo></mover><mo>+</mo><mn>4</mn><mover><mo>ȷ</mo><mo accent="true">̂</mo></mover></mrow><annotation encoding="application/x-tex">5\hat{\imath}+4\hat{\jmath}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mover><mo>ı</mo><mo accent="true">̂</mo></mover><mo>−</mo><mn>2</mn><mover><mo>ȷ</mo><mo accent="true">̂</mo></mover></mrow><annotation encoding="application/x-tex">3\hat{\imath}-2\hat{\jmath}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mover><mo>ı</mo><mo accent="true">̂</mo></mover><mo>+</mo><mn>6</mn><mover><mo>ȷ</mo><mo accent="true">̂</mo></mover></mrow><annotation encoding="application/x-tex">2\hat{\imath}+6\hat{\jmath}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mover><mo>ı</mo><mo accent="true">̂</mo></mover><mo>−</mo><mn>4</mn><mover><mo>ȷ</mo><mo accent="true">̂</mo></mover></mrow><annotation encoding="application/x-tex">5\hat{\imath}-4\hat{\jmath}</annotation></semantics></math></li><li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mover><mo>ı</mo><mo accent="true">̂</mo></mover><mo>+</mo><mn>4</mn><mover><mo>ȷ</mo><mo accent="true">̂</mo></mover></mrow><annotation encoding="application/x-tex">3\hat{\imath}+4\hat{\jmath}</annotation></semantics></math></li></ol>
+</article>
+<article id="p72">
+<h3><a href="#p72">Pregunta 72</a></h3><div class="stem">Desde un globo aerostático que asciende a razón de 10 m/s, se deja caer una esferita de 200 g, la cual llega finalmente al suelo a los 8 s. La figura muestra aproximadamente la trayectoria de la esferita. Señale la veracidad (V) o falsedad (F) de las siguientes proposiciones.<img src="72.png" alt="Globo aerostático y vector de velocidad ascendente" width="486" height="384" style="width:296px">I) Durante el movimiento la esferita tiene aceleración constante.<br>II) La aceleración de la esferita es variable.<br>III) En el punto más alto de la trayectoria, su aceleración es cero.</div>
+<ol class="short" type="A"><li>V F V</li><li>V F F</li><li>F V F</li><li>F F V</li><li>F F F</li></ol>
+</article>
+<article id="p73">
+<h3><a href="#p73">Pregunta 73</a></h3><div class="stem">En un experimento sobre fricción se emplea un bloque como el de la figura. Al aplicar cierta fuerza <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>F</mi><mo accent="true">¯</mo></mover><annotation encoding="application/x-tex">\overline{F}</annotation></semantics></math>, el bloque está a punto de deslizar. Calcule la magnitud de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>F</mi><mo accent="true">¯</mo></mover><annotation encoding="application/x-tex">\overline{F}</annotation></semantics></math> en newton. Considere que m = 10 kg y que el coeficiente estático de fricción es de 0,5.<img src="73.png" alt="Bloque sobre una superficie horizontal y fuerza a 30°" width="597" height="377" style="width:364px"></div>
+<ol class="short" type="A"><li>72,1</li><li>60,6</li><li>44,6</li><li>42,8</li><li>3,2</li></ol>
+</article>
+<article id="p74">
+<h3><a href="#p74">Pregunta 74</a></h3><div class="stem">Se tienen tres esferas A, B y C Y se conoce que A tiene carga positiva.Experimentalmente se determina que B atrae a A y que C atrae a B. Señale la veracidad (V) o falsedad (F) de las siguientes proposiciones.<img src="74.png" alt="Esferas A, B y C" width="513" height="201" style="width:313px">I) La respuesta depende de la información si los cuerpos son aislantes o conductores.<br>II) B neutro y C tiene carga negativa.<br>III) B tiene carga negativa y C es neutro.</div>
+<ol class="short" type="A"><li>F V F</li><li>V V F</li><li>V F V</li><li>F V V</li><li>F F V</li></ol>
+</article>
+<article id="p75">
+<h3><a href="#p75">Pregunta 75</a></h3><div class="stem">En el circuito de la figura se mide la intensidad de corriente <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>I</mi><mi>o</mi></msub><annotation encoding="application/x-tex">I_o</annotation></semantics></math>, a través de la resistencia de 100Ω, empleando un amperrmetro ideal. Luego se conecta un cable conductor entre a y b y se vuelve a medir la corriente a través de mismo resistor (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>I</mi><mn>1</mn></msub><annotation encoding="application/x-tex">I_1</annotation></semantics></math>).<br>Calcule <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><msub><mi>I</mi><mi>o</mi></msub><msub><mi>I</mi><mn>1</mn></msub></mfrac><annotation encoding="application/x-tex">\frac{I_o}{I_1}</annotation></semantics></math>.<img src="75.png" alt="Circuito con resistencias de 100, 50 y 40 ohmios y puntos a y b" width="631" height="350" style="width:385px"></div>
+<ol class="short" type="A"><li>0,09</li><li>0,12</li><li>0,68</li><li>0,82</li><li>0,94</li></ol>
+</article>
+<article id="p76">
+<h3><a href="#p76">Pregunta 76</a></h3><div class="stem">Dos cargas puntuales +Q y -Q que están muy cerca entre si, se separan como se indica en la figura (a) y un imán de barra se parte en dos mitades, separándolas como se muestra en la figura (b). Elija la mejor representación de lineas de fuerza de las cargas y de los imanes.<img src="76.png" alt="Figuras (a) y (b) de las cargas y el imán" width="574" height="377" style="width:350px"></div>
+<ol class="wide" type="A"><li><img src="76a.png" alt="Líneas de fuerza de la alternativa A" width="544" height="326" style="width:332px"></li><li><img src="76b.png" alt="Líneas de fuerza de la alternativa B" width="544" height="326" style="width:332px"></li><li><img src="76c.png" alt="Líneas de fuerza de la alternativa C" width="544" height="340" style="width:332px"></li><li><img src="76d.png" alt="Líneas de fuerza de la alternativa D" width="544" height="326" style="width:332px"></li><li><img src="76e.png" alt="Líneas de fuerza de la alternativa E" width="544" height="326" style="width:332px"></li></ol>
+</article>
+<div class="area" id="area77"><h2>QUÍMICA</h2></div>
+<article id="p77">
+<h3><a href="#p77">Pregunta 77</a></h3><div class="stem">Dadas las siguientes proposiciones respecto a cambios qulmicos de las sustancias.<br>I) La transformación del hielo a vapor de agua.<br>II) El clavo de hierro al estar expuesto al ambiente cambia de plateado a marrón rojizo.<br>III) La generación de un gas al adicionar virutas de zinc a una solución de ácido clorhídrico.<br>Son correctas.</div>
+<ol class="short" type="A"><li>Solo I</li><li>Solo II</li><li>Solo III</li><li>II y III</li><li>I, II y III</li></ol>
+</article>
+<article id="p78">
+<h3><a href="#p78">Pregunta 78</a></h3><div class="stem">Dadas las siguientes proposiciones referidas a propiedades periódicas de los elementos químicos:<br>I) Los elementos quimicos del grupo Ia tienen tendencia a formar hidróxidos mientras que los del grupo VII A a formar ácidos.<br>II) El carácter metálico aumenta de derecha a izquierda en un periodo y de abajo hacia arriba en un grupo.<br>III) El elemento químico más electronegativo es el fluor.<br>Dato: Número atómico del fluor = 9<br>Son correctas.</div>
+<ol class="short" type="A"><li>Solo I</li><li>I y II</li><li>II y III</li><li>I y III</li><li>I, II y III</li></ol>
+</article>
+<article id="p79">
+<h3><a href="#p79">Pregunta 79</a></h3><div class="stem">Dada la siguiente información:<div class="table"><table><tr><th>Elemento Químico</th><th>Número Atómico</th><th>Electronegatividad</th></tr><tr><td>Litio</td><td>3</td><td>1,0</td></tr><tr><td>Fluor</td><td>9</td><td>4,0</td></tr><tr><td>Cloro</td><td>17</td><td>3,0</td></tr><tr><td>Rubidio</td><td>37</td><td>0,8</td></tr></table></div>Indique la cantidad de compuestos iónicos que podrla formarse por la combinación de dos de los elementos quimicos mostrados en la tabla.</div>
+<ol class="short" type="A"><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li></ol>
+</article>
+<article id="p80">
+<h3><a href="#p80">Pregunta 80</a></h3><div class="stem">En un experimento se utilizó un recipiente hermético y cerrado que contenía 100 g de O<sub>2(g)</sub> el cual al pesarlo tenia una masa de 500 g. Se introdujo en el recipiente una barra de hierro de 375 g la cual se extrajo después de 24 horas teniendo una masa de 396 g. Calcule la masa (en gramos) que tenia el recipiente al pesarlo al final del experimento.</div>
+<ol class="short" type="A"><li>400</li><li>421</li><li>479</li><li>500</li><li>796</li></ol>
+</article>
+<article id="p81">
+<h3><a href="#p81">Pregunta 81</a></h3><div class="stem">Dadas las siguientes proposiciones que relacionan las fórmulas con sus respectivos nombres:<div class="chem">
+<div>I) CH₃ - <span class="carbon">C<span>O<br>∥</span></span> - O - CH₃, <br>  Acetato de metilo</div>
+<div>II) CH₃ - CH₂ - CH₂ OH, <br>  Propanol</div>
+<div>III) CH₃ - <span class="nitrogen">N<span>∥<br>CH₃</span></span> - CH₂<br><span class="name">Trimetilamida</span></div>
+</div>Son correctas:</div>
+<ol class="short" type="A"><li>Solo I</li><li>Solo II</li><li>Solo II</li><li>I y II</li><li>I, II y III</li></ol>
+</article>
+<article id="p82">
+<h3><a href="#p82">Pregunta 82</a></h3><div class="stem">Dadas las siguientes proposiciones sobre isótopos de los elementos químicos:<br>I) Son átomos de un mismo elemento químico con diferente masa molar atómica.<br>II) Tienen la misma cantidad de protones y electrones pero diferente cantidad de neutrones.<br>III) Los isótopos de los elementos qulmicos tienen la misma abundancia en la naturaleza.<br>Son correctas.</div>
+<ol class="short" type="A"><li>Solo I</li><li>Solo II</li><li>Solo III</li><li>I y II</li><li>I, II y III</li></ol>
+</article>
+<div class="area" id="area83"><h2>HUMANIDADES<br>CULTURA GENERAL</h2></div>
+<article id="p83">
+<h3><a href="#p83">Pregunta 83</a></h3><div class="stem">Elija la palabra incorrectamente escrita.</div>
+<ol class="short" type="A"><li>perfexión</li><li>bienvenida</li><li>liderazgo</li><li>ingeniero</li><li>hallazgo</li></ol>
+</article>
+<article id="p84">
+<h3><a href="#p84">Pregunta 84</a></h3><div class="stem">Señale la palabra que no requiere tildación, es decir, acentuación ortográfica.</div>
+<ol class="short" type="A"><li>caracter</li><li>periodico</li><li>construido</li><li>emocion</li><li>policia</li></ol>
+</article>
+<article id="p85">
+<h3><a href="#p85">Pregunta 85</a></h3><div class="stem">Elija la alternativa que presenta el uso correcto de la letra mayúscula.</div>
+<ol class="wide" type="A"><li>Tenemos un amigo Británico.</li><li>Fernando regresará el Sábado.</li><li>Hace mucho frio en Invierno.</li><li>Saldremos de viaje en Diciembre.</li><li>Nuestra brújula señala el Norte.</li></ol>
+</article>
+<article id="p86">
+<h3><a href="#p86">Pregunta 86</a></h3><div class="stem">Por su contenido y forma, podemos establecer que el texto: <em>"Mi padre duerme. Su semblante augusto / figura un apacible corazón; / está ahora tan dulce... / si hay algo en él de amargo, seré yo."</em> pertenece al género (o especie literaria)</div>
+<ol class="short" type="A"><li>épico.</li><li>lírico.</li><li>ensayo.</li><li>narrativo</li><li>dramático</li></ol>
+</article>
+<article id="p87">
+<h3><a href="#p87">Pregunta 87</a></h3><div class="stem">Señale la alternativa que no constituye uno de los problemas ambientales más graves del siglo XXI.</div>
+<ol class="wide" type="A"><li>El aumento del nivel de los mares.</li><li>La deforestación y la desertización.</li><li>La pérdida de variedad de especies.</li><li>La contaminación del agua y del aire.</li><li>Desequilibrio del sistema ecológico.</li></ol>
+</article>
+<article id="p88">
+<h3><a href="#p88">Pregunta 88</a></h3><div class="stem">Referente al origen del hombre en América, la teoria cientificamente más aceptada sostiene que el hombre</div>
+<ol class="wide" type="A"><li>es autóctono de Argentina.</li><li>llegó bordeando las costas del Pacifico Norte.</li><li>llegó de Asia a Norteamérica.</li><li>llegó de Europa.</li><li>habría llegado desde Oceania.</li></ol>
+</article>
+<article id="p89">
+<h3><a href="#p89">Pregunta 89</a></h3><div class="stem">Indique el orden cronológico seguido en el proceso de hominizacion de nuestros ancestros: Neanderthalensis (I), Hamo hábilis (II), Hamo sapiens sapiens (III), Australopithecus (IV), Hamo erectus (V).</div>
+<ol class="wide" type="A"><li>IV - II - V - I - III</li><li>V - I - IV - II - III</li><li>II - V - IV - I - III</li><li>I - IV - II - V - III</li><li>IV - V - II - I - III</li></ol>
+</article>
+<article id="p90">
+<h3><a href="#p90">Pregunta 90</a></h3><div class="stem">Las olas son efectos de:</div>
+<ol class="wide" type="A"><li>La diferencia de densidad de las aguas marinas.</li><li>La diferencia de temperatura del mar.</li><li>Del movimiento de rotación de la Tierra.</li><li>Diferencia del nivel de las aguas marinas.</li><li>La energía eólica.</li></ol>
+</article>
+<article id="p91">
+<h3><a href="#p91">Pregunta 91</a></h3><div class="stem">Respecto de las centrales hidroeléctricas del Perú, relacione correctamente:<div class="table"><table><tr><td>1. Huinco</td><td>a - Río Mantaro</td></tr><tr><td>2. Machu Picchu</td><td>b - Río Jequetepeque</td></tr><tr><td>3. Antunez de Mayolo</td><td>c - Río Rímac</td></tr><tr><td>4. Gallito Ciego</td><td>d - Río Urubamba</td></tr></table></div></div>
+<ol class="short" type="A"><li>1c, 2a, 3d, 4b</li><li>1c, 2d, 3a, 4b</li><li>1a, 2c, 3d, 4b</li><li>1b, 2c, 3a, 4d</li><li>1c, 2a, 3b, 4d</li></ol>
+</article>
+<article id="p92">
+<h3><a href="#p92">Pregunta 92</a></h3><div class="stem">¿Cuáles son los departamentos donde se encuentran yacimientos de cobre?</div>
+<ol class="wide" type="A"><li>Moquegua, Puno, Cusco</li><li>Piura, Moquegua, Ica</li><li>Pasco, Ica, Madre de Dios</li><li>Cusca, Ucayali, Amazonas</li><li>Arequipa, Moquegua, Tacna</li></ol>
+</article>
+<article id="p93">
+<h3><a href="#p93">Pregunta 93</a></h3><div class="stem">En el imperio incaico, los pobladores que eran trasladados hacia otras regiones para cumplir tareas asignadas por el Estado, pero sin perder su vinculo de parentesco con su ayllu se llamaban</div>
+<ol class="short" type="A"><li>mitimaes.</li><li>curacas.</li><li>yanas.</li><li>acllas</li><li>hatun runas.</li></ol>
+</article>
+<article id="p94">
+<h3><a href="#p94">Pregunta 94</a></h3><div class="stem">El metal precioso que más se explota en el Perú es</div>
+<ol class="short" type="A"><li>la plata.</li><li>el diamante.</li><li>la turquesa.</li><li>el zafiro.</li><li>el oro.</li></ol>
+</article>
+<article id="p95">
+<h3><a href="#p95">Pregunta 95</a></h3><div class="stem">¿Cuál es el organismo constitucional encargado de supervisar la ejecución del Presupuesto de la República?</div>
+<ol class="wide" type="A"><li>Poder Judicial.</li><li>Contralorla General de la República.</li><li>Superintendencia de Banca y Seguros.</li><li>Banco Central de Reserva.</li><li>Consejo Nacional de la Magistratura.</li></ol>
+</article>
+<article id="p96">
+<h3><a href="#p96">Pregunta 96</a></h3><div class="stem">La fórmula ~ (p → q) es equivalente a:<br>I. p ∧ ~ q<br>II. ~ P ∧ q<br>III. ~ (~ P ∧ ~ q)</div>
+<ol class="short" type="A"><li>solo I</li><li>I y II</li><li>II y III</li><li>I y III</li><li>solo II</li></ol>
+</article>
+<article id="p97">
+<h3><a href="#p97">Pregunta 97</a></h3><div class="stem">La personalidad se define como</div>
+<ol class="wide" type="A"><li>la manera de pensar, sentir y actuar de un grupo social.</li><li>los rasgos caracterfsticos en la manera de ser, pensar, sentir y actuar de una persona.</li><li>un atributo biológico exclusivo.</li><li>un atributo social de la persona.</li><li>la capacidad para actuar de un sujeto.</li></ol>
+</article>
+<article id="p98">
+<h3><a href="#p98">Pregunta 98</a></h3><div class="stem">Señale cuál de los siguientes investigadores está relacionado directamente con los estudios arqueológicos sobre Caral.</div>
+<ol class="short" type="A"><li>Marla Rostworowski</li><li>Julio C. Tello</li><li>Marla Reiche</li><li>Ruth Shady</li><li>Wálter Alva</li></ol>
+</article>
+<article id="p99">
+<h3><a href="#p99">Pregunta 99</a></h3><div class="stem">Indique el país que no forma parte del grupo denominado los "Tigres de Asia".</div>
+<ol class="short" type="A"><li>Hong Kong</li><li>Corea del Sur</li><li>Japón</li><li>Singapur</li><li>Tailandia</li></ol>
+</article>
+<article id="p100">
+<h3><a href="#p100">Pregunta 100</a></h3><div class="stem">El Protocolo de Kyoto tiene como objetivo principal</div>
+<ol class="wide" type="A"><li>la búsqueda de una política alternativa al neoliberalismo.</li><li>la batalla contra la pobreza extrema en los paises subdesarrollados.</li><li>el manejo de las emisiones de gases del efecto invernadero.</li><li>la lucha contra el terrorismo internacional de los grupos extremistas.</li><li>la búsqueda de la paz sobre la base de un principio de la equidad.</li></ol>
+</article>
+<a href="#inicio" class="link">↑ Volver al inicio</a></main>
+<footer><div class="wrap flex foot">
+ <span>Banco UNI · Proyecto independiente</span>
+ <span class="footnote"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8-1M12 15v2"/></svg>Acceso libre</span>
+</div></footer>
+<script>
+const $ = selector => document.querySelector(selector);
+const root = document.documentElement;
+function read(key, fallback) {
+  try {return JSON.parse(localStorage.getItem('banco-'+key)) ?? fallback}
+  catch {return fallback}
+}
+function remember(key, value) {
+  try {localStorage.setItem('banco-'+key, value)} catch {}
+}
+function labelTheme(){
+  const label = root.dataset.theme === 'dark' ? 'Activar modo claro' : 'Activar modo oscuro';
+  $('#theme').setAttribute('aria-label', label);
+  $('#theme').title = label;
+}
+$('#theme').onclick = () => {
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  remember('tema', root.dataset.theme === 'dark' ? 'oscuro' : 'claro');
+  labelTheme();
+};
+labelTheme();
+
+if (new URLSearchParams(location.search).get('desde') === 'guardados') {
+  $('#back').href = '../../#guardados';
+  $('#back').textContent = '← Volver a guardados';
+}
+for (const select of document.querySelectorAll('.jump select')) {
+  select.onchange = () => {
+    const id = select.value;
+    if (!id) return;
+    select.selectedIndex = 0;
+    if (location.hash === '#' + id) document.getElementById(id).scrollIntoView();
+    else location.hash = id;
+  };
+}
+</script>
+</body>
+</html>

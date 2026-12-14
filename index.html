@@ -239,6 +239,7 @@ footer{color:var(--sub);font-size:13px}
    </svg>
    <h2 id="status">Aún no hay exámenes</h2>
    <p id="detail">Los exámenes IEN aparecerán aquí cuando se publiquen.</p>
+    <p id="note21" hidden><a style="color:var(--blue)" href="https://www.docsity.com/es/docs/reglamento-uni-2021-2/10494653/" target="_blank" rel="noopener noreferrer">Consultar el reglamento de admisión ↗</a></p>
    <button class="link" id="reset" hidden>Limpiar búsqueda</button>
   </div>
  </section>
@@ -264,7 +265,8 @@ const examenes = [
   {id:'2020', anio:2020, titulo:'IEN 2020', total:60, url:'ien/2020/'},
   {id:'2015', anio:2015, titulo:'IEN 2015', total:65, url:'ien/2015/'},
   {id:'2017', anio:2017, titulo:'IEN 2017', total:100, url:'ien/2017/'},
-  {id:'2026', anio:2026, titulo:'IEN 2026', total:60, url:'ien/2026/'}
+  {id:'2026', anio:2026, titulo:'IEN 2026', total:60, url:'ien/2026/'},
+  {id:'2022', anio:2022, titulo:'IEN 2022', total:40, url:'ien/2022/'}
 ];
 const $ = selector => document.querySelector(selector);
 const root = document.documentElement;
@@ -299,7 +301,7 @@ function card(exam){
   const row = element('div', null, 'exam flex');
   const link = element('a', exam.titulo);
   link.href = exam.url + (savedOnly ? '?desde=guardados' : '');
-  link.append(element('small', (exam.anio < 2017 ? 'Concurso Nacional Escolar · ' : 'Ingreso Escolar Nacional · ') + exam.total + ' preguntas'));
+  link.append(element('small', (exam.anio === 2022 ? 'Reconstrucción del IEN · ' : exam.anio < 2017 ? 'Concurso Nacional Escolar · ' : 'Ingreso Escolar Nacional · ') + exam.total + ' preguntas'));
   const save = element('button', null, 'square');
   save.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>';
   function label(){
@@ -332,8 +334,9 @@ function render(){
   $('#folder').setAttribute('visibility', term || savedOnly ? 'hidden' : 'visible');
   $('#emptyIcon').setAttribute('visibility', term || savedOnly ? 'visible' : 'hidden');
   $('#emptyIcon').setAttribute('href', term ? '#magnify' : '#bookmark');
-  $('#status').textContent = term ? 'Sin resultados' : savedOnly ? 'Aún no tienes exámenes guardados' : 'Aún no hay exámenes';
-  $('#detail').textContent = term ? 'Prueba con otro año o limpia la búsqueda.' : savedOnly ?
+  $('#status').textContent = term === '2021' && !savedOnly ? 'IEN 2021-1' : term ? 'Sin resultados' : savedOnly ? 'Aún no tienes exámenes guardados' : 'Aún no hay exámenes';
+  $('#note21').hidden = term !== '2021' || savedOnly;
+  $('#detail').textContent = term === '2021' && !savedOnly ? 'La UNI reasignó las vacantes del IEN 2021-1 a la modalidad ordinaria. No se ha identificado un cuadernillo escolar de ese proceso.' : term ? 'Prueba con otro año o limpia la búsqueda.' : savedOnly ?
     'Usa el marcador de un examen para guardarlo en este navegador.' :
     'Los exámenes IEN aparecerán aquí cuando se publiquen.';
 }

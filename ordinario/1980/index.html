@@ -130,12 +130,8 @@ th{background:var(--hover)}
 }
 .jump .gotokeys{font-size:14px;font-weight:600;width:auto;padding-inline:15px}
 #claves{scroll-margin-top:85px;margin-top:44px}
-#claves p,.review,dialog p{line-height:1.65}
+#claves p,dialog p{line-height:1.65}
 #claves>p{color:var(--sub)}
-.review{margin:18px 0 24px;padding:14px 18px;background:var(--hover);border-radius:12px;font-size:15px}
-.review p{margin:12px 0}
-.review summary{cursor:pointer;font-weight:600}
-.review a{color:var(--blue);text-decoration:underline}
 table.keys{width:100%;table-layout:fixed;font-variant-numeric:tabular-nums;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .keys th,.keys td{text-align:center;padding:4px 0;border:0}
 .keys th{background:var(--wash);padding:12px 0}
@@ -156,13 +152,12 @@ dialog .link{width:fit-content}
  .jump select{font-size:13px;padding-inline:2px}
  .jump a:last-child{display:none}
  .keys a,.keys button{width:50%}
- .review{font-size:14px;padding:12px}
 }
 @media print{
  #claves{break-before:page;margin:0}
  .keys td,.keys th{padding:2px}
  .keys a,.keys button{min-height:0}
- .review,#claves>p{display:none}
+ #claves>p{display:none}
 }
 
 math{font-family:math}
@@ -198,7 +193,7 @@ li img{max-width:100%;margin:0}
 .medium{grid-template-columns:repeat(auto-fit,minmax(min(100%,192px),1fr))}
 
 main{min-width:0}
-.stem,.review,.review p,li>span,#reasonText{overflow-wrap:anywhere}
+.stem,li>span,#reasonText{overflow-wrap:anywhere}
 .stem,li>span{max-width:100%}
 .stem svg.plot{display:block}
 .stem math,li math{margin-block:.3em}
@@ -212,11 +207,7 @@ main{min-width:0}
 .sectionKeys{scroll-margin-top:85px;margin:30px 0 10px;display:block;font-size:18px;line-height:1.4}
 .sectionKeys span{color:var(--blue)}
 .keys{margin-bottom:12px}
-#claves .review p{margin-top:4px}
-#claves .review strong{margin-top:18px}
-#claves .review strong:first-of-type{margin-top:10px}
 #reasonTitle{padding-right:15px}
-details.review{overflow-x:auto}
 .jump a.gotokeys{flex:none}
 #reasonText:focus{outline:none}
 .stem small{color:var(--sub)}
@@ -243,7 +234,7 @@ details.review{overflow-x:auto}
  .keys th,.keys td{padding:0;font-size:10pt}
  .sectionKeys{font-size:12pt;margin:10px 0 4px}
  .stem,li>span{overflow:visible}
- .intro a,.review,.intro .source{display:none}
+ .intro a,.intro .source{display:none}
 }
 </style>
 </head>
@@ -529,16 +520,6 @@ Cada prueba tiene su propia numeración del 1 al 40.</div></div>
 <div class="overline">Ordinario 1980 · Edición revisada</div>
 <h2 id="keyTitle">Tabla de claves</h2>
 <p>Busca la prueba correspondiente. Selecciona el número para volver a la pregunta o la letra para consultar su justificación.</p>
-<details class="review"><summary>Notas de la revisión</summary>
-<p>Las claves corresponden a la edición revisada de Banco UNI. Puedes consultar la <a href="original.html">transcripción de referencia</a> para comparar los enunciados y las alternativas.</p>
-<strong>Prueba I · Humanidades</strong><p>La pregunta 2 se refiere a 1980. En la 6 se precisó el concepto de confederación de Estados y se incluyó su nombre en la opción E. En la 7 se aclaró el ámbito del derecho civil y se corrigió la clave de A a B. Se normalizaron la ortografía y la concordancia.</p>
-<strong>Prueba I · Aritmética</strong><p>En la 9 se precisó el inicio del conteo. En la 10 el impreso repite el 2 en A y B. Se dejó el 2 en B, como indica el solucionario. En la 12 se añadió la condición de que ambos números sean impares, pues tanto 135 y 225 como 180 y 225 cumplen el enunciado original y dan resultados distintos. El solucionario declara mal planteada la 15. Los porcentajes por examen implican que el 37,5 % de quienes aprobaron al menos dos exámenes aprobó los tres, en contradicción con el 20 % final. Se retiró ese dato y se sustituyó la opción E por el porcentaje pedido respecto de quienes aprobaron solo uno. También se aclararon la base de partida en la 11, la fracción positiva e irreducible en la 13, el denominador fijo en la 17, el truncamiento y el número de términos de la 18, el interés simple en la 19, los dígitos distintos y no nulos de la 22 y el menor entero positivo en la 23. Se ajustó la puntuación.</p>
-<strong>Prueba I · Álgebra</strong><p>En Álgebra, las preguntas 25 y 26 se plantean como límites porque las fracciones no están definidas en los puntos indicados. Se conservó la fórmula impresa de la 25, distinta de la usada en el solucionario. Se precisaron los dominios o el procedimiento en 27, 30, 31, 35, 37 y 40. En la 32 se usaron llaves para los conjuntos y en la 35 se sustituyó la opción D, duplicada de B. En la 38 se restituyó el término central según el desarrollo del solucionario. En la 39 se admitió explícitamente la posibilidad de que no existan raíces reales. Las claves corregidas frente al solucionario son 26 (C), 32 (A), 36 (B) y 39 (D).</p>
-<strong>Prueba II · Geometría</strong><p>En la 5 se precisó el extremo de cada paralela y en la 6 se identificó el tetraedro que describe el solucionario. En la 7 se corrigió el sentido de la prolongación para que la relación de áreas sea posible. En la 9 la clave cambia de A a E porque el máximo se alcanza con un cuadrado de lado 6. En la 12 se unificaron las unidades en centímetros. En las preguntas 14, 16 y 20 se precisó la ubicación de los puntos o de los triángulos. En la 17 se restituyó la raíz cuadrada del radio de acuerdo con el solucionario. Con el radio 2 impreso, ninguna alternativa coincide.</p>
-<strong>Prueba II · Trigonometría</strong><p>En la 21 se restituyeron los argumentos de los senos que faltan en el impreso. En la 24 se pide el valor positivo, pues la ecuación admite dos raíces. En la 25 se especificaron radios distintos y la tangente común exterior. En la 30 se corrigió la opción B porque la raíz negativa no satisface la ecuación original. Se precisaron los dominios en la 22 y la 39, se aclaró la referencia a las tangentes en la 31 y se ajustó la redacción de las preguntas 26, 27, 35 y 37. La copia disponible omite la continuación de la solución 26 y la solución 27. Ambas claves se calcularon directamente.</p>
-<strong>Prueba III · Física</strong><p>En Física se redibujaron las figuras. Se precisó el origen del magnetismo en la 3. La 4 se adaptó en ambas versiones a una partícula fluorescente y conserva la cinemática. En la 6 se explicitó la traslación del bloque central y en la 9, el equilibrio de la balanza en vacío. Se unificó la notación del peso en la 10, se restituyeron la incógnita y el vértice <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> en la 12 y se usó la relación relativista del fotón en la 16. En la 18, según el desarrollo del solucionario, se tomó una rendija de 0,6 mm y se pidió el primer mínimo. Con los 0,6 m impresos, varias alternativas representan mínimos. También se aclararon unidades, supuestos y redacción.</p>
-<strong>Prueba III · Química</strong><p>En la 21 se restituyó la coma decimal de la masa inicial (2,500 g) y en la 29 se completó la presión del yodo (0,10 atm) según los cálculos del solucionario. Se corrigieron los valores de las opciones 22 D y 35 B al redondear sin truncar resultados intermedios. En la 31 se sustituyó «propano» por «propeno», pues el propano ya está saturado, y se corrigió el doble enlace del eteno en C. Las fórmulas estructurales de la 31 y la 34 se escribieron en forma semidesarrollada. En la 37 se actualizaron las descripciones del espín y los orbitales para que solo E sea falsa. Se precisaron condiciones y términos en las preguntas 25, 26, 28, 36, 38 y 40, y se normalizaron ortografía, unidades y notación. Las letras de las claves coinciden con el solucionario.</p>
-</details>
 <h3 class="sectionKeys" id="claves1"><span>Prueba I</span> · Humanidades, Aritmética y Álgebra</h3>
 <table class="keys" aria-labelledby="claves1"><thead><tr><th scope="col">1–10</th><th scope="col">11–20</th><th scope="col">21–30</th><th scope="col">31–40</th></tr></thead><tbody>
 <tr><td><a href="#p1-1" aria-label="Humanidades, pregunta 1">1</a><button data-n="1-1" data-title="Humanidades · Pregunta 1" aria-haspopup="dialog" aria-label="Humanidades, pregunta 1, clave D. Ver justificación">D</button></td><td><a href="#p1-11" aria-label="Aritmética, pregunta 11">11</a><button data-n="1-11" data-title="Aritmética · Pregunta 11" aria-haspopup="dialog" aria-label="Aritmética, pregunta 11, clave B. Ver justificación">B</button></td><td><a href="#p1-21" aria-label="Aritmética, pregunta 21">21</a><button data-n="1-21" data-title="Aritmética · Pregunta 21" aria-haspopup="dialog" aria-label="Aritmética, pregunta 21, clave A. Ver justificación">A</button></td><td><a href="#p1-31" aria-label="Álgebra, pregunta 31">31</a><button data-n="1-31" data-title="Álgebra · Pregunta 31" aria-haspopup="dialog" aria-label="Álgebra, pregunta 31, clave B. Ver justificación">B</button></td></tr>

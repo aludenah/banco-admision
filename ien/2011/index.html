@@ -132,12 +132,8 @@ th{background:var(--hover)}
 }
 .jump .gotokeys{font-size:14px;font-weight:600;width:auto;padding-inline:15px}
 #claves{scroll-margin-top:85px;margin-top:44px}
-#claves p,.review,dialog p{line-height:1.65}
+#claves p,dialog p{line-height:1.65}
 #claves>p{color:var(--sub)}
-.review{margin:18px 0 24px;padding:14px 18px;background:var(--hover);border-radius:12px;font-size:15px}
-.review p{margin:12px 0}
-.review summary{cursor:pointer;font-weight:600}
-.review a{color:var(--blue);text-decoration:underline}
 table.keys{width:100%;table-layout:fixed;font-variant-numeric:tabular-nums;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .keys th,.keys td{text-align:center;padding:4px 0;border:0}
 .keys th{background:var(--wash);padding:12px 0}
@@ -158,13 +154,12 @@ dialog .link{width:fit-content}
  .jump select{font-size:13px;padding-inline:2px}
  .jump a:last-child{display:none}
  .keys a,.keys button{width:50%}
- .review{font-size:14px;padding:12px}
 }
 @media print{
  #claves{break-before:page;margin:0}
  .keys td,.keys th{padding:2px}
  .keys a,.keys button{min-height:0}
- .review,#claves>p{display:none}
+ #claves>p{display:none}
 }
 
 math{font-family:math}
@@ -395,9 +390,6 @@ li img{max-width:100%;margin:0}
 <div class="overline">IEN 2011 · Edición revisada</div>
 <h2 id="keyTitle">Tabla de claves</h2>
 <p>Selecciona el número para volver a la pregunta o la letra para ver su justificación.</p>
-<details class="review"><summary>Notas de la revisión</summary>
-<p>Las claves corresponden a esta edición de Banco UNI. Puedes compararla con la <a href="original.html">transcripción de referencia</a>.</p>
-<p>La revisión cambia las claves 11, 19, 26 y 35 respecto del solucionario de la UNI. En la 34 se completó la alternativa E y en la 35 se tomó como unidad el millón de dólares indicado en la gráfica. Se precisaron el sólido de la 25 y las opciones de suficiencia, los resultados numéricos de la 29 y la 41, y la definición de indigenismo en la 60. Se normalizaron la notación y la puntuación.</p></details>
 <table class="keys" aria-label="Respuestas de las preguntas 1 a 65"><thead><tr><th scope="col">1–22</th><th scope="col">23–44</th><th scope="col">45–65</th></tr></thead><tbody><tr><td><a href="#p1" aria-label="Ir a la pregunta 1">1</a><button data-n="1" aria-haspopup="dialog" aria-label="Pregunta 1, clave C. Ver justificación">C</button></td><td><a href="#p23" aria-label="Ir a la pregunta 23">23</a><button data-n="23" aria-haspopup="dialog" aria-label="Pregunta 23, clave C. Ver justificación">C</button></td><td><a href="#p45" aria-label="Ir a la pregunta 45">45</a><button data-n="45" aria-haspopup="dialog" aria-label="Pregunta 45, clave D. Ver justificación">D</button></td></tr>
 <tr><td><a href="#p2" aria-label="Ir a la pregunta 2">2</a><button data-n="2" aria-haspopup="dialog" aria-label="Pregunta 2, clave A. Ver justificación">A</button></td><td><a href="#p24" aria-label="Ir a la pregunta 24">24</a><button data-n="24" aria-haspopup="dialog" aria-label="Pregunta 24, clave C. Ver justificación">C</button></td><td><a href="#p46" aria-label="Ir a la pregunta 46">46</a><button data-n="46" aria-haspopup="dialog" aria-label="Pregunta 46, clave D. Ver justificación">D</button></td></tr>
 <tr><td><a href="#p3" aria-label="Ir a la pregunta 3">3</a><button data-n="3" aria-haspopup="dialog" aria-label="Pregunta 3, clave B. Ver justificación">B</button></td><td><a href="#p25" aria-label="Ir a la pregunta 25">25</a><button data-n="25" aria-haspopup="dialog" aria-label="Pregunta 25, clave D. Ver justificación">D</button></td><td><a href="#p47" aria-label="Ir a la pregunta 47">47</a><button data-n="47" aria-haspopup="dialog" aria-label="Pregunta 47, clave D. Ver justificación">D</button></td></tr>

@@ -132,12 +132,8 @@ th{background:var(--hover)}
 }
 .jump .gotokeys{font-size:14px;font-weight:600;width:auto;padding-inline:15px}
 #claves{scroll-margin-top:85px;margin-top:44px}
-#claves p,.review,dialog p{line-height:1.65}
+#claves p,dialog p{line-height:1.65}
 #claves>p{color:var(--sub)}
-.review{margin:18px 0 24px;padding:14px 18px;background:var(--hover);border-radius:12px;font-size:15px}
-.review p{margin:12px 0}
-.review summary{cursor:pointer;font-weight:600}
-.review a{color:var(--blue);text-decoration:underline}
 table.keys{width:100%;table-layout:fixed;font-variant-numeric:tabular-nums;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .keys th,.keys td{text-align:center;padding:4px 0;border:0}
 .keys th{background:var(--wash);padding:12px 0}
@@ -158,13 +154,12 @@ dialog .link{width:fit-content}
  .jump select{font-size:13px;padding-inline:2px}
  .jump a:last-child{display:none}
  .keys a,.keys button{width:50%}
- .review{font-size:14px;padding:12px}
 }
 @media print{
  #claves{break-before:page;margin:0}
  .keys td,.keys th{padding:2px}
  .keys a,.keys button{min-height:0}
- .review,#claves>p{display:none}
+ #claves>p{display:none}
 }
 
 math{font-family:math}
@@ -412,12 +407,6 @@ li:before{flex:none}
 <div class="overline">IEN 2009 · Edición revisada</div>
 <h2 id="keyTitle">Tabla de claves</h2>
 <p>Selecciona el número para volver a la pregunta o la letra para ver su justificación.</p>
-<details class="review"><summary>Notas de la revisión</summary>
-<p>Las claves corresponden a esta edición de Banco UNI. Puedes cotejarla con la <a href="original.html">transcripción de la recopilación</a> y el <a href="https://admision.uni.edu.pe/wp-content/uploads/2022/11/solucionario20091.pdf#page=113">documento de la UNI</a>.</p>
-<p>Las preguntas <a href="#p30">30</a> y <a href="#p32">32</a> se reconstruyeron con el material de la UNI. Las figuras se redibujaron y se precisaron los criterios de algunas analogías y series.</p>
-<p>En la <a href="#p40">40</a>, las frecuencias publicadas suman 146, aunque el enunciado indica 150. Se corrigió el total. En la <a href="#p42">42</a> se conservaron las opciones de Delta, que incluyen la representación correcta en base 16.</p>
-<p>Se ajustó el redondeo en las preguntas <a href="#p45">45</a> y <a href="#p57">57</a>. La rapidez de la 57 es 25,06 m/s a centésimas. En la <a href="#p48">48</a> se distingue el borde incluido del excluido.</p>
-<p>Se precisaron las condiciones de varios ejercicios y se revisaron los enunciados científicos, en especial las afirmaciones sobre leyes y teorías de la <a href="#p61">61</a>. La <a href="#p75">75</a> se refiere a la reunión de 2008.</p></details>
 <table class="keys" aria-label="Respuestas de las preguntas 1 a 75">
 <thead><tr><th scope="col">1–25</th><th scope="col">26–50</th><th scope="col">51–75</th></tr></thead><tbody><tr><td><a href="#p1" aria-label="Ir a la pregunta 1">1</a><button data-n="1" aria-haspopup="dialog" aria-label="Pregunta 1, clave E. Ver justificación">E</button></td><td><a href="#p26" aria-label="Ir a la pregunta 26">26</a><button data-n="26" aria-haspopup="dialog" aria-label="Pregunta 26, clave C. Ver justificación">C</button></td><td><a href="#p51" aria-label="Ir a la pregunta 51">51</a><button data-n="51" aria-haspopup="dialog" aria-label="Pregunta 51, clave B. Ver justificación">B</button></td></tr>
 <tr><td><a href="#p2" aria-label="Ir a la pregunta 2">2</a><button data-n="2" aria-haspopup="dialog" aria-label="Pregunta 2, clave B. Ver justificación">B</button></td><td><a href="#p27" aria-label="Ir a la pregunta 27">27</a><button data-n="27" aria-haspopup="dialog" aria-label="Pregunta 27, clave D. Ver justificación">D</button></td><td><a href="#p52" aria-label="Ir a la pregunta 52">52</a><button data-n="52" aria-haspopup="dialog" aria-label="Pregunta 52, clave B. Ver justificación">B</button></td></tr>

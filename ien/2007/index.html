@@ -132,12 +132,8 @@ th{background:var(--hover)}
 }
 .jump .gotokeys{font-size:14px;font-weight:600;width:auto;padding-inline:15px}
 #claves{scroll-margin-top:85px;margin-top:44px}
-#claves p,.review,dialog p{line-height:1.65}
+#claves p,dialog p{line-height:1.65}
 #claves>p{color:var(--sub)}
-.review{margin:18px 0 24px;padding:14px 18px;background:var(--hover);border-radius:12px;font-size:15px}
-.review p{margin:12px 0}
-.review summary{cursor:pointer;font-weight:600}
-.review a{color:var(--blue);text-decoration:underline}
 table.keys{width:100%;table-layout:fixed;font-variant-numeric:tabular-nums;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .keys th,.keys td{text-align:center;padding:4px 0;border:0}
 .keys th{background:var(--wash);padding:12px 0}
@@ -158,13 +154,12 @@ dialog .link{width:fit-content}
  .jump select{font-size:13px;padding-inline:2px}
  .jump a:last-child{display:none}
  .keys a,.keys button{width:50%}
- .review{font-size:14px;padding:12px}
 }
 @media print{
  #claves{break-before:page;margin:0}
  .keys td,.keys th{padding:2px}
  .keys a,.keys button{min-height:0}
- .review,#claves>p{display:none}
+ #claves>p{display:none}
 }
 
 math{font-family:math}
@@ -633,13 +628,6 @@ mover.math-bar > mo:last-child{opacity:0}
 <div class="overline">IEN 2007 · Edición revisada</div>
 <h2 id="keyTitle">Tabla de claves</h2>
 <p>Selecciona el número para volver a la pregunta o la letra para ver su justificación.</p>
-<details class="review">
-<summary>¿Qué cambió respecto del anexo de la UNI?</summary>
-<p>Esta es una revisión de Banco UNI. Dos letras difieren del anexo. En la <a href="#p41">41</a> se pasa de D a B al aplicar la misma regla en las tres filas. En la <a href="#p65">65</a> se pasa de C a A al tomar <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math> como base. El examen no precisaba los lados iguales.</p>
-<p>También se corrigieron alternativas sin cambiar su letra. En la <a href="#p22">22</a> se completó la secuencia, en la <a href="#p52">52</a> se incluyó <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>3</mn><mn>8</mn></mfrac><annotation encoding="application/x-tex">\frac38</annotation></semantics></math>, en la <a href="#p66">66</a> se incluyó 65,1° y en la <a href="#p73">73</a> se especificó <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><mn>10</mn><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">/</mi><msup><mi mathvariant="normal">s</mi><mn mathvariant="normal">2</mn></msup></mrow></mrow><annotation encoding="application/x-tex">g=10\,\mathrm{m/s^2}</annotation></semantics></math> y se incluyó 44,8 N.</p>
-<p>Se corrigieron erratas y se precisaron algunos supuestos, como el formato de 24 horas de la <a href="#p55">55</a>. En la <a href="#p85">85</a> se aplicó la ortografía actual y en la <a href="#p87">87</a> se sustituyó una alternativa porque las cinco describían problemas ambientales.</p>
-<a href="original.html">Consultar la transcripción original ↗</a>
-</details>
 <table class="keys" aria-label="Respuestas de las preguntas 1 a 100">
 <thead><tr><th scope="col">1–25</th><th scope="col">26–50</th><th scope="col">51–75</th><th scope="col">76–100</th></tr></thead>
 <tbody><tr><td><a href="#p1" aria-label="Ir a la pregunta 1">1</a><button data-n="1" data-why="Desacatar una orden equivale a incumplirla." aria-haspopup="dialog" aria-label="Pregunta 1, clave E. Ver justificación">E</button></td><td><a href="#p26" aria-label="Ir a la pregunta 26">26</a><button data-n="26" data-why="Hay 158 personas bailando. Al dividirlas en parejas resultan 79 hombres." aria-haspopup="dialog" aria-label="Pregunta 26, clave B. Ver justificación">B</button></td><td><a href="#p51" aria-label="Ir a la pregunta 51">51</a><button data-n="51" aria-haspopup="dialog" aria-label="Pregunta 51, clave B. Ver justificación">B</button></td><td><a href="#p76" aria-label="Ir a la pregunta 76">76</a><button data-n="76" aria-haspopup="dialog" aria-label="Pregunta 76, clave A. Ver justificación">A</button></td></tr>

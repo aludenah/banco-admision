@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Banco UNI · Exámenes de admisión IEN</title>
-<meta name="description" content="Archivo de acceso libre de exámenes de admisión de la Universidad Nacional de Ingeniería, modalidad Ingreso Escolar Nacional (IEN).">
+<title>Banco UNI · Exámenes de admisión</title>
+<meta name="description" content="Archivo de acceso libre de exámenes de admisión de la Universidad Nacional de Ingeniería, en las modalidades Ingreso Escolar Nacional (IEN) y admisión ordinaria.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%232750dd'/%3E%3Cpath fill='white' d='M5 8q7 0 12 4v17q-5-4-12-4zm26 0q-7 0-12 4v17q5-4 12-4z'/%3E%3C/svg%3E">
 <script>try { if(localStorage.getItem('banco-tema')==='oscuro') document.documentElement.dataset.theme='dark' } catch {}</script>
 <style>
@@ -112,6 +112,32 @@ footer{color:var(--sub);font-size:13px}
  .foot{font-size:12px;min-height:64px}
 }
 @media(max-width:355px){.tools{gap:8px}.views .square{width:32px}.sort select{padding-left:32px;padding-right:30px}.sort .icon{left:7px}.sort .down{left:auto;right:8px}.foot{font-size:11px}}
+
+.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:0 0 40px}
+.choice{display:flex;align-items:center;gap:20px;padding:32px 28px;border-radius:18px;border:1px solid var(--line);transition:border-color .15s,background .15s}
+.choice:hover,.choice:focus-visible{border-color:var(--outline);background:var(--hover)}
+.choice .symbol{display:grid;place-items:center;width:68px;height:68px;flex:none;border-radius:18px;color:var(--blue);background:var(--wash)}
+.symbol svg{width:39px;height:39px;stroke-width:1.45}
+.choice strong{display:block;letter-spacing:-.04em;font-size:clamp(24px,2.3vw,30px);line-height:1.2}
+.choice small{display:block;font-size:16px;color:var(--sub);margin-top:5px}
+.choice .arrow{color:var(--blue);margin-left:auto;width:24px;height:24px}
+#change{margin:0 0 20px;align-self:flex-start;min-height:30px}
+#results.single{margin-top:0;grid-template-columns:1fr}
+#results.single .exam{padding:22px 24px}
+#results.single a:after{content:'Ver examen →';display:block;font-size:14px;font-weight:600;margin-top:14px;color:var(--blue)}
+#title:focus{outline:none}
+@media(max-width:950px){
+ .choice{padding:24px 18px;gap:14px}.choice small{font-size:14px}
+ .choice .symbol{height:56px;width:56px;border-radius:15px}.symbol svg{width:33px;height:33px}
+}
+@media(max-width:760px){
+ .choices{grid-template-columns:1fr;gap:14px;margin-bottom:28px}.choice{padding:21px 18px}
+ .choice small{margin-top:3px}#change{margin-bottom:14px}.choice .arrow{width:20px}
+}
+@media(max-width:375px){
+ .choice{padding:17px 12px;gap:11px}.choice small{font-size:13px}
+ .choice .symbol{width:45px;height:45px;border-radius:12px}.symbol svg{width:28px;height:28px}
+}
 </style>
 </head>
 <body>
@@ -141,8 +167,8 @@ footer{color:var(--sub);font-size:13px}
   <div class="hero">
    <div class="hero-copy">
     <div class="overline">Universidad Nacional de Ingeniería</div>
-    <h1 id="title">Exámenes de admisión</h1>
-    <p>Ingreso Escolar Nacional <strong>(IEN)</strong></p>
+    <h1 id="title" tabindex="-1">Exámenes de admisión</h1>
+    <p id="subtitle">Selecciona una modalidad</p>
    </div>
    <!-- Pabellón central, ilustración vectorial -->
    <svg class="campus" aria-hidden="true" viewBox="0 0 560 230" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
@@ -203,7 +229,24 @@ footer{color:var(--sub);font-size:13px}
     <path d="M22 222h176m225 0h137M57 227h503"/>
    </svg>
   </div>
-  <div class="tools" role="group" aria-label="Controles del archivo">
+  <div class="choices" id="modalities" role="group" aria-label="Modalidades de admisión">
+   <a href="#ien" class="choice">
+    <span class="symbol">
+     <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 12 16 5l14 7-14 7z" fill="var(--shade)"/><path d="M7 14.5v8q9 7 18 0v-8M29.5 12v9m-1.5 3 1.5-3 1.5 3"/><path d="m16 12 7 3.5"/></svg>
+    </span>
+    <span><strong>IEN</strong><small>Ingreso Escolar Nacional</small></span>
+    <svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+   </a>
+   <a href="#ordinario" class="choice">
+    <span class="symbol">
+     <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 10 16 3l13 7v2H3z" fill="var(--shade)"/><circle cx="16" cy="8.4" r="1.15"/><path d="M6 12v12m4-12v12m4-12v12m4-12v12m4-12v12m4-12v12M4 24h24v3H4zM2 29h28"/></svg>
+    </span>
+    <span><strong>Ordinario</strong><small>Admisión ordinaria</small></span>
+    <svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+   </a>
+  </div>
+  <a class="link" id="change" href="#examenes" hidden>← Cambiar modalidad</a>
+  <div class="tools" hidden role="group" aria-label="Controles del archivo">
    <div class="search">
     <svg class="icon" aria-hidden="true"><use href="#magnify"/></svg>
     <input id="query" aria-label="Buscar por año" type="search" inputmode="numeric" placeholder="Buscar por año" autocomplete="off" maxlength="4">
@@ -220,7 +263,7 @@ footer{color:var(--sub);font-size:13px}
    </div>
   </div>
   <div id="results" hidden></div>
-  <div class="empty" aria-live="polite">
+  <div class="empty" hidden aria-live="polite">
    <svg class="art" viewBox="0 0 144 112" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true">
     <ellipse cx="72" cy="96" rx="60" ry="6" fill="var(--ghost)" stroke="none"/>
     <path d="M15 43h10m-5-5v10m86-31h8m-4-4v8m14 20h9m-4.5-4.5v9M9 78h5m-2.5-2.5v5" stroke="var(--shadow)"/>
@@ -238,7 +281,7 @@ footer{color:var(--sub);font-size:13px}
     <use id="emptyIcon" href="#bookmark" x="39" y="22" width="66" height="66" fill="var(--shade)" stroke-width=".8" visibility="hidden"/>
    </svg>
    <h2 id="status">Aún no hay exámenes</h2>
-   <p id="detail">Los exámenes IEN aparecerán aquí cuando se publiquen.</p>
+   <p id="detail">Los exámenes de esta modalidad aparecerán aquí.</p>
    <button class="link" id="reset" hidden>Limpiar búsqueda</button>
   </div>
  </section>
@@ -249,7 +292,7 @@ footer{color:var(--sub);font-size:13px}
 </div></footer>
 <script>
 'use strict';
-const examenes = [
+const escolares = [
   {id:'2007', anio:2007, titulo:'IEN 2007', total:100, url:'ien/2007/'},
   {id:'2008', anio:2008, titulo:'IEN 2008', total:80, url:'ien/2008/'},
   {id:'2009', anio:2009, titulo:'IEN 2009', total:75, url:'ien/2009/'},
@@ -271,6 +314,10 @@ const examenes = [
   {id:'2025', anio:2025, titulo:'IEN 2025', total:60, url:'ien/2025/'},
   {id:'2026', anio:2026, titulo:'IEN 2026', total:60, url:'ien/2026/'},
   {id:'2027', anio:2027, titulo:'IEN 2027', total:60, url:'ien/2027/'}
+];
+const examenes = [
+  ...escolares.map(exam => ({...exam, modalidad:'ien'})),
+  {id:'ordinario-1980', modalidad:'ordinario', anio:1980, titulo:'Ordinario 1980', total:120, url:'ordinario/1980/'}
 ];
 const $ = selector => document.querySelector(selector);
 const root = document.documentElement;
@@ -295,6 +342,7 @@ labelTheme();
 const saved = new Set(read('guardados', []));
 const query = $('#query');
 let savedOnly = false;
+let modalidad = '';
 function element(tag, label, className){
   const node = document.createElement(tag);
   if(label != null) node.textContent = label;
@@ -305,7 +353,7 @@ function card(exam){
   const row = element('div', null, 'exam flex');
   const link = element('a', exam.titulo);
   link.href = exam.url + (savedOnly ? '?desde=guardados' : '');
-  link.append(element('small', exam.nota || (exam.anio === 2022 ? 'Reconstrucción del IEN · ' : exam.anio < 2017 ? 'Concurso Nacional Escolar · ' : 'Ingreso Escolar Nacional · ') + exam.total + ' preguntas'));
+  link.append(element('small', exam.nota || (exam.modalidad === 'ordinario' ? '3 pruebas · ' : exam.anio === 2022 ? 'Reconstrucción del IEN · ' : exam.anio < 2017 ? 'Concurso Nacional Escolar · ' : 'Ingreso Escolar Nacional · ') + exam.total + ' preguntas'));
   const save = element('button', null, 'square');
   save.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>';
   function label(){
@@ -325,9 +373,14 @@ function card(exam){
   return row;
 }
 function render(){
+  if (!modalidad && !savedOnly) {
+    $('#results').replaceChildren();
+    $('#results').hidden = $('.empty').hidden = true;
+    return;
+  }
   const term = query.value.trim();
   const direction = $('#order').value === 'asc' ? 1 : -1;
-  const matching = examenes.filter(e => (!savedOnly || saved.has(e.id)) && String(e.anio).includes(term))
+  const matching = examenes.filter(e => (savedOnly ? saved.has(e.id) : e.modalidad === modalidad) && String(e.anio).includes(term))
     .sort((a,b) => direction * (a.anio-b.anio));
   $('#results').replaceChildren(...matching.map(card));
   $('#results').hidden = !matching.length;
@@ -341,24 +394,44 @@ function render(){
   $('#status').textContent = term ? 'Sin resultados' : savedOnly ? 'Aún no tienes exámenes guardados' : 'Aún no hay exámenes';
   $('#detail').textContent = term ? 'Prueba con otro año o limpia la búsqueda.' : savedOnly ?
     'Usa el marcador de un examen para guardarlo en este navegador.' :
-    'Los exámenes IEN aparecerán aquí cuando se publiquen.';
+    'Los exámenes de esta modalidad aparecerán aquí.';
 }
-function route(){
-  const nextSaved = location.hash === '#guardados';
-  if(nextSaved !== savedOnly) query.value = '';
+function route(event){
+  const hash = location.hash;
+  const next = hash === '#ien' ? 'ien' : hash === '#ordinario' ? 'ordinario' : '';
+  const nextSaved = hash === '#guardados';
+  if (next !== modalidad || savedOnly !== nextSaved) query.value = '';
+  modalidad = next;
   savedOnly = nextSaved;
+  const single = modalidad === 'ordinario';
+  const home = !savedOnly && !modalidad;
+  $('#modalities').hidden = !home;
+  $('#change').hidden = !modalidad;
+  $('.tools').hidden = home || single;
+  $('#results').classList.toggle('single', single);
   document.querySelectorAll('.tab').forEach(tab => {
     if(tab.hash === (savedOnly ? '#guardados' : '#examenes')) tab.setAttribute('aria-current','page');
     else tab.removeAttribute('aria-current');
   });
-  $('#title').textContent = savedOnly ? 'Exámenes guardados' : 'Exámenes de admisión';
-  document.title = 'Banco UNI · ' + $('#title').textContent + ' IEN';
+  const title = savedOnly ? 'Exámenes guardados' : single ? 'Admisión ordinaria' :
+    modalidad ? 'Exámenes IEN' : 'Exámenes de admisión';
+  $('#title').textContent = title;
+  $('#subtitle').textContent = home ? 'Selecciona una modalidad' : savedOnly ? 'IEN y ordinario' :
+    single ? 'Exámenes por año' : 'Ingreso Escolar Nacional';
+  document.title = 'Banco UNI · ' + title;
   render();
+  if (event) {
+    window.scrollTo(0,0);
+    $('#title').focus({preventScroll:true});
+  }
 }
 window.addEventListener('pageshow', event => {
   if (event.persisted) {
     try {root.dataset.theme = localStorage.getItem('banco-tema') === 'oscuro' ? 'dark' : 'light'} catch {}
     labelTheme();
+    saved.clear();
+    for (const id of read('guardados', [])) saved.add(id);
+    render();
   }
 });
 function setLayout(list){

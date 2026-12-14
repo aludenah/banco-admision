@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ordinario 1994-II · Banco UNI</title>
+<meta name="description" content="Ordinario 1994-II de la UNI. Selección parcial · 4 preguntas">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%232750dd'/%3E%3Cpath fill='white' d='M5 8q7 0 12 4v17q-5-4-12-4zm26 0q-7 0-12 4v17q5-4 12-4z'/%3E%3C/svg%3E">
+<script>try { if(localStorage.getItem('banco-tema')==='oscuro') document.documentElement.dataset.theme='dark' } catch {}</script>
+<style>
+*{box-sizing:border-box}
+:root{
+ --blue:#2458dc;--ink:#121f3d;--sub:#64718a;--line:#dee4ed;--paper:#fff;--hover:#f5f8fd;
+ --wash:#edf3ff;--sky:#e2edff;--outline:#4876cc;--light:#fafcff;--shade:#c8dcff;
+ --glass:#9dbef9;--shadow:#769fe7;--ghost:#e7efff;--focus:#5688f4;--brand:#2458dc;
+ font:16px/1.5 Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper)
+}
+:root[data-theme=dark]{
+ color-scheme:dark;--paper:#101727;--ink:#eff4ff;--sub:#adbbd4;--line:#303d55;--blue:#8cb1ff;
+ --wash:#1b2a45;--sky:#20355b;--outline:#87a9ee;--light:#233e6b;--shade:#284b80;
+ --glass:#3c609c;--shadow:#577ab2;--ghost:#203356;--hover:#1a2943;--brand:#7ba6ff
+}
+body,h1,h2,p{margin:0}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+a,button,select,input{font:inherit;color:inherit}
+button,a,select{cursor:pointer;-webkit-tap-highlight-color:transparent}
+button{background:none;border:0;padding:0}
+button,a{touch-action:manipulation}
+a{text-decoration:none}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+[hidden]{display:none!important}
+svg{display:block;flex-shrink:0}
+.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(1136px,90%);margin-inline:auto}
+.flex,.brand,.tab,.square,.tools,.search,.sort,.views,.link,.footnote{display:flex;align-items:center}
+header{border-bottom:1px solid var(--line)}
+.bar{height:76px;justify-content:space-between;position:relative}
+.brand{font-size:24px;letter-spacing:-1.05px;font-weight:750;gap:10px;line-height:1}
+.brand b{color:var(--blue);font-weight:inherit}
+.mark{color:var(--brand);width:39px;height:39px}
+nav{position:absolute;inset:0 auto 0 50%;transform:translateX(-50%);gap:32px}
+.tab{position:relative;height:100%;color:var(--sub);gap:9px;font-size:15px;font-weight:550;padding:0 5px}
+.tab[aria-current],.tab:hover,.link,.square:hover{color:var(--blue)}
+.tab[aria-current]:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:3px;border-radius:3px 3px 0 0;background:currentColor}
+.square{height:40px;width:40px;border-radius:9px;justify-content:center;color:var(--sub)}
+.square:hover{background:var(--hover)}
+#theme{color:var(--ink);border:1px solid var(--line);border-radius:50%}
+#theme .icon{width:19px}
+[data-theme=dark] .moon,:root:not([data-theme=dark]) .sun{display:none}
+main{flex:1;display:flex;flex-direction:column}
+.overline{display:flex;align-items:center;gap:10px;letter-spacing:1.55px;color:var(--blue);font-size:11.5px;font-weight:700;text-transform:uppercase}
+.overline:before{content:"";width:24px;height:2px;background:currentColor}
+h1{font-size:clamp(30px,3.72vw,49px);letter-spacing:-.052em;line-height:1.14;margin:14px 0 11px;font-weight:730}
+.link{color:var(--blue);gap:6px;font-weight:550;font-size:14px;margin-top:15px}
+.link:hover{text-decoration:underline}
+footer{color:var(--sub);font-size:13px}
+.foot{border-top:1px solid var(--line);min-height:78px;justify-content:space-between;gap:15px}
+.footnote{gap:8px}
+.footnote .icon{width:16px;height:16px}
+@media(max-width:760px){
+ .bar{height:auto;flex-wrap:wrap;padding-top:16px}.brand{font-size:21px}.mark{width:34px}
+ nav{order:3;position:static;transform:none;flex-basis:100%;height:52px;margin-top:7px;justify-content:space-evenly;gap:0}
+ .tab{font-size:14px;justify-content:center;flex:1}
+ #theme{width:36px;height:36px}
+}
+main{width:min(90%,750px);margin:15px auto 64px}
+#inicio{scroll-margin-top:96px}
+.intro{margin:34px 0 18px}
+.intro p{font-size:14px;letter-spacing:.04em;font-weight:600}
+.source{font-size:14px;color:var(--sub);margin-top:6px}
+.source a, h3 a,.jump a{color:var(--blue)}
+main a:hover{text-decoration:underline}
+.jump{position:sticky;top:0;z-index:3;display:flex;gap:10px;background:var(--paper);padding:14px 0;border-bottom:1px solid var(--line)}
+.jump select,.jump a{height:42px;border-radius:10px;background:var(--paper);border:1px solid var(--line);padding:0 12px;font-size:15px}
+.jump select{flex:1;min-width:0}
+.jump a{display:grid;place-items:center;font-size:22px;width:42px;background:var(--wash);border-color:transparent}
+.jump select:hover,.jump a:hover{border-color:var(--blue);text-decoration:none}
+.area,aside,article{scroll-margin-top:84px}
+.area{margin:44px 0 12px}
+h2{font-size:clamp(20px,3.8vw,26px);letter-spacing:-.03em;line-height:1.25;margin:8px 0}
+aside,.reading{padding:18px 22px;border-radius:12px;background:var(--hover);line-height:1.7}
+aside{margin:16px 0 0}
+aside small{display:block;color:var(--blue);font-weight:600}
+strong{display:block;margin:4px 0}
+.reading{margin:0 0 24px}
+article{font-size:18px;padding:28px 0 32px;line-height:1.72;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+article:target h3 a:first-child{background:var(--wash);padding:2px 10px;border-radius:6px}
+h3{margin:0 0 12px;font-size:16px;display:flex;align-items:center;justify-content:space-between}
+.hint{font-size:14px;font-weight:400;color:var(--sub)}
+ol{display:grid;gap:9px 16px;margin:18px 0 0;padding:0;counter-reset:letter}
+.short{grid-template-columns:repeat(auto-fit,minmax(121px,1fr))}
+li{display:flex;align-items:baseline;gap:9px;counter-increment:letter}
+li:before{content:counter(letter,upper-alpha) ")";font-size:15px;font-weight:600;color:var(--sub);min-width:1.35em}
+img{display:block;max-width:100%;height:auto;margin:20px auto;background:white;border-radius:5px;padding:6px}
+li img{max-width:calc(100% - 34px);margin:0}
+math{font-size:1.13em;math-style:normal}
+li math{margin-block:4px}
+
+.op{display:inline-grid;place-items:center;position:relative;vertical-align:middle;min-width:2.1em;min-height:2.1em;padding:.2em .45em;border:1px solid currentColor;margin:.25em}
+.circle{border-radius:50%;padding:.25em}
+.op:has(.op){width:3.4em;height:3.4em;padding:0}
+.triangle{border:none;width:3em;height:3.5em;padding:1em 0 0}
+.triangle svg{position:absolute;inset:0;width:100%;height:100%}
+.table{margin:20px 0}
+table{border-collapse:collapse;max-width:100%;font-size:16px}
+td,th{padding:7px 14px;border:1px solid var(--line);text-align:left}
+th{background:var(--hover)}
+.chem{margin:2.6em 0 1em}
+.chem>div{margin-bottom:1em}
+.carbon,.nitrogen{position:relative}
+.chem span span{position:absolute;left:50%;transform:translateX(-50%);line-height:1.1;text-align:center}
+.carbon span{bottom:100%}
+.nitrogen span{top:100%}
+.name{display:inline-block;margin:1em 0 0 8.5em}
+@media(max-width:600px){
+ .intro{margin-top:24px}.intro p{font-size:13px}
+ .jump{gap:6px}.jump select{padding:0 5px;font-size:14px}
+ .jump a{padding:0;width:34px}
+ .area{margin-top:30px}
+ article{font-size:17px}
+ aside,.reading{padding:14px}
+ .short{grid-template-columns:repeat(2,1fr);column-gap:10px}
+ td,th{font-size:14px;padding:6px}
+ .foot{font-size:11px}
+}
+@media print{
+ header,footer,.jump,.hint,.link{display:none}
+ main{width:100%;display:block}
+ article,aside{break-inside:avoid;font-size:12pt}
+}
+.jump .gotokeys{font-size:14px;font-weight:600;width:auto;padding-inline:15px}
+#claves{scroll-margin-top:85px;margin-top:44px}
+#claves p,dialog p{line-height:1.65}
+#claves>p{color:var(--sub)}
+table.keys{width:100%;table-layout:fixed;font-variant-numeric:tabular-nums;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.keys th,.keys td{text-align:center;padding:4px 0;border:0}
+.keys th{background:var(--wash);padding:12px 0}
+.keys td{border-top:1px solid var(--line)}
+.keys td+td,.keys th+th{border-left:1px solid var(--line)}
+.keys tr:nth-child(even){background:var(--hover)}
+.keys a,.keys button{width:43%;min-height:40px;display:inline-grid;place-items:center;border-radius:8px}
+.keys a{color:var(--sub)}
+.keys button{color:var(--blue);font-weight:700}
+.keys a:hover,.keys button:hover,.keys button:focus-visible{background:var(--wash)}
+dialog{color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px;width:min(90vw,490px);box-shadow:0 20px 58px #101e3926}
+dialog::backdrop{background:rgba(10,20,46,.42)}
+dialog form button{position:absolute;right:16px;top:16px;width:36px;height:36px;background:var(--hover);border-radius:50%;font-size:22px}
+dialog h2{margin:16px 0 10px}
+dialog .link{width:fit-content}
+@media(max-width:560px){
+ .jump .gotokeys{padding:0 8px;font-size:13px}
+ .jump select{font-size:13px;padding-inline:2px}
+ .jump a:last-child{display:none}
+ .keys a,.keys button{width:50%}
+}
+@media print{
+ #claves{break-before:page;margin:0}
+ .keys td,.keys th{padding:2px}
+ .keys a,.keys button{min-height:0}
+ #claves>p{display:none}
+}
+
+math{font-family:math}
+.op{font-family:inherit}
+.op math{font-size:1.1em}
+.chem math{font-size:1.04em}
+#reasonText{line-height:1.85;overflow-x:auto}
+#reasonText math{margin-block:3px}
+@media(max-width:420px){#reasonText math{font-size:1em}dialog{padding:20px}}
+/* La barra se ajusta a la base completa aunque la fuente no estire el macrón. */
+mover.math-bar > :first-child{border-top:max(1px,.065em) solid currentColor;padding-top:.1em}
+mover.math-bar > mo:last-child{opacity:0}
+
+.plot{margin:20px auto;max-width:100%;height:auto;overflow:visible}
+.ml{display:grid;place-items:center;font-size:16px;line-height:1;height:34px;color:var(--ink)}
+.ml math{margin:0!important}
+ol.art{grid-template-columns:repeat(auto-fit,minmax(min(100%,135px),1fr));gap:15px 5px}
+ol.art li{align-items:center;min-width:0}
+li .plot{margin:0;max-width:calc(100% - 32px)}
+.plotdata{margin:20px auto}
+.plotdata td,.plotdata th{text-align:center}
+.stem,li>span{min-width:0}
+.stem br+math{margin:6px 0}
+li:before{flex:none}
+@media(max-width:480px){
+ ol.art li{display:block}li .plot{max-width:100%;margin:auto}
+}
+@media print{.plot{max-height:215px}}
+
+.stem,.reading,aside,li>span{overflow-x:auto;overflow-y:visible}
+.stem,li>span{padding-block:4px}
+li img{max-width:100%;margin:0}
+.medium{grid-template-columns:repeat(auto-fit,minmax(min(100%,192px),1fr))}
+
+main{min-width:0}
+.stem,li>span,#reasonText{overflow-wrap:anywhere}
+.stem,li>span{max-width:100%}
+.stem svg.plot{display:block}
+.stem math,li math{margin-block:.3em}
+.stem .ml math,li .ml math{margin:0}
+.jump select{min-width:0;flex-basis:0}
+.jump select:first-child{flex-grow:1.15}
+.tag{color:var(--sub);font-size:13px;font-weight:400}
+.intro p{font-weight:500;letter-spacing:normal;font-size:16px}
+.intro .source{line-height:1.65;margin-top:8px}
+.intro .source a{font-weight:600}
+.sectionKeys{scroll-margin-top:85px;margin:30px 0 10px;display:block;font-size:18px;line-height:1.4}
+.sectionKeys span{color:var(--blue)}
+.keys{margin-bottom:12px}
+#reasonTitle{padding-right:15px}
+.jump a.gotokeys{flex:none}
+#reasonText:focus{outline:none}
+.stem small{color:var(--sub)}
+@media(max-width:600px){
+ .intro p{font-size:15px}
+ .overline{letter-spacing:1.2px;font-size:11px}
+ .tag{font-size:12px}
+ .short,.medium{grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr))}
+ .medium{grid-template-columns:repeat(auto-fit,minmax(min(100%,166px),1fr))}
+ article .long{grid-template-columns:minmax(0,1fr)}
+ .stem math,li math{font-size:1.07em}
+ .keys td{padding:1px 0}
+ .sectionKeys{font-size:16px}
+}
+@media(max-width:380px){
+ .jump select{font-size:12px}
+ .tag{max-width:50%;text-align:right}
+ .short{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media print{
+ .area,.sectionKeys{break-after:avoid}
+ .keys{break-inside:avoid}
+ .keys a,.keys button{min-height:0!important;padding:0}
+ .keys th,.keys td{padding:0;font-size:10pt}
+ .sectionKeys{font-size:12pt;margin:10px 0 4px}
+ .stem,li>span{overflow:visible}
+ .intro a,.intro .source{display:none}
+}
+.print{display:block;max-width:100%;position:relative;overflow:hidden;background:var(--hover);margin:6px 0;line-height:1.4}
+.print img{display:block;width:100%;height:100%;margin:0;padding:0;border-radius:0;object-fit:contain;opacity:0;cursor:zoom-in}
+.print img[src]{opacity:1}
+.print:has(img[src]){background:var(--paper)}
+.print img:focus-visible{outline-offset:-3px}
+.print .retry{position:absolute;inset:0;min-height:24px;background:var(--wash);color:var(--blue);font-size:14px}
+[data-theme=dark] .print img,[data-theme=dark] #detailImg{filter:invert(1);mix-blend-mode:screen}
+#reason{width:min(94vw,760px)}
+#zoom{padding:0;width:96vw;max-width:1250px;max-height:92dvh;overflow:hidden}
+#zoom form{display:flex;align-items:center;gap:5px;padding:9px 14px;border-bottom:1px solid var(--line);background:var(--paper)}
+#zoom form button{position:static;flex:none}
+#zoom form button:disabled{opacity:.5;cursor:default}
+#zoom .zoomName{flex:1;font-weight:600;font-size:15px}
+#pan{overflow:auto;max-height:calc(92dvh - 70px);overscroll-behavior:contain;background:var(--paper)}
+#detailImg{width:100%;max-width:none;margin:0;padding:10px;border-radius:0}
+.anchor{display:block;position:relative;scroll-margin-top:85px}
+.keys .letter{display:inline-grid;width:43%;font-weight:650;place-items:center}
+#claves .source{margin:32px 0 0;line-height:1.65;font-size:13px}
+.stem svg{max-width:100%;height:auto}
+.stem .print+br{display:none}
+.explanation{max-width:65ch;line-height:1.8;font-size:18px;margin:14px 0 34px}
+@media(max-width:560px){.keys .letter{width:50%}#reason{padding:18px}#zoom form{padding-inline:8px}.tag{flex:none}}
+@media print{.print img{filter:none!important;mix-blend-mode:normal!important}.print{background:#fff}article{break-inside:auto}.print,h3{break-inside:avoid}h3{break-after:avoid}#claves .source{display:none}}
+mtable.sum mtr:last-child mtd{border-top:1.4px solid currentColor}svg text{font-family:inherit} .stem svg{margin-block:8px} [data-theme=dark] .stem svg:not(.icon),[data-theme=dark] #reasonText svg{background:#fff;color:#111;border-radius:5px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="docs" viewBox="0 0 24 24"><path d="M14 2.8H6a2 2 0 0 0-2 2V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h6M8 9h2"/></symbol>
+ <symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.8L5 21z"/></symbol>
+ <symbol id="magnify" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+</svg>
+<header>
+ <div class="bar flex wrap">
+  <a class="brand" href="../../#examenes" aria-label="Banco UNI, inicio">
+   <svg class="mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M5 5q8 0 14 5v22Q13 27 5 27zM35 5q-8 0-14 5v22q6-5 14-5z"/><path d="M1 10h2v20q10 0 16 5v2Q11 33 1 33zM39 10h-2v20q-10 0-16 5v2q8-4 18-4z"/><path d="M25 4v13l3-2 3 1V3z" fill="var(--paper)"/></svg>
+   <span>Banco <b>UNI</b></span>
+  </a>
+  <nav class="flex" aria-label="Secciones">
+   <a class="tab" href="../../#examenes" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#docs"/></svg>Exámenes</a>
+   <a class="tab" href="../../#guardados"><svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>Guardados</a>
+  </nav>
+  <button class="square" id="theme" aria-label="Activar modo oscuro">
+   <svg viewBox="0 0 24 24" class="icon moon" aria-hidden="true"><path d="M20.8 14a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg>
+   <svg viewBox="0 0 24 24" class="icon sun" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+  </button>
+ </div>
+</header>
+<main id="inicio">
+<a id="back" class="link" href="../../#ordinario">← Volver a Ordinario</a>
+<div class="intro"><div class="overline">UNI · Admisión ordinaria</div><h1>Ordinario 1994-II</h1><p>Selección parcial · 4 preguntas</p></div>
+<div class="jump"><select aria-label="Ir a una pregunta"><option value="">Ir a una pregunta</option><optgroup label="Selección · Selección por temas"><option value="p1-1">Selección · Pregunta 1</option><option value="p1-2">Selección · Pregunta 2</option><option value="p1-3">Selección · Pregunta 3</option><option value="p1-4">Selección · Pregunta 4</option></optgroup></select><a href="#claves" class="gotokeys">Claves</a><a href="#inicio" aria-label="Volver al inicio">↑</a></div>
+<div class="area" id="area1"><div class="overline">Selección · 4 preguntas</div><h2>Selección por temas</h2></div>
+<article id="p1-1"><h3><a href="#p1-1">Pregunta 1</a><span class="tag">Selección</span></h3><div class="stem">En el año bisiesto de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1992</mn><annotation encoding="application/x-tex">1992</annotation></semantics></math> un padre tenía <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover class="math-bar" accent="true"><mrow><mi>a</mi><mi>c</mi></mrow><mo accent="true">¯</mo></mover><annotation encoding="application/x-tex">\overline{ac}</annotation></semantics></math> años y su hijo <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> años, donde <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>&gt;</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">a&gt;c</annotation></semantics></math>. En el siguiente año bisiesto la edad del padre era cinco veces la del hijo. ¿Cuánto sumaban las cifras de la edad del padre en el año <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2000</mn><annotation encoding="application/x-tex">2000</annotation></semantics></math>?</div><ol type="A" class="short"><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math></span></li><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math></span></li><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math></span></li><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math></span></li><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math></span></li></ol></article>
+<article id="p1-2"><h3><a href="#p1-2">Pregunta 2</a><span class="tag">Selección</span></h3><div class="stem">Se distribuyen entre seis personas más de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>120</mn><annotation encoding="application/x-tex">120</annotation></semantics></math> y menos de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>150</mn><annotation encoding="application/x-tex">150</annotation></semantics></math> soles. Todas reciben montos enteros distintos de dos cifras, escritos únicamente con los dígitos <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a,b,0</annotation></semantics></math>, donde <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> son distintos y no nulos. Determine <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a+b</annotation></semantics></math>.</div><ol type="A" class="short"><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math></span></li><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math></span></li><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math></span></li><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math></span></li><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math></span></li></ol></article>
+<article id="p1-3"><h3><a href="#p1-3">Pregunta 3</a><span class="tag">Selección</span></h3><div class="stem">De un grupo de diez varones y cinco mujeres se elige una comisión de tres integrantes con exactamente dos mujeres. ¿Cuántas comisiones distintas se pueden formar?</div><ol type="A" class="short"><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>100</mn><annotation encoding="application/x-tex">100</annotation></semantics></math></span></li><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>50</mn><annotation encoding="application/x-tex">50</annotation></semantics></math></span></li><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math></span></li><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>90</mn><annotation encoding="application/x-tex">90</annotation></semantics></math></span></li><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>80</mn><annotation encoding="application/x-tex">80</annotation></semantics></math></span></li></ol></article>
+<article id="p1-4"><h3><a href="#p1-4">Pregunta 4</a><span class="tag">Selección</span></h3><div class="stem">Un ladrillo de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">g</mi></mrow></mrow><annotation encoding="application/x-tex">2\,\mathrm{kg}</annotation></semantics></math> se desliza a <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">/</mi><mi mathvariant="normal">s</mi></mrow></mrow><annotation encoding="application/x-tex">10\,\mathrm{m/s}</annotation></semantics></math> sobre un piso horizontal. Se aplica una fuerza horizontal de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mspace width="0.167em"></mspace><mi mathvariant="normal">N</mi></mrow><annotation encoding="application/x-tex">10\,\mathrm N</annotation></semantics></math> en el sentido del movimiento durante <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mspace width="0.167em"></mspace><mi mathvariant="normal">s</mi></mrow><annotation encoding="application/x-tex">5\,\mathrm s</annotation></semantics></math>. Calcule la rapidez final en metros por segundo si <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>μ</mi><mi>k</mi></msub><mo>=</mo><mn>0</mn><mo>,</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\mu_k=0{,}2</annotation></semantics></math> y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><mn>10</mn><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">/</mi><msup><mi mathvariant="normal">s</mi><mn mathvariant="normal">2</mn></msup></mrow></mrow><annotation encoding="application/x-tex">g=10\,\mathrm{m/s^2}</annotation></semantics></math>.</div><ol type="A" class="short"><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>20</mn><annotation encoding="application/x-tex">20</annotation></semantics></math></span></li><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>25</mn><annotation encoding="application/x-tex">25</annotation></semantics></math></span></li><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>30</mn><annotation encoding="application/x-tex">30</annotation></semantics></math></span></li><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>40</mn><annotation encoding="application/x-tex">40</annotation></semantics></math></span></li><li><span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>50</mn><annotation encoding="application/x-tex">50</annotation></semantics></math></span></li></ol></article>
+<section id="claves"><div class="overline">Ordinario 1994-II</div><h2>Tabla de claves</h2><p>Selecciona el número para volver a la pregunta. Pulsa las letras azules para ver la solución.</p>
+<h3 class="sectionKeys" id="claves1"><span>Selección</span> · Selección por temas</h3>
+<table class="keys" aria-labelledby="claves1"><thead><tr><th scope="col">N.º · Clave</th></tr></thead><tbody>
+<tr><td><a href="#p1-1" aria-label="Ir a la pregunta 1">1</a><button data-n="1-1" data-title="Selección · Pregunta 1" aria-label="Solución de la pregunta 1, clave E">E</button></td></tr>
+<tr><td><a href="#p1-2" aria-label="Ir a la pregunta 2">2</a><button data-n="1-2" data-title="Selección · Pregunta 2" aria-label="Solución de la pregunta 2, clave D">D</button></td></tr>
+<tr><td><a href="#p1-3" aria-label="Ir a la pregunta 3">3</a><button data-n="1-3" data-title="Selección · Pregunta 3" aria-label="Solución de la pregunta 3, clave A">A</button></td></tr>
+<tr><td><a href="#p1-4" aria-label="Ir a la pregunta 4">4</a><button data-n="1-4" data-title="Selección · Pregunta 4" aria-label="Solución de la pregunta 4, clave B">B</button></td></tr>
+</tbody></table>
+<p class="source">Selección parcial de preguntas adaptadas de las recopilaciones indicadas. Numeración propia. Amauta, Problemas de exámenes de admisión de la UNI (1965–2020), Aritmética, Física I.</p></section>
+<template id="why1-1">En <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1996</mn><annotation encoding="application/x-tex">1996</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mi>a</mi><mo>+</mo><mi>c</mi><mo>+</mo><mn>4</mn><mo>=</mo><mn>5</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">10a+c+4=5(a+4)</annotation></semantics></math>, de modo que <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>a</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">5a+c=16</annotation></semantics></math>. Como <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>&gt;</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">a&gt;c</annotation></semantics></math>, solo sirven <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">a=3</annotation></semantics></math> y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">c=1</annotation></semantics></math>. En <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2000</mn><annotation encoding="application/x-tex">2000</annotation></semantics></math> tenía <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>39</mn><annotation encoding="application/x-tex">39</annotation></semantics></math> años.</template>
+<template id="why1-2">Los seis números son <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover class="math-bar" accent="true"><mrow><mi>a</mi><mn>0</mn></mrow><mo accent="true">¯</mo></mover><mo>,</mo><mover class="math-bar" accent="true"><mrow><mi>a</mi><mi>a</mi></mrow><mo accent="true">¯</mo></mover><mo>,</mo><mover class="math-bar" accent="true"><mrow><mi>a</mi><mi>b</mi></mrow><mo accent="true">¯</mo></mover><mo>,</mo><mover class="math-bar" accent="true"><mrow><mi>b</mi><mn>0</mn></mrow><mo accent="true">¯</mo></mover><mo>,</mo><mover class="math-bar" accent="true"><mrow><mi>b</mi><mi>a</mi></mrow><mo accent="true">¯</mo></mover><mo>,</mo><mover class="math-bar" accent="true"><mrow><mi>b</mi><mi>b</mi></mrow><mo accent="true">¯</mo></mover></mrow><annotation encoding="application/x-tex">\overline{a0},\overline{aa},\overline{ab},\overline{b0},\overline{ba},\overline{bb}</annotation></semantics></math>. Su suma es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>32</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">32(a+b)</annotation></semantics></math>. El único múltiplo de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>32</mn><annotation encoding="application/x-tex">32</annotation></semantics></math> en el intervalo es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>128</mn><annotation encoding="application/x-tex">128</annotation></semantics></math>.</template>
+<template id="why1-3">Se eligen dos de las cinco mujeres y uno de los diez varones. Hay <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mfrac linethickness="0"><mn>5</mn><mn>2</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mfrac linethickness="0"><mn>10</mn><mn>1</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">\binom{5}{2}\binom{10}{1}=100</annotation></semantics></math> posibilidades.</template>
+<template id="why1-4">El rozamiento vale <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>,</mo><mn>2</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>10</mn><mo>=</mo><mn>4</mn><mspace width="0.167em"></mspace><mi mathvariant="normal">N</mi></mrow><annotation encoding="application/x-tex">0{,}2\cdot2\cdot10=4\,\mathrm N</annotation></semantics></math>. La aceleración es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>10</mn><mo>−</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn><mo>=</mo><mn>3</mn><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">/</mi><msup><mi mathvariant="normal">s</mi><mn mathvariant="normal">2</mn></msup></mrow></mrow><annotation encoding="application/x-tex">(10-4)/2=3\,\mathrm{m/s^2}</annotation></semantics></math>. La rapidez final es <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>+</mo><mn>3</mn><mo>⋅</mo><mn>5</mn><mo>=</mo><mn>25</mn><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">/</mi><mi mathvariant="normal">s</mi></mrow></mrow><annotation encoding="application/x-tex">10+3\cdot5=25\,\mathrm{m/s}</annotation></semantics></math>.</template>
+<dialog id="zoom" aria-labelledby="zoomLabel">
+<form method="dialog"><span id="zoomLabel" class="zoomName"></span>
+<button type="button" id="less" aria-label="Reducir">−</button><button type="button" id="more" aria-label="Ampliar">+</button>
+<button aria-label="Cerrar imagen" autofocus>×</button></form>
+<div id="pan"><img id="detailImg" alt=""></div></dialog><dialog id="reason" aria-labelledby="reasonTitle" aria-describedby="reasonText">
+<form method="dialog"><button aria-label="Cerrar" autofocus>×</button></form>
+<div class="overline">Solución</div>
+<h2 id="reasonTitle"></h2><div id="reasonText"></div>
+<a class="link" id="toQuestion" href="#inicio">Ver pregunta ↑</a>
+</dialog>
+<a href="#inicio" class="link">↑ Volver al inicio</a></main>
+<footer><div class="wrap flex foot">
+ <span>Banco UNI · Proyecto independiente</span>
+ <span class="footnote"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8-1M12 15v2"/></svg>Acceso libre</span>
+</div></footer>
+<script>
+const $ = selector => document.querySelector(selector);
+const root = document.documentElement;
+function read(key, fallback) {
+  try {return JSON.parse(localStorage.getItem('banco-'+key)) ?? fallback}
+  catch {return fallback}
+}
+function remember(key, value) {
+  try {localStorage.setItem('banco-'+key, value)} catch {}
+}
+function labelTheme(){
+  const label = root.dataset.theme === 'dark' ? 'Activar modo claro' : 'Activar modo oscuro';
+  $('#theme').setAttribute('aria-label', label);
+  $('#theme').title = label;
+}
+$('#theme').onclick = () => {
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  remember('tema', root.dataset.theme === 'dark' ? 'oscuro' : 'claro');
+  labelTheme();
+};
+labelTheme();
+
+if (new URLSearchParams(location.search).get('desde') === 'guardados') {
+  $('#back').href = '../../#guardados';
+  $('#back').textContent = '← Volver a guardados';
+}
+for (const select of document.querySelectorAll('.jump select')) {
+  select.onchange = () => {
+    const id = select.value;
+    if (!id) return;
+    select.selectedIndex = 0;
+    if (location.hash === '#' + id) document.getElementById(id).scrollIntoView();
+    else location.hash = id;
+  };
+}
+
+const packs = {};
+const pending = new Map(), pictures = new Map();
+async function showImage(img){
+  if(img.src || img.dataset.busy) return;
+  img.dataset.busy = '1';
+  const position = img.dataset.pos;
+  const [id, start, length] = position.split(',');
+  try {
+    if (!pictures.has(position)) {
+      if (!pending.has(id)) pending.set(id, fetch(packs[id]).then(r=>{
+        if(!r.ok) throw new Error('No se pudo cargar el archivo');
+        return r.blob();
+      }));
+      const blob = await pending.get(id);
+      if (+start + +length > blob.size) throw new Error('Archivo incompleto');
+      if (!pictures.has(position)) pictures.set(position, URL.createObjectURL(blob.slice(+start, +start + +length, 'image/webp')));
+    }
+    img.src = pictures.get(position);
+    img.tabIndex = 0;
+    img.setAttribute('role','button');
+    img.title = 'Ampliar imagen';
+    img.setAttribute('aria-label','Ampliar imagen de ' + img.alt);
+  } catch {
+    pending.delete(id);
+    const retry = document.createElement('button');
+    retry.className = 'retry';
+    retry.textContent = 'Reintentar carga';
+    retry.onclick = () => {retry.remove(); showImage(img)};
+    img.after(retry);
+  } finally {
+    delete img.dataset.busy;
+  }
+}
+const clips = document.querySelectorAll('article img[data-pos]');
+if ('IntersectionObserver' in window){
+  const observer = new IntersectionObserver(items => {
+    for(const {target, isIntersecting} of items) if(isIntersecting){
+      observer.unobserve(target);
+      showImage(target);
+    }
+  },{rootMargin:'1500px 0px'});
+  clips.forEach(img => observer.observe(img));
+} else clips.forEach(showImage);
+window.addEventListener('beforeprint', () => clips.forEach(showImage));
+const zoom = $('#zoom'), full = $('#detailImg'), pan = $('#pan');
+let ratio = 100;
+function scale(value){
+  ratio = Math.min(400, Math.max(100, value));
+  full.style.width = ratio + '%';
+  $('#less').disabled = ratio===100;
+  $('#more').disabled = ratio===400;
+}
+$('#more').onclick = () => scale(ratio + 50);
+$('#less').onclick = () => scale(ratio - 50);
+function expand(img){
+  if (!img.src) return;
+  full.alt = img.alt;
+  full.src = img.src;
+  $('.zoomName').textContent = img.alt.split(' · ')[0];
+  zoom.showModal();
+  scale(100);
+  pan.scrollTo(0,0);
+}
+document.addEventListener('click',e => {
+  if(e.target.matches('img[data-pos]')) expand(e.target);
+  if(e.target===zoom) zoom.close();
+});
+document.addEventListener('keydown',e => {
+  if(e.target.matches('img[data-pos]') && (e.key==='Enter' || e.key===' ')){
+    e.preventDefault();
+    expand(e.target);
+  }
+});
+
+const reason = $('#reason');
+$('#claves').addEventListener('click', event => {
+  const answer = event.target.closest('button[data-n]');
+  if (!answer) return;
+  const number = answer.dataset.n;
+  $('#reasonTitle').textContent = answer.dataset.title + ' · ' + answer.textContent;
+  const formula = document.getElementById('why' + number);
+  if (formula) $('#reasonText').replaceChildren(formula.content.cloneNode(true));
+  else $('#reasonText').textContent = answer.dataset.why;
+  $('#toQuestion').href = '#p' + number;
+  reason.showModal();
+  document.querySelectorAll('#reasonText img[data-pos]').forEach(showImage);
+  reason.scrollTop = 0;
+});
+$('#toQuestion').onclick = () => reason.close();
+reason.addEventListener('click', event => {
+  if (event.target !== reason) return;
+  const r = reason.getBoundingClientRect();
+  if (event.clientX < r.left || event.clientX > r.right ||
+      event.clientY < r.top || event.clientY > r.bottom) reason.close();
+});
+</script>
+</body>
+</html>

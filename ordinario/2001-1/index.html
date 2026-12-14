@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ordinario 2001-I · Banco UNI</title>
+<meta name="description" content="Ordinario 2001-I de la UNI. 3 pruebas · 160 preguntas">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%232750dd'/%3E%3Cpath fill='white' d='M5 8q7 0 12 4v17q-5-4-12-4zm26 0q-7 0-12 4v17q5-4 12-4z'/%3E%3C/svg%3E">
+<script>try { if(localStorage.getItem('banco-tema')==='oscuro') document.documentElement.dataset.theme='dark' } catch {}</script>
+<style>
+*{box-sizing:border-box}
+:root{
+ --blue:#2458dc;--ink:#121f3d;--sub:#64718a;--line:#dee4ed;--paper:#fff;--hover:#f5f8fd;
+ --wash:#edf3ff;--sky:#e2edff;--outline:#4876cc;--light:#fafcff;--shade:#c8dcff;
+ --glass:#9dbef9;--shadow:#769fe7;--ghost:#e7efff;--focus:#5688f4;--brand:#2458dc;
+ font:16px/1.5 Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper)
+}
+:root[data-theme=dark]{
+ color-scheme:dark;--paper:#101727;--ink:#eff4ff;--sub:#adbbd4;--line:#303d55;--blue:#8cb1ff;
+ --wash:#1b2a45;--sky:#20355b;--outline:#87a9ee;--light:#233e6b;--shade:#284b80;
+ --glass:#3c609c;--shadow:#577ab2;--ghost:#203356;--hover:#1a2943;--brand:#7ba6ff
+}
+body,h1,h2,p{margin:0}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+a,button,select,input{font:inherit;color:inherit}
+button,a,select{cursor:pointer;-webkit-tap-highlight-color:transparent}
+button{background:none;border:0;padding:0}
+button,a{touch-action:manipulation}
+a{text-decoration:none}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+[hidden]{display:none!important}
+svg{display:block;flex-shrink:0}
+.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(1136px,90%);margin-inline:auto}
+.flex,.brand,.tab,.square,.tools,.search,.sort,.views,.link,.footnote{display:flex;align-items:center}
+header{border-bottom:1px solid var(--line)}
+.bar{height:76px;justify-content:space-between;position:relative}
+.brand{font-size:24px;letter-spacing:-1.05px;font-weight:750;gap:10px;line-height:1}
+.brand b{color:var(--blue);font-weight:inherit}
+.mark{color:var(--brand);width:39px;height:39px}
+nav{position:absolute;inset:0 auto 0 50%;transform:translateX(-50%);gap:32px}
+.tab{position:relative;height:100%;color:var(--sub);gap:9px;font-size:15px;font-weight:550;padding:0 5px}
+.tab[aria-current],.tab:hover,.link,.square:hover{color:var(--blue)}
+.tab[aria-current]:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:3px;border-radius:3px 3px 0 0;background:currentColor}
+.square{height:40px;width:40px;border-radius:9px;justify-content:center;color:var(--sub)}
+.square:hover{background:var(--hover)}
+#theme{color:var(--ink);border:1px solid var(--line);border-radius:50%}
+#theme .icon{width:19px}
+[data-theme=dark] .moon,:root:not([data-theme=dark]) .sun{display:none}
+main{flex:1;display:flex;flex-direction:column}
+.overline{display:flex;align-items:center;gap:10px;letter-spacing:1.55px;color:var(--blue);font-size:11.5px;font-weight:700;text-transform:uppercase}
+.overline:before{content:"";width:24px;height:2px;background:currentColor}
+h1{font-size:clamp(30px,3.72vw,49px);letter-spacing:-.052em;line-height:1.14;margin:14px 0 11px;font-weight:730}
+.link{color:var(--blue);gap:6px;font-weight:550;font-size:14px;margin-top:15px}
+.link:hover{text-decoration:underline}
+footer{color:var(--sub);font-size:13px}
+.foot{border-top:1px solid var(--line);min-height:78px;justify-content:space-between;gap:15px}
+.footnote{gap:8px}
+.footnote .icon{width:16px;height:16px}
+@media(max-width:760px){
+ .bar{height:auto;flex-wrap:wrap;padding-top:16px}.brand{font-size:21px}.mark{width:34px}
+ nav{order:3;position:static;transform:none;flex-basis:100%;height:52px;margin-top:7px;justify-content:space-evenly;gap:0}
+ .tab{font-size:14px;justify-content:center;flex:1}
+ #theme{width:36px;height:36px}
+}
+main{width:min(90%,750px);margin:15px auto 64px}
+#inicio{scroll-margin-top:96px}
+.intro{margin:34px 0 18px}
+.intro p{font-size:14px;letter-spacing:.04em;font-weight:600}
+.source{font-size:14px;color:var(--sub);margin-top:6px}
+.source a, h3 a,.jump a{color:var(--blue)}
+main a:hover{text-decoration:underline}
+.jump{position:sticky;top:0;z-index:3;display:flex;gap:10px;background:var(--paper);padding:14px 0;border-bottom:1px solid var(--line)}
+.jump select,.jump a{height:42px;border-radius:10px;background:var(--paper);border:1px solid var(--line);padding:0 12px;font-size:15px}
+.jump select{flex:1;min-width:0}
+.jump a{display:grid;place-items:center;font-size:22px;width:42px;background:var(--wash);border-color:transparent}
+.jump select:hover,.jump a:hover{border-color:var(--blue);text-decoration:none}
+.area,aside,article{scroll-margin-top:84px}
+.area{margin:44px 0 12px}
+h2{font-size:clamp(20px,3.8vw,26px);letter-spacing:-.03em;line-height:1.25;margin:8px 0}
+aside,.reading{padding:18px 22px;border-radius:12px;background:var(--hover);line-height:1.7}
+aside{margin:16px 0 0}
+aside small{display:block;color:var(--blue);font-weight:600}
+strong{display:block;margin:4px 0}
+.reading{margin:0 0 24px}
+article{font-size:18px;padding:28px 0 32px;line-height:1.72;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+article:target h3 a:first-child{background:var(--wash);padding:2px 10px;border-radius:6px}
+h3{margin:0 0 12px;font-size:16px;display:flex;align-items:center;justify-content:space-between}
+.hint{font-size:14px;font-weight:400;color:var(--sub)}
+ol{display:grid;gap:9px 16px;margin:18px 0 0;padding:0;counter-reset:letter}
+.short{grid-template-columns:repeat(auto-fit,minmax(121px,1fr))}
+li{display:flex;align-items:baseline;gap:9px;counter-increment:letter}
+li:before{content:counter(letter,upper-alpha) ")";font-size:15px;font-weight:600;color:var(--sub);min-width:1.35em}
+img{display:block;max-width:100%;height:auto;margin:20px auto;background:white;border-radius:5px;padding:6px}
+li img{max-width:calc(100% - 34px);margin:0}
+math{font-size:1.13em;math-style:normal}
+li math{margin-block:4px}
+
+.op{display:inline-grid;place-items:center;position:relative;vertical-align:middle;min-width:2.1em;min-height:2.1em;padding:.2em .45em;border:1px solid currentColor;margin:.25em}
+.circle{border-radius:50%;padding:.25em}
+.op:has(.op){width:3.4em;height:3.4em;padding:0}
+.triangle{border:none;width:3em;height:3.5em;padding:1em 0 0}
+.triangle svg{position:absolute;inset:0;width:100%;height:100%}
+.table{margin:20px 0}
+table{border-collapse:collapse;max-width:100%;font-size:16px}
+td,th{padding:7px 14px;border:1px solid var(--line);text-align:left}
+th{background:var(--hover)}
+.chem{margin:2.6em 0 1em}
+.chem>div{margin-bottom:1em}
+.carbon,.nitrogen{position:relative}
+.chem span span{position:absolute;left:50%;transform:translateX(-50%);line-height:1.1;text-align:center}
+.carbon span{bottom:100%}
+.nitrogen span{top:100%}
+.name{display:inline-block;margin:1em 0 0 8.5em}
+@media(max-width:600px){
+ .intro{margin-top:24px}.intro p{font-size:13px}
+ .jump{gap:6px}.jump select{padding:0 5px;font-size:14px}
+ .jump a{padding:0;width:34px}
+ .area{margin-top:30px}
+ article{font-size:17px}
+ aside,.reading{padding:14px}
+ .short{grid-template-columns:repeat(2,1fr);column-gap:10px}
+ td,th{font-size:14px;padding:6px}
+ .foot{font-size:11px}
+}
+@media print{
+ header,footer,.jump,.hint,.link{display:none}
+ main{width:100%;display:block}
+ article,aside{break-inside:avoid;font-size:12pt}
+}
+.jump .gotokeys{font-size:14px;font-weight:600;width:auto;padding-inline:15px}
+#claves{scroll-margin-top:85px;margin-top:44px}
+#claves p,dialog p{line-height:1.65}
+#claves>p{color:var(--sub)}
+table.keys{width:100%;table-layout:fixed;font-variant-numeric:tabular-nums;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.keys th,.keys td{text-align:center;padding:4px 0;border:0}
+.keys th{background:var(--wash);padding:12px 0}
+.keys td{border-top:1px solid var(--line)}
+.keys td+td,.keys th+th{border-left:1px solid var(--line)}
+.keys tr:nth-child(even){background:var(--hover)}
+.keys a,.keys button{width:43%;min-height:40px;display:inline-grid;place-items:center;border-radius:8px}
+.keys a{color:var(--sub)}
+.keys button{color:var(--blue);font-weight:700}
+.keys a:hover,.keys button:hover,.keys button:focus-visible{background:var(--wash)}
+dialog{color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px;width:min(90vw,490px);box-shadow:0 20px 58px #101e3926}
+dialog::backdrop{background:rgba(10,20,46,.42)}
+dialog form button{position:absolute;right:16px;top:16px;width:36px;height:36px;background:var(--hover);border-radius:50%;font-size:22px}
+dialog h2{margin:16px 0 10px}
+dialog .link{width:fit-content}
+@media(max-width:560px){
+ .jump .gotokeys{padding:0 8px;font-size:13px}
+ .jump select{font-size:13px;padding-inline:2px}
+ .jump a:last-child{display:none}
+ .keys a,.keys button{width:50%}
+}
+@media print{
+ #claves{break-before:page;margin:0}
+ .keys td,.keys th{padding:2px}
+ .keys a,.keys button{min-height:0}
+ #claves>p{display:none}
+}
+
+math{font-family:math}
+.op{font-family:inherit}
+.op math{font-size:1.1em}
+.chem math{font-size:1.04em}
+#reasonText{line-height:1.85;overflow-x:auto}
+#reasonText math{margin-block:3px}
+@media(max-width:420px){#reasonText math{font-size:1em}dialog{padding:20px}}
+/* La barra se ajusta a la base completa aunque la fuente no estire el macrón. */
+mover.math-bar > :first-child{border-top:max(1px,.065em) solid currentColor;padding-top:.1em}
+mover.math-bar > mo:last-child{opacity:0}
+
+.plot{margin:20px auto;max-width:100%;height:auto;overflow:visible}
+.ml{display:grid;place-items:center;font-size:16px;line-height:1;height:34px;color:var(--ink)}
+.ml math{margin:0!important}
+ol.art{grid-template-columns:repeat(auto-fit,minmax(min(100%,135px),1fr));gap:15px 5px}
+ol.art li{align-items:center;min-width:0}
+li .plot{margin:0;max-width:calc(100% - 32px)}
+.plotdata{margin:20px auto}
+.plotdata td,.plotdata th{text-align:center}
+.stem,li>span{min-width:0}
+.stem br+math{margin:6px 0}
+li:before{flex:none}
+@media(max-width:480px){
+ ol.art li{display:block}li .plot{max-width:100%;margin:auto}
+}
+@media print{.plot{max-height:215px}}
+
+.stem,.reading,aside,li>span{overflow-x:auto;overflow-y:visible}
+.stem,li>span{padding-block:4px}
+li img{max-width:100%;margin:0}
+.medium{grid-template-columns:repeat(auto-fit,minmax(min(100%,192px),1fr))}
+
+main{min-width:0}
+.stem,li>span,#reasonText{overflow-wrap:anywhere}
+.stem,li>span{max-width:100%}
+.stem svg.plot{display:block}
+.stem math,li math{margin-block:.3em}
+.stem .ml math,li .ml math{margin:0}
+.jump select{min-width:0;flex-basis:0}
+.jump select:first-child{flex-grow:1.15}
+.tag{color:var(--sub);font-size:13px;font-weight:400}
+.intro p{font-weight:500;letter-spacing:normal;font-size:16px}
+.intro .source{line-height:1.65;margin-top:8px}
+.intro .source a{font-weight:600}
+.sectionKeys{scroll-margin-top:85px;margin:30px 0 10px;display:block;font-size:18px;line-height:1.4}
+.sectionKeys span{color:var(--blue)}
+.keys{margin-bottom:12px}
+#reasonTitle{padding-right:15px}
+.jump a.gotokeys{flex:none}
+#reasonText:focus{outline:none}
+.stem small{color:var(--sub)}
+@media(max-width:600px){
+ .intro p{font-size:15px}
+ .overline{letter-spacing:1.2px;font-size:11px}
+ .tag{font-size:12px}
+ .short,.medium{grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr))}
+ .medium{grid-template-columns:repeat(auto-fit,minmax(min(100%,166px),1fr))}
+ article .long{grid-template-columns:minmax(0,1fr)}
+ .stem math,li math{font-size:1.07em}
+ .keys td{padding:1px 0}
+ .sectionKeys{font-size:16px}
+}
+@media(max-width:380px){
+ .jump select{font-size:12px}
+ .tag{max-width:50%;text-align:right}
+ .short{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media print{
+ .area,.sectionKeys{break-after:avoid}
+ .keys{break-inside:avoid}
+ .keys a,.keys button{min-height:0!important;padding:0}
+ .keys th,.keys td{padding:0;font-size:10pt}
+ .sectionKeys{font-size:12pt;margin:10px 0 4px}
+ .stem,li>span{overflow:visible}
+ .intro a,.intro .source{display:none}
+}
+.print{display:block;max-width:100%;position:relative;overflow:hidden;background:var(--hover);margin:6px 0;line-height:1.4}
+.print img{display:block;width:100%;height:100%;margin:0;padding:0;border-radius:0;object-fit:contain;opacity:0;cursor:zoom-in}
+.print img[src]{opacity:1}
+.print:has(img[src]){background:var(--paper)}
+.print img:focus-visible{outline-offset:-3px}
+.print .retry{position:absolute;inset:0;min-height:24px;background:var(--wash);color:var(--blue);font-size:14px}
+[data-theme=dark] .print img,[data-theme=dark] #detailImg{filter:invert(1);mix-blend-mode:screen}
+#reason{width:min(94vw,760px)}
+#zoom{padding:0;width:96vw;max-width:1250px;max-height:92dvh;overflow:hidden}
+#zoom form{display:flex;align-items:center;gap:5px;padding:9px 14px;border-bottom:1px solid var(--line);background:var(--paper)}
+#zoom form button{position:static;flex:none}
+#zoom form button:disabled{opacity:.5;cursor:default}
+#zoom .zoomName{flex:1;font-weight:600;font-size:15px}
+#pan{overflow:auto;max-height:calc(92dvh - 70px);overscroll-behavior:contain;background:var(--paper)}
+#detailImg{width:100%;max-width:none;margin:0;padding:10px;border-radius:0}
+.anchor{display:block;position:relative;scroll-margin-top:85px}
+.keys .letter{display:inline-grid;width:43%;font-weight:650;place-items:center}
+#claves .source{margin:32px 0 0;line-height:1.65;font-size:13px}
+.stem svg{max-width:100%;height:auto}
+.stem .print+br{display:none}
+.explanation{max-width:65ch;line-height:1.8;font-size:18px;margin:14px 0 34px}
+@media(max-width:560px){.keys .letter{width:50%}#reason{padding:18px}#zoom form{padding-inline:8px}.tag{flex:none}}
+@media print{.print img{filter:none!important;mix-blend-mode:normal!important}.print{background:#fff}article{break-inside:auto}.print,h3{break-inside:avoid}h3{break-after:avoid}#claves .source{display:none}}
+mtable.sum mtr:last-child mtd{border-top:1.4px solid currentColor}svg text{font-family:inherit} .stem svg{margin-block:8px} [data-theme=dark] .stem svg:not(.icon),[data-theme=dark] #reasonText svg{background:#fff;color:#111;border-radius:5px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="docs" viewBox="0 0 24 24"><path d="M14 2.8H6a2 2 0 0 0-2 2V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h6M8 9h2"/></symbol>
+ <symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.8L5 21z"/></symbol>
+ <symbol id="magnify" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+</svg>
+<header>
+ <div class="bar flex wrap">
+  <a class="brand" href="../../#examenes" aria-label="Banco UNI, inicio">
+   <svg class="mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M5 5q8 0 14 5v22Q13 27 5 27zM35 5q-8 0-14 5v22q6-5 14-5z"/><path d="M1 10h2v20q10 0 16 5v2Q11 33 1 33zM39 10h-2v20q-10 0-16 5v2q8-4 18-4z"/><path d="M25 4v13l3-2 3 1V3z" fill="var(--paper)"/></svg>
+   <span>Banco <b>UNI</b></span>
+  </a>
+  <nav class="flex" aria-label="Secciones">
+   <a class="tab" href="../../#examenes" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#docs"/></svg>Exámenes</a>
+   <a class="tab" href="../../#guardados"><svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>Guardados</a>
+  </nav>
+  <button class="square" id="theme" aria-label="Activar modo oscuro">
+   <svg viewBox="0 0 24 24" class="icon moon" aria-hidden="true"><path d="M20.8 14a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg>
+   <svg viewBox="0 0 24 24" class="icon sun" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+  </button>
+ </div>
+</header>
+<main id="inicio">
+<a id="back" class="link" href="../../#ordinario">← Volver a Ordinario</a>
+<div class="intro"><div class="overline">UNI · Admisión ordinaria</div><h1>Ordinario 2001-I</h1><p>3 pruebas · 160 preguntas</p></div>
+<div class="jump"><select aria-label="Ir a una prueba"><option value="">Ir a una prueba</option><option value="area1">Prueba I · Aptitud Académica y Cultura General</option><option value="area2">Prueba II · Matemática</option><option value="area3">Prueba III · Física y Química</option></select><select aria-label="Ir a una pregunta"><option value="">Ir a una pregunta</option><optgroup label="Prueba I · Aptitud Académica y Cultura General"><option value="p1-1">Prueba I · Pregunta 1</option><option value="p1-2">Prueba I · Pregunta 2</option><option value="p1-3">Prueba I · Pregunta 3</option><option value="p1-4">Prueba I · Pregunta 4</option><option value="p1-5">Prueba I · Pregunta 5</option><option value="p1-6">Prueba I · Pregunta 6</option><option value="p1-7">Prueba I · Pregunta 7</option><option value="p1-8">Prueba I · Pregunta 8</option><option value="p1-9">Prueba I · Pregunta 9</option><option value="p1-10">Prueba I · Pregunta 10</option><option value="p1-11">Prueba I · Pregunta 11</option><option value="p1-12">Prueba I · Pregunta 12</option><option value="p1-13">Prueba I · Pregunta 13</option><option value="p1-14">Prueba I · Pregunta 14</option><option value="p1-15">Prueba I · Pregunta 15</option><option value="p1-16">Prueba I · Pregunta 16</option><option value="p1-17">Prueba I · Pregunta 17</option><option value="p1-18">Prueba I · Pregunta 18</option><option value="p1-19">Prueba I · Pregunta 19</option><option value="p1-20">Prueba I · Pregunta 20</option><option value="p1-21">Prueba I · Pregunta 21</option><option value="p1-22">Prueba I · Pregunta 22</option><option value="p1-23">Prueba I · Pregunta 23</option><option value="p1-24">Prueba I · Pregunta 24</option><option value="p1-25">Prueba I · Pregunta 25</option><option value="p1-26">Prueba I · Pregunta 26</option><option value="p1-27">Prueba I · Pregunta 27</option><option value="p1-28">Prueba I · Pregunta 28</option><option value="p1-29">Prueba I · Pregunta 29</option><option value="p1-30">Prueba I · Pregunta 30</option><option value="p1-31">Prueba I · Pregunta 31</option><option value="p1-32">Prueba I · Pregunta 32</option><option value="p1-33">Prueba I · Pregunta 33</option><option value="p1-34">Prueba I · Pregunta 34</option><option value="p1-35">Prueba I · Pregunta 35</option><option value="p1-36">Prueba I · Pregunta 36</option><option value="p1-37">Prueba I · Pregunta 37</option><option value="p1-38">Prueba I · Pregunta 38</option><option value="p1-39">Prueba I · Pregunta 39</option><option value="p1-40">Prueba I · Pregunta 40</option><option value="p1-41">Prueba I · Pregunta 41</option><option value="p1-42">Prueba I · Pregunta 42</option><option value="p1-43">Prueba I · Pregunta 43</option><option value="p1-44">Prueba I · Pregunta 44</option><option value="p1-45">Prueba I · Pregunta 45</option><option value="p1-46">Prueba I · Pregunta 46</option><option value="p1-47">Prueba I · Pregunta 47</option><option value="p1-48">Prueba I · Pregunta 48</option><option value="p1-49">Prueba I · Pregunta 49</option><option value="p1-50">Prueba I · Pregunta 50</option><option value="p1-51">Prueba I · Pregunta 51</option><option value="p1-52">Prueba I · Pregunta 52</option><option value="p1-53">Prueba I · Pregunta 53</option><option value="p1-54">Prueba I · Pregunta 54</option><option value="p1-55">Prueba I · Pregunta 55</option><option value="p1-56">Prueba I · Pregunta 56</option><option value="p1-57">Prueba I · Pregunta 57</option><option value="p1-58">Prueba I · Pregunta 58</option><option value="p1-59">Prueba I · Pregunta 59</option><option value="p1-60">Prueba I · Pregunta 60</option><option value="p1-61">Prueba I · Pregunta 61</option><option value="p1-62">Prueba I · Pregunta 62</option><option value="p1-63">Prueba I · Pregunta 63</option><option value="p1-64">Prueba I · Pregunta 64</option><option value="p1-65">Prueba I · Pregunta 65</option><option value="p1-66">Prueba I · Pregunta 66</option><option value="p1-67">Prueba I · Pregunta 67</option><option value="p1-68">Prueba I · Pregunta 68</option><option value="p1-69">Prueba I · Pregunta 69</option><option value="p1-70">Prueba I · Pregunta 70</option><option value="p1-71">Prueba I · Pregunta 71</option><option value="p1-72">Prueba I · Pregunta 72</option><option value="p1-73">Prueba I · Pregunta 73</option><option value="p1-74">Prueba I · Pregunta 74</option><option value="p1-75">Prueba I · Pregunta 75</option><option value="p1-76">Prueba I · Pregunta 76</option><option value="p1-77">Prueba I · Pregunta 77</option><option value="p1-78">Prueba I · Pregunta 78</option><option value="p1-79">Prueba I · Pregunta 79</option><option value="p1-80">Prueba I · Pregunta 80</option></optgroup><optgroup label="Prueba II · Matemática"><option value="p2-1">Prueba II · Pregunta 1</option><option value="p2-2">Prueba II · Pregunta 2</option><option value="p2-3">Prueba II · Pregunta 3</option><option value="p2-4">Prueba II · Pregunta 4</option><option value="p2-5">Prueba II · Pregunta 5</option><option value="p2-6">Prueba II · Pregunta 6</option><option value="p2-7">Prueba II · Pregunta 7</option><option value="p2-8">Prueba II · Pregunta 8</option><option value="p2-9">Prueba II · Pregunta 9</option><option value="p2-10">Prueba II · Pregunta 10</option><option value="p2-11">Prueba II · Pregunta 11</option><option value="p2-12">Prueba II · Pregunta 12</option><option value="p2-13">Prueba II · Pregunta 13</option><option value="p2-14">Prueba II · Pregunta 14</option><option value="p2-15">Prueba II · Pregunta 15</option><option value="p2-16">Prueba II · Pregunta 16</option><option value="p2-17">Prueba II · Pregunta 17</option><option value="p2-18">Prueba II · Pregunta 18</option><option value="p2-19">Prueba II · Pregunta 19</option><option value="p2-20">Prueba II · Pregunta 20</option><option value="p2-21">Prueba II · Pregunta 21</option><option value="p2-22">Prueba II · Pregunta 22</option><option value="p2-23">Prueba II · Pregunta 23</option><option value="p2-24">Prueba II · Pregunta 24</option><option value="p2-25">Prueba II · Pregunta 25</option><option value="p2-26">Prueba II · Pregunta 26</option><option value="p2-27">Prueba II · Pregunta 27</option><option value="p2-28">Prueba II · Pregunta 28</option><option value="p2-29">Prueba II · Pregunta 29</option><option value="p2-30">Prueba II · Pregunta 30</option><option value="p2-31">Prueba II · Pregunta 31</option><option value="p2-32">Prueba II · Pregunta 32</option><option value="p2-33">Prueba II · Pregunta 33</option><option value="p2-34">Prueba II · Pregunta 34</option><option value="p2-35">Prueba II · Pregunta 35</option><option value="p2-36">Prueba II · Pregunta 36</option><option value="p2-37">Prueba II · Pregunta 37</option><option value="p2-38">Prueba II · Pregunta 38</option><option value="p2-39">Prueba II · Pregunta 39</option><option value="p2-40">Prueba II · Pregunta 40</option></optgroup><optgroup label="Prueba III · Física y Química"><option value="p3-1">Prueba III · Pregunta 1</option><option value="p3-2">Prueba III · Pregunta 2</option><option value="p3-3">Prueba III · Pregunta 3</option><option value="p3-4">Prueba III · Pregunta 4</option><option value="p3-5">Prueba III · Pregunta 5</option><option value="p3-6">Prueba III · Pregunta 6</option><option value="p3-7">Prueba III · Pregunta 7</option><option value="p3-8">Prueba III · Pregunta 8</option><option value="p3-9">Prueba III · Pregunta 9</option><option value="p3-10">Prueba III · Pregunta 10</option><option value="p3-11">Prueba III · Pregunta 11</option><option value="p3-12">Prueba III · Pregunta 12</option><option value="p3-13">Prueba III · Pregunta 13</option><option value="p3-14">Prueba III · Pregunta 14</option><option value="p3-15">Prueba III · Pregunta 15</option><option value="p3-16">Prueba III · Pregunta 16</option><option value="p3-17">Prueba III · Pregunta 17</option><option value="p3-18">Prueba III · Pregunta 18</option><option value="p3-19">Prueba III · Pregunta 19</option><option value="p3-20">Prueba III · Pregunta 20</option><option value="p3-21">Prueba III · Pregunta 21</option><option value="p3-22">Prueba III · Pregunta 22</option><option value="p3-23">Prueba III · Pregunta 23</option><option value="p3-24">Prueba III · Pregunta 24</option><option value="p3-25">Prueba III · Pregunta 25</option><option value="p3-26">Prueba III · Pregunta 26</option><option value="p3-27">Prueba III · Pregunta 27</option><option value="p3-28">Prueba III · Pregunta 28</option><option value="p3-29">Prueba III · Pregunta 29</option><option value="p3-30">Prueba III · Pregunta 30</option><option value="p3-31">Prueba III · Pregunta 31</option><option value="p3-32">Prueba III · Pregunta 32</option><option value="p3-33">Prueba III · Pregunta 33</option><option value="p3-34">Prueba III · Pregunta 34</option><option value="p3-35">Prueba III · Pregunta 35</option><option value="p3-36">Prueba III · Pregunta 36</option><option value="p3-37">Prueba III · Pregunta 37</option><option value="p3-38">Prueba III · Pregunta 38</option><option value="p3-39">Prueba III · Pregunta 39</option><option value="p3-40">Prueba III · Pregunta 40</option></optgroup></select><a href="#claves" class="gotokeys">Claves</a><a href="#inicio" aria-label="Volver al inicio">↑</a></div>
+<div class="area" id="area1"><div class="overline">Prueba I · 80 preguntas</div><h2>Aptitud Académica y Cultura General</h2></div>
+<article id="p1-1"><h3><a href="#p1-1">Pregunta 1</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,254px);aspect-ratio:403/104"><img width="403" height="104" alt="Pregunta 1" data-pos="p0,0,1316"></span><span class="print" style="width:min(100%,315px);aspect-ratio:500/221"><img width="500" height="221" alt="Pregunta 1" data-pos="p0,1316,3536"></span></div></article>
+<article id="p1-2"><h3><a href="#p1-2">Pregunta 2</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,298px);aspect-ratio:472/221"><img width="472" height="221" alt="Pregunta 2" data-pos="p0,4852,3310"></span></div></article>
+<article id="p1-3"><h3><a href="#p1-3">Pregunta 3</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,322px);aspect-ratio:511/217"><img width="511" height="217" alt="Pregunta 3" data-pos="p0,8162,2910"></span></div></article>
+<article id="p1-4"><h3><a href="#p1-4">Pregunta 4</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,298px);aspect-ratio:472/216"><img width="472" height="216" alt="Pregunta 4" data-pos="p0,11072,3252"></span></div></article>
+<article id="p1-5"><h3><a href="#p1-5">Pregunta 5</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,160px);aspect-ratio:191/40"><img width="191" height="40" alt="Pregunta 5" data-pos="p0,14324,508"></span><span class="print" style="width:min(100%,402px);aspect-ratio:637/114"><img width="637" height="114" alt="Pregunta 5" data-pos="p0,14832,2344"></span></div></article>
+<article id="p1-6"><h3><a href="#p1-6">Pregunta 6</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:678/159"><img width="678" height="159" alt="Pregunta 6" data-pos="p0,17176,2650"></span></div></article>
+<article id="p1-7"><h3><a href="#p1-7">Pregunta 7</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:684/383"><img width="684" height="383" alt="Pregunta 7" data-pos="p0,19826,7830"></span></div></article>
+<article id="p1-8"><h3><a href="#p1-8">Pregunta 8</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,160px);aspect-ratio:205/39"><img width="205" height="39" alt="Pregunta 8" data-pos="p0,27656,514"></span><span class="print" style="width:min(100%,429px);aspect-ratio:681/122"><img width="681" height="122" alt="Pregunta 8" data-pos="p0,28170,1990"></span></div></article>
+<article id="p1-9"><h3><a href="#p1-9">Pregunta 9</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,416px);aspect-ratio:659/125"><img width="659" height="125" alt="Pregunta 9" data-pos="p0,30160,1816"></span></div></article>
+<article id="p1-10"><h3><a href="#p1-10">Pregunta 10</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:683/274"><img width="683" height="274" alt="Pregunta 10" data-pos="p0,31976,4948"></span></div></article>
+<article id="p1-11"><h3><a href="#p1-11">Pregunta 11</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,407px);aspect-ratio:645/123"><img width="645" height="123" alt="Pregunta 11" data-pos="p0,36924,1592"></span></div></article>
+<article id="p1-12"><h3><a href="#p1-12">Pregunta 12</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,290px);aspect-ratio:460/33"><img width="460" height="33" alt="Pregunta 12" data-pos="p0,38516,862"></span><span class="print" style="width:min(100%,432px);aspect-ratio:685/184"><img width="685" height="184" alt="Pregunta 12" data-pos="p0,39378,3814"></span><span class="print" style="width:min(100%,321px);aspect-ratio:509/183"><img width="509" height="183" alt="Pregunta 12" data-pos="p0,43192,3046"></span></div></article>
+<article id="p1-13"><h3><a href="#p1-13">Pregunta 13</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:679/341"><img width="679" height="341" alt="Pregunta 13" data-pos="p0,46238,6226"></span></div></article>
+<article id="p1-14"><h3><a href="#p1-14">Pregunta 14</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:678/345"><img width="678" height="345" alt="Pregunta 14" data-pos="p0,52464,6636"></span></div></article>
+<article id="p1-15"><h3><a href="#p1-15">Pregunta 15</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,298px);aspect-ratio:472/39"><img width="472" height="39" alt="Pregunta 15" data-pos="p0,59100,948"></span><span class="print" style="width:min(100%,430px);aspect-ratio:682/524"><img width="682" height="524" alt="Pregunta 15" data-pos="p0,60048,13330"></span></div></article>
+<article id="p1-16"><h3><a href="#p1-16">Pregunta 16</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/215"><img width="680" height="215" alt="Pregunta 16" data-pos="p0,73378,6336"></span><span class="print" style="width:min(100%,431px);aspect-ratio:684/348"><img width="684" height="348" alt="Pregunta 16" data-pos="p0,79714,8462"></span></div></article>
+<article id="p1-17"><h3><a href="#p1-17">Pregunta 17</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:683/484"><img width="683" height="484" alt="Pregunta 17" data-pos="p0,88176,11690"></span></div></article>
+<article id="p1-18"><h3><a href="#p1-18">Pregunta 18</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,433px);aspect-ratio:687/799"><img width="687" height="799" alt="Pregunta 18" data-pos="p0,99866,17120"></span></div></article>
+<article id="p1-19"><h3><a href="#p1-19">Pregunta 19</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:684/109"><img width="684" height="109" alt="Pregunta 19" data-pos="p0,116986,3194"></span><span class="print" style="width:min(100%,430px);aspect-ratio:682/433"><img width="682" height="433" alt="Pregunta 19" data-pos="p0,120180,10070"></span></div></article>
+<article id="p1-20"><h3><a href="#p1-20">Pregunta 20</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,430px);aspect-ratio:682/263"><img width="682" height="263" alt="Pregunta 20" data-pos="p0,130250,6574"></span></div></article>
+<article id="p1-21"><h3><a href="#p1-21">Pregunta 21</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,430px);aspect-ratio:682/557"><img width="682" height="557" alt="Pregunta 21" data-pos="p0,136824,13364"></span></div></article>
+<article id="p1-22"><h3><a href="#p1-22">Pregunta 22</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,160px);aspect-ratio:198/40"><img width="198" height="40" alt="Pregunta 22" data-pos="p0,150188,474"></span><span class="print" style="width:min(100%,430px);aspect-ratio:682/369"><img width="682" height="369" alt="Pregunta 22" data-pos="p0,150662,7542"></span></div></article>
+<article id="p1-23"><h3><a href="#p1-23">Pregunta 23</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,291px);aspect-ratio:462/227"><img width="462" height="227" alt="Pregunta 23" data-pos="p0,158204,3650"></span></div></article>
+<article id="p1-24"><h3><a href="#p1-24">Pregunta 24</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,427px);aspect-ratio:677/230"><img width="677" height="230" alt="Pregunta 24" data-pos="p0,161854,5366"></span></div></article>
+<article id="p1-25"><h3><a href="#p1-25">Pregunta 25</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,434px);aspect-ratio:688/356"><img width="688" height="356" alt="Pregunta 25" data-pos="p0,167220,6382"></span></div></article>
+<article id="p1-26"><h3><a href="#p1-26">Pregunta 26</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,433px);aspect-ratio:686/902"><img width="686" height="902" alt="Pregunta 26" data-pos="p0,173602,19366"></span></div></article>
+<article id="p1-27"><h3><a href="#p1-27">Pregunta 27</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:678/325"><img width="678" height="325" alt="Pregunta 27" data-pos="p0,192968,6998"></span></div></article>
+<article id="p1-28"><h3><a href="#p1-28">Pregunta 28</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,409px);aspect-ratio:648/250"><img width="648" height="250" alt="Pregunta 28" data-pos="p0,199966,4926"></span></div></article>
+<article id="p1-29"><h3><a href="#p1-29">Pregunta 29</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:679/506"><img width="679" height="506" alt="Pregunta 29" data-pos="p0,204892,11126"></span></div></article>
+<article id="p1-30"><h3><a href="#p1-30">Pregunta 30</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,209px);aspect-ratio:331/38"><img width="331" height="38" alt="Pregunta 30" data-pos="p0,216018,862"></span><span class="print" style="width:min(100%,427px);aspect-ratio:677/209"><img width="677" height="209" alt="Pregunta 30" data-pos="p0,216880,2938"></span></div></article>
+<article id="p1-31"><h3><a href="#p1-31">Pregunta 31</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,375px);aspect-ratio:594/122"><img width="594" height="122" alt="Pregunta 31" data-pos="p0,219818,1864"></span></div></article>
+<article id="p1-32"><h3><a href="#p1-32">Pregunta 32</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,422px);aspect-ratio:669/177"><img width="669" height="177" alt="Pregunta 32" data-pos="p0,221682,2726"></span></div></article>
+<article id="p1-33"><h3><a href="#p1-33">Pregunta 33</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/162"><img width="680" height="162" alt="Pregunta 33" data-pos="p0,224408,2278"></span></div></article>
+<article id="p1-34"><h3><a href="#p1-34">Pregunta 34</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,197px);aspect-ratio:313/33"><img width="313" height="33" alt="Pregunta 34" data-pos="p0,226686,572"></span><span class="print" style="width:min(100%,429px);aspect-ratio:680/370"><img width="680" height="370" alt="Pregunta 34" data-pos="p0,227258,3134"></span></div></article>
+<article id="p1-35"><h3><a href="#p1-35">Pregunta 35</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:683/691"><img width="683" height="691" alt="Pregunta 35" data-pos="p0,230392,5636"></span></div></article>
+<article id="p1-36"><h3><a href="#p1-36">Pregunta 36</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,430px);aspect-ratio:682/417"><img width="682" height="417" alt="Pregunta 36" data-pos="p0,236028,6554"></span></div></article>
+<article id="p1-37"><h3><a href="#p1-37">Pregunta 37</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/554"><img width="680" height="554" alt="Pregunta 37" data-pos="p0,242582,6432"></span></div></article>
+<article id="p1-38"><h3><a href="#p1-38">Pregunta 38</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:679/539"><img width="679" height="539" alt="Pregunta 38" data-pos="p0,249014,7930"></span></div></article>
+<article id="p1-39"><h3><a href="#p1-39">Pregunta 39</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:678/636"><img width="678" height="636" alt="Pregunta 39" data-pos="p0,256944,7714"></span></div></article>
+<article id="p1-40"><h3><a href="#p1-40">Pregunta 40</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,430px);aspect-ratio:682/639"><img width="682" height="639" alt="Pregunta 40" data-pos="p0,264658,9160"></span></div></article>
+<article id="p1-41"><h3><a href="#p1-41">Pregunta 41</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,317px);aspect-ratio:502/92"><img width="502" height="92" alt="Pregunta 41" data-pos="p0,273818,1256"></span><span class="print" style="width:min(100%,431px);aspect-ratio:684/489"><img width="684" height="489" alt="Pregunta 41" data-pos="p0,275074,11054"></span></div></article>
+<article id="p1-42"><h3><a href="#p1-42">Pregunta 42</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,432px);aspect-ratio:685/421"><img width="685" height="421" alt="Pregunta 42" data-pos="p0,286128,8506"></span></div></article>
+<article id="p1-43"><h3><a href="#p1-43">Pregunta 43</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/195"><img width="680" height="195" alt="Pregunta 43" data-pos="p0,294634,4890"></span></div></article>
+<article id="p1-44"><h3><a href="#p1-44">Pregunta 44</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:681/307"><img width="681" height="307" alt="Pregunta 44" data-pos="p0,299524,7698"></span></div></article>
+<article id="p1-45"><h3><a href="#p1-45">Pregunta 45</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/260"><img width="680" height="260" alt="Pregunta 45" data-pos="p0,307222,5660"></span></div></article>
+<article id="p1-46"><h3><a href="#p1-46">Pregunta 46</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/296"><img width="680" height="296" alt="Pregunta 46" data-pos="p0,312882,6526"></span></div></article>
+<article id="p1-47"><h3><a href="#p1-47">Pregunta 47</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,430px);aspect-ratio:682/629"><img width="682" height="629" alt="Pregunta 47" data-pos="p0,319408,10908"></span></div></article>
+<article id="p1-48"><h3><a href="#p1-48">Pregunta 48</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:684/505"><img width="684" height="505" alt="Pregunta 48" data-pos="p0,330316,10542"></span></div></article>
+<article id="p1-49"><h3><a href="#p1-49">Pregunta 49</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:684/432"><img width="684" height="432" alt="Pregunta 49" data-pos="p0,340858,9300"></span></div></article>
+<article id="p1-50"><h3><a href="#p1-50">Pregunta 50</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:684/409"><img width="684" height="409" alt="Pregunta 50" data-pos="p0,350158,5970"></span></div></article>
+<article id="p1-51"><h3><a href="#p1-51">Pregunta 51</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,252px);aspect-ratio:400/38"><img width="400" height="38" alt="Pregunta 51" data-pos="p0,356128,702"></span><span class="print" style="width:min(100%,431px);aspect-ratio:683/299"><img width="683" height="299" alt="Pregunta 51" data-pos="p0,356830,6264"></span></div></article>
+<article id="p1-52"><h3><a href="#p1-52">Pregunta 52</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:681/189"><img width="681" height="189" alt="Pregunta 52" data-pos="p0,363094,3924"></span></div></article>
+<article id="p1-53"><h3><a href="#p1-53">Pregunta 53</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:679/259"><img width="679" height="259" alt="Pregunta 53" data-pos="p0,367018,4916"></span></div></article>
+<article id="p1-54"><h3><a href="#p1-54">Pregunta 54</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/357"><img width="680" height="357" alt="Pregunta 54" data-pos="p0,371934,7300"></span></div></article>
+<article id="p1-55"><h3><a href="#p1-55">Pregunta 55</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/394"><img width="680" height="394" alt="Pregunta 55" data-pos="p0,379234,7602"></span></div></article>
+<article id="p1-56"><h3><a href="#p1-56">Pregunta 56</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/360"><img width="680" height="360" alt="Pregunta 56" data-pos="p0,386836,6306"></span></div></article>
+<article id="p1-57"><h3><a href="#p1-57">Pregunta 57</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,358px);aspect-ratio:568/121"><img width="568" height="121" alt="Pregunta 57" data-pos="p0,393142,1610"></span></div></article>
+<article id="p1-58"><h3><a href="#p1-58">Pregunta 58</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:684/250"><img width="684" height="250" alt="Pregunta 58" data-pos="p0,394752,6358"></span></div></article>
+<article id="p1-59"><h3><a href="#p1-59">Pregunta 59</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:684/257"><img width="684" height="257" alt="Pregunta 59" data-pos="p0,401110,4664"></span></div></article>
+<article id="p1-60"><h3><a href="#p1-60">Pregunta 60</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,433px);aspect-ratio:686/188"><img width="686" height="188" alt="Pregunta 60" data-pos="p0,405774,3984"></span></div></article>
+<article id="p1-61"><h3><a href="#p1-61">Pregunta 61</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:683/250"><img width="683" height="250" alt="Pregunta 61" data-pos="p0,409758,5174"></span></div></article>
+<article id="p1-62"><h3><a href="#p1-62">Pregunta 62</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:684/228"><img width="684" height="228" alt="Pregunta 62" data-pos="p0,414932,4826"></span></div></article>
+<article id="p1-63"><h3><a href="#p1-63">Pregunta 63</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,432px);aspect-ratio:685/256"><img width="685" height="256" alt="Pregunta 63" data-pos="p0,419758,5982"></span></div></article>
+<article id="p1-64"><h3><a href="#p1-64">Pregunta 64</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:683/253"><img width="683" height="253" alt="Pregunta 64" data-pos="p0,425740,5428"></span></div></article>
+<article id="p1-65"><h3><a href="#p1-65">Pregunta 65</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,427px);aspect-ratio:677/295"><img width="677" height="295" alt="Pregunta 65" data-pos="p0,431168,5932"></span></div></article>
+<article id="p1-66"><h3><a href="#p1-66">Pregunta 66</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:678/194"><img width="678" height="194" alt="Pregunta 66" data-pos="p0,437100,3704"></span></div></article>
+<article id="p1-67"><h3><a href="#p1-67">Pregunta 67</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,427px);aspect-ratio:677/217"><img width="677" height="217" alt="Pregunta 67" data-pos="p0,440804,4678"></span></div></article>
+<article id="p1-68"><h3><a href="#p1-68">Pregunta 68</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,426px);aspect-ratio:676/218"><img width="676" height="218" alt="Pregunta 68" data-pos="p0,445482,4260"></span></div></article>
+<article id="p1-69"><h3><a href="#p1-69">Pregunta 69</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:678/189"><img width="678" height="189" alt="Pregunta 69" data-pos="p0,449742,4560"></span></div></article>
+<article id="p1-70"><h3><a href="#p1-70">Pregunta 70</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:678/146"><img width="678" height="146" alt="Pregunta 70" data-pos="p0,454302,2838"></span></div></article>
+<article id="p1-71"><h3><a href="#p1-71">Pregunta 71</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:679/145"><img width="679" height="145" alt="Pregunta 71" data-pos="p0,457140,3368"></span></div></article>
+<article id="p1-72"><h3><a href="#p1-72">Pregunta 72</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:679/154"><img width="679" height="154" alt="Pregunta 72" data-pos="p0,460508,3646"></span></div></article>
+<article id="p1-73"><h3><a href="#p1-73">Pregunta 73</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:678/111"><img width="678" height="111" alt="Pregunta 73" data-pos="p0,464154,2774"></span><span class="print" style="width:min(100%,341px);aspect-ratio:541/110"><img width="541" height="110" alt="Pregunta 73" data-pos="p0,466928,1650"></span></div></article>
+<article id="p1-74"><h3><a href="#p1-74">Pregunta 74</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,424px);aspect-ratio:673/148"><img width="673" height="148" alt="Pregunta 74" data-pos="p0,468578,2404"></span></div></article>
+<article id="p1-75"><h3><a href="#p1-75">Pregunta 75</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:683/189"><img width="683" height="189" alt="Pregunta 75" data-pos="p0,470982,2842"></span></div></article>
+<article id="p1-76"><h3><a href="#p1-76">Pregunta 76</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,430px);aspect-ratio:682/294"><img width="682" height="294" alt="Pregunta 76" data-pos="p0,473824,6130"></span></div></article>
+<article id="p1-77"><h3><a href="#p1-77">Pregunta 77</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,430px);aspect-ratio:682/179"><img width="682" height="179" alt="Pregunta 77" data-pos="p0,479954,3646"></span></div></article>
+<article id="p1-78"><h3><a href="#p1-78">Pregunta 78</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,423px);aspect-ratio:671/253"><img width="671" height="253" alt="Pregunta 78" data-pos="p0,483600,4936"></span></div></article>
+<article id="p1-79"><h3><a href="#p1-79">Pregunta 79</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,426px);aspect-ratio:676/264"><img width="676" height="264" alt="Pregunta 79" data-pos="p0,488536,6044"></span></div></article>
+<article id="p1-80"><h3><a href="#p1-80">Pregunta 80</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:683/246"><img width="683" height="246" alt="Pregunta 80" data-pos="p0,494580,5552"></span></div></article>
+<div class="area" id="area2"><div class="overline">Prueba II · 40 preguntas</div><h2>Matemática</h2></div>
+<article id="p2-1"><h3><a href="#p2-1">Pregunta 1</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,162px);aspect-ratio:257/42"><img width="257" height="42" alt="Pregunta 1" data-pos="p0,500132,602"></span><span class="print" style="width:min(100%,430px);aspect-ratio:682/141"><img width="682" height="141" alt="Pregunta 1" data-pos="p0,500734,2836"></span></div></article>
+<article id="p2-2"><h3><a href="#p2-2">Pregunta 2</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/117"><img width="680" height="117" alt="Pregunta 2" data-pos="p0,503570,2706"></span></div></article>
+<article id="p2-3"><h3><a href="#p2-3">Pregunta 3</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,430px);aspect-ratio:682/274"><img width="682" height="274" alt="Pregunta 3" data-pos="p0,506276,5514"></span></div></article>
+<article id="p2-4"><h3><a href="#p2-4">Pregunta 4</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:681/156"><img width="681" height="156" alt="Pregunta 4" data-pos="p0,511790,4056"></span></div></article>
+<article id="p2-5"><h3><a href="#p2-5">Pregunta 5</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:681/540"><img width="681" height="540" alt="Pregunta 5" data-pos="p0,515846,5740"></span></div></article>
+<article id="p2-6"><h3><a href="#p2-6">Pregunta 6</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,430px);aspect-ratio:682/192"><img width="682" height="192" alt="Pregunta 6" data-pos="p0,521586,3194"></span></div></article>
+<article id="p2-7"><h3><a href="#p2-7">Pregunta 7</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:684/178"><img width="684" height="178" alt="Pregunta 7" data-pos="p0,524780,2952"></span></div></article>
+<article id="p2-8"><h3><a href="#p2-8">Pregunta 8</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,404px);aspect-ratio:640/805"><img width="640" height="805" alt="Pregunta 8" data-pos="p0,527732,5896"></span></div></article>
+<article id="p2-9"><h3><a href="#p2-9">Pregunta 9</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,430px);aspect-ratio:682/184"><img width="682" height="184" alt="Pregunta 9" data-pos="p0,533628,2236"></span><span class="print" style="width:min(100%,368px);aspect-ratio:584/82"><img width="584" height="82" alt="Pregunta 9" data-pos="p0,535864,1296"></span></div></article>
+<article id="p2-10"><h3><a href="#p2-10">Pregunta 10</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:684/559"><img width="684" height="559" alt="Pregunta 10" data-pos="p0,537160,7890"></span></div></article>
+<article id="p2-11"><h3><a href="#p2-11">Pregunta 11</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,407px);aspect-ratio:646/262"><img width="646" height="262" alt="Pregunta 11" data-pos="p0,545050,2864"></span></div></article>
+<article id="p2-12"><h3><a href="#p2-12">Pregunta 12</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,402px);aspect-ratio:638/473"><img width="638" height="473" alt="Pregunta 12" data-pos="p0,547914,4322"></span></div></article>
+<article id="p2-13"><h3><a href="#p2-13">Pregunta 13</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,397px);aspect-ratio:630/245"><img width="630" height="245" alt="Pregunta 13" data-pos="p0,552236,2510"></span></div></article>
+<article id="p2-14"><h3><a href="#p2-14">Pregunta 14</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,383px);aspect-ratio:608/414"><img width="608" height="414" alt="Pregunta 14" data-pos="p0,554746,4766"></span></div></article>
+<article id="p2-15"><h3><a href="#p2-15">Pregunta 15</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,433px);aspect-ratio:687/194"><img width="687" height="194" alt="Pregunta 15" data-pos="p0,559512,3170"></span></div></article>
+<article id="p2-16"><h3><a href="#p2-16">Pregunta 16</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,432px);aspect-ratio:685/334"><img width="685" height="334" alt="Pregunta 16" data-pos="p0,562682,6520"></span></div></article>
+<article id="p2-17"><h3><a href="#p2-17">Pregunta 17</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:678/343"><img width="678" height="343" alt="Pregunta 17" data-pos="p0,569202,4916"></span></div></article>
+<article id="p2-18"><h3><a href="#p2-18">Pregunta 18</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,433px);aspect-ratio:687/312"><img width="687" height="312" alt="Pregunta 18" data-pos="p0,574118,4546"></span></div></article>
+<article id="p2-19"><h3><a href="#p2-19">Pregunta 19</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,427px);aspect-ratio:677/215"><img width="677" height="215" alt="Pregunta 19" data-pos="p0,578664,3452"></span></div></article>
+<article id="p2-20"><h3><a href="#p2-20">Pregunta 20</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/236"><img width="680" height="236" alt="Pregunta 20" data-pos="p0,582116,4268"></span></div></article>
+<article id="p2-21"><h3><a href="#p2-21">Pregunta 21</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,410px);aspect-ratio:651/309"><img width="651" height="309" alt="Pregunta 21" data-pos="p0,586384,3650"></span></div></article>
+<article id="p2-22"><h3><a href="#p2-22">Pregunta 22</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/359"><img width="680" height="359" alt="Pregunta 22" data-pos="p0,590034,4824"></span></div></article>
+<article id="p2-23"><h3><a href="#p2-23">Pregunta 23</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,419px);aspect-ratio:665/134"><img width="665" height="134" alt="Pregunta 23" data-pos="p0,594858,1908"></span></div></article>
+<article id="p2-24"><h3><a href="#p2-24">Pregunta 24</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/129"><img width="680" height="129" alt="Pregunta 24" data-pos="p0,596766,3238"></span><span class="print" style="width:min(100%,408px);aspect-ratio:647/551"><img width="647" height="551" alt="Pregunta 24" data-pos="p0,600004,4724"></span></div></article>
+<article id="p2-25"><h3><a href="#p2-25">Pregunta 25</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:684/330"><img width="684" height="330" alt="Pregunta 25" data-pos="p0,604728,5462"></span></div></article>
+<article id="p2-26"><h3><a href="#p2-26">Pregunta 26</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,433px);aspect-ratio:687/338"><img width="687" height="338" alt="Pregunta 26" data-pos="p0,610190,6300"></span></div></article>
+<article id="p2-27"><h3><a href="#p2-27">Pregunta 27</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:684/433"><img width="684" height="433" alt="Pregunta 27" data-pos="p0,616490,4458"></span><span class="print" style="width:min(100%,375px);aspect-ratio:595/33"><img width="595" height="33" alt="Pregunta 27" data-pos="p0,620948,906"></span></div></article>
+<article id="p2-28"><h3><a href="#p2-28">Pregunta 28</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:681/324"><img width="681" height="324" alt="Pregunta 28" data-pos="p0,621854,6010"></span></div></article>
+<article id="p2-29"><h3><a href="#p2-29">Pregunta 29</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/328"><img width="680" height="328" alt="Pregunta 29" data-pos="p0,627864,5456"></span></div></article>
+<article id="p2-30"><h3><a href="#p2-30">Pregunta 30</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/682"><img width="680" height="682" alt="Pregunta 30" data-pos="p0,633320,7380"></span></div></article>
+<article id="p2-31"><h3><a href="#p2-31">Pregunta 31</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:683/227"><img width="683" height="227" alt="Pregunta 31" data-pos="p0,640700,5656"></span><span class="print" style="width:min(100%,395px);aspect-ratio:626/719"><img width="626" height="719" alt="Pregunta 31" data-pos="p0,646356,5422"></span></div></article>
+<article id="p2-32"><h3><a href="#p2-32">Pregunta 32</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,433px);aspect-ratio:686/503"><img width="686" height="503" alt="Pregunta 32" data-pos="p0,651778,3600"></span></div></article>
+<article id="p2-33"><h3><a href="#p2-33">Pregunta 33</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,433px);aspect-ratio:687/375"><img width="687" height="375" alt="Pregunta 33" data-pos="p0,655378,4948"></span></div></article>
+<article id="p2-34"><h3><a href="#p2-34">Pregunta 34</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,430px);aspect-ratio:682/437"><img width="682" height="437" alt="Pregunta 34" data-pos="p0,660326,9218"></span></div></article>
+<article id="p2-35"><h3><a href="#p2-35">Pregunta 35</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,430px);aspect-ratio:682/394"><img width="682" height="394" alt="Pregunta 35" data-pos="p0,669544,6002"></span></div></article>
+<article id="p2-36"><h3><a href="#p2-36">Pregunta 36</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:683/289"><img width="683" height="289" alt="Pregunta 36" data-pos="p0,675546,5234"></span></div></article>
+<article id="p2-37"><h3><a href="#p2-37">Pregunta 37</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:679/188"><img width="679" height="188" alt="Pregunta 37" data-pos="p0,680780,3272"></span><span class="print" style="width:min(100%,358px);aspect-ratio:567/91"><img width="567" height="91" alt="Pregunta 37" data-pos="p0,684052,1276"></span></div></article>
+<article id="p2-38"><h3><a href="#p2-38">Pregunta 38</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,432px);aspect-ratio:685/587"><img width="685" height="587" alt="Pregunta 38" data-pos="p0,685328,5292"></span></div></article>
+<article id="p2-39"><h3><a href="#p2-39">Pregunta 39</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,400px);aspect-ratio:634/249"><img width="634" height="249" alt="Pregunta 39" data-pos="p0,690620,2526"></span></div></article>
+<article id="p2-40"><h3><a href="#p2-40">Pregunta 40</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,373px);aspect-ratio:592/377"><img width="592" height="377" alt="Pregunta 40" data-pos="p0,693146,3082"></span></div></article>
+<div class="area" id="area3"><div class="overline">Prueba III · 40 preguntas</div><h2>Física y Química</h2></div>
+<article id="p3-1"><h3><a href="#p3-1">Pregunta 1</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,129px);aspect-ratio:129/41"><img width="129" height="41" alt="Pregunta 1" data-pos="p0,696228,352"></span><span class="print" style="width:min(100%,430px);aspect-ratio:682/427"><img width="682" height="427" alt="Pregunta 1" data-pos="p0,696580,5370"></span></div></article>
+<article id="p3-2"><h3><a href="#p3-2">Pregunta 2</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:683/275"><img width="683" height="275" alt="Pregunta 2" data-pos="p0,701950,4830"></span></div></article>
+<article id="p3-3"><h3><a href="#p3-3">Pregunta 3</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,430px);aspect-ratio:682/643"><img width="682" height="643" alt="Pregunta 3" data-pos="p0,706780,7300"></span></div></article>
+<article id="p3-4"><h3><a href="#p3-4">Pregunta 4</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,434px);aspect-ratio:688/867"><img width="688" height="867" alt="Pregunta 4" data-pos="p0,714080,15796"></span></div></article>
+<article id="p3-5"><h3><a href="#p3-5">Pregunta 5</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,448px);aspect-ratio:710/508"><img width="710" height="508" alt="Pregunta 5" data-pos="p0,729876,8704"></span><span class="print" style="width:min(100%,377px);aspect-ratio:598/396"><img width="598" height="396" alt="Pregunta 5" data-pos="p0,738580,1788"></span></div></article>
+<article id="p3-6"><h3><a href="#p3-6">Pregunta 6</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/333"><img width="680" height="333" alt="Pregunta 6" data-pos="p0,740368,7362"></span></div></article>
+<article id="p3-7"><h3><a href="#p3-7">Pregunta 7</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:681/777"><img width="681" height="777" alt="Pregunta 7" data-pos="p0,747730,11666"></span></div></article>
+<article id="p3-8"><h3><a href="#p3-8">Pregunta 8</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/193"><img width="680" height="193" alt="Pregunta 8" data-pos="p0,759396,5494"></span><span class="print" style="width:min(100%,412px);aspect-ratio:653/503"><img width="653" height="503" alt="Pregunta 8" data-pos="p0,764890,4620"></span></div></article>
+<article id="p3-9"><h3><a href="#p3-9">Pregunta 9</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,432px);aspect-ratio:685/1092"><img width="685" height="1092" alt="Pregunta 9" data-pos="p0,769510,14782"></span></div></article>
+<article id="p3-10"><h3><a href="#p3-10">Pregunta 10</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:684/113"><img width="684" height="113" alt="Pregunta 10" data-pos="p0,784292,3046"></span><span class="print" style="width:min(100%,429px);aspect-ratio:681/480"><img width="681" height="480" alt="Pregunta 10" data-pos="p0,787338,5278"></span></div></article>
+<article id="p3-11"><h3><a href="#p3-11">Pregunta 11</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,430px);aspect-ratio:682/1058"><img width="682" height="1058" alt="Pregunta 11" data-pos="p0,792616,16950"></span></div></article>
+<article id="p3-12"><h3><a href="#p3-12">Pregunta 12</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:681/148"><img width="681" height="148" alt="Pregunta 12" data-pos="p0,809566,4582"></span><span class="print" style="width:min(100%,357px);aspect-ratio:566/478"><img width="566" height="478" alt="Pregunta 12" data-pos="p0,814148,1708"></span></div></article>
+<article id="p3-13"><h3><a href="#p3-13">Pregunta 13</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,432px);aspect-ratio:685/1071"><img width="685" height="1071" alt="Pregunta 13" data-pos="p0,815856,12462"></span></div></article>
+<article id="p3-14"><h3><a href="#p3-14">Pregunta 14</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,432px);aspect-ratio:685/111"><img width="685" height="111" alt="Pregunta 14" data-pos="p0,828318,3388"></span><span class="print" style="width:min(100%,380px);aspect-ratio:602/437"><img width="602" height="437" alt="Pregunta 14" data-pos="p0,831706,5242"></span></div></article>
+<article id="p3-15"><h3><a href="#p3-15">Pregunta 15</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/812"><img width="680" height="812" alt="Pregunta 15" data-pos="p0,836948,13070"></span></div></article>
+<article id="p3-16"><h3><a href="#p3-16">Pregunta 16</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/488"><img width="680" height="488" alt="Pregunta 16" data-pos="p0,850018,7910"></span></div></article>
+<article id="p3-17"><h3><a href="#p3-17">Pregunta 17</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:683/376"><img width="683" height="376" alt="Pregunta 17" data-pos="p0,857928,7880"></span></div></article>
+<article id="p3-18"><h3><a href="#p3-18">Pregunta 18</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:684/938"><img width="684" height="938" alt="Pregunta 18" data-pos="p0,865808,10788"></span></div></article>
+<article id="p3-19"><h3><a href="#p3-19">Pregunta 19</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:684/371"><img width="684" height="371" alt="Pregunta 19" data-pos="p0,876596,8924"></span><span class="print" style="width:min(100%,387px);aspect-ratio:614/142"><img width="614" height="142" alt="Pregunta 19" data-pos="p0,885520,2146"></span></div></article>
+<article id="p3-20"><h3><a href="#p3-20">Pregunta 20</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:681/532"><img width="681" height="532" alt="Pregunta 20" data-pos="p0,887666,7218"></span></div></article>
+<article id="p3-21"><h3><a href="#p3-21">Pregunta 21</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,160px);aspect-ratio:171/50"><img width="171" height="50" alt="Pregunta 21" data-pos="p0,894884,438"></span><span class="print" style="width:min(100%,426px);aspect-ratio:675/326"><img width="675" height="326" alt="Pregunta 21" data-pos="p0,895322,4890"></span></div></article>
+<article id="p3-22"><h3><a href="#p3-22">Pregunta 22</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:681/299"><img width="681" height="299" alt="Pregunta 22" data-pos="p0,900212,5468"></span></div></article>
+<article id="p3-23"><h3><a href="#p3-23">Pregunta 23</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:679/169"><img width="679" height="169" alt="Pregunta 23" data-pos="p0,905680,4148"></span><span class="print" style="width:min(100%,251px);aspect-ratio:398/276"><img width="398" height="276" alt="Pregunta 23" data-pos="p0,909828,2990"></span></div></article>
+<article id="p3-24"><h3><a href="#p3-24">Pregunta 24</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:684/442"><img width="684" height="442" alt="Pregunta 24" data-pos="p0,912818,5486"></span></div></article>
+<article id="p3-25"><h3><a href="#p3-25">Pregunta 25</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:684/505"><img width="684" height="505" alt="Pregunta 25" data-pos="p0,918304,12456"></span></div></article>
+<article id="p3-26"><h3><a href="#p3-26">Pregunta 26</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:683/215"><img width="683" height="215" alt="Pregunta 26" data-pos="p0,930760,3956"></span></div></article>
+<article id="p3-27"><h3><a href="#p3-27">Pregunta 27</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,432px);aspect-ratio:685/207"><img width="685" height="207" alt="Pregunta 27" data-pos="p0,934716,4846"></span><span class="print" style="width:min(100%,358px);aspect-ratio:568/90"><img width="568" height="90" alt="Pregunta 27" data-pos="p0,939562,1128"></span></div></article>
+<article id="p3-28"><h3><a href="#p3-28">Pregunta 28</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/444"><img width="680" height="444" alt="Pregunta 28" data-pos="p0,940690,8532"></span></div></article>
+<article id="p3-29"><h3><a href="#p3-29">Pregunta 29</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:678/168"><img width="678" height="168" alt="Pregunta 29" data-pos="p0,949222,3764"></span></div></article>
+<article id="p3-30"><h3><a href="#p3-30">Pregunta 30</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:679/353"><img width="679" height="353" alt="Pregunta 30" data-pos="p0,952986,6926"></span></div></article>
+<article id="p3-31"><h3><a href="#p3-31">Pregunta 31</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/216"><img width="680" height="216" alt="Pregunta 31" data-pos="p0,959912,4148"></span></div></article>
+<article id="p3-32"><h3><a href="#p3-32">Pregunta 32</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:680/348"><img width="680" height="348" alt="Pregunta 32" data-pos="p0,964060,7976"></span><span class="print" style="width:min(100%,429px);aspect-ratio:680/177"><img width="680" height="177" alt="Pregunta 32" data-pos="p0,972036,3108"></span></div></article>
+<article id="p3-33"><h3><a href="#p3-33">Pregunta 33</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:681/285"><img width="681" height="285" alt="Pregunta 33" data-pos="p0,975144,3934"></span></div></article>
+<article id="p3-34"><h3><a href="#p3-34">Pregunta 34</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:683/543"><img width="683" height="543" alt="Pregunta 34" data-pos="p0,979078,8830"></span></div></article>
+<article id="p3-35"><h3><a href="#p3-35">Pregunta 35</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,429px);aspect-ratio:681/317"><img width="681" height="317" alt="Pregunta 35" data-pos="p0,987908,4812"></span></div></article>
+<article id="p3-36"><h3><a href="#p3-36">Pregunta 36</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,430px);aspect-ratio:682/319"><img width="682" height="319" alt="Pregunta 36" data-pos="p0,992720,4744"></span><span class="print" style="width:min(100%,380px);aspect-ratio:603/34"><img width="603" height="34" alt="Pregunta 36" data-pos="p0,997464,960"></span></div></article>
+<article id="p3-37"><h3><a href="#p3-37">Pregunta 37</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,427px);aspect-ratio:677/510"><img width="677" height="510" alt="Pregunta 37" data-pos="p0,998424,7948"></span></div></article>
+<article id="p3-38"><h3><a href="#p3-38">Pregunta 38</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,428px);aspect-ratio:679/268"><img width="679" height="268" alt="Pregunta 38" data-pos="p0,1006372,5726"></span></div></article>
+<article id="p3-39"><h3><a href="#p3-39">Pregunta 39</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,431px);aspect-ratio:683/424"><img width="683" height="424" alt="Pregunta 39" data-pos="p0,1012098,8542"></span></div></article>
+<article id="p3-40"><h3><a href="#p3-40">Pregunta 40</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,430px);aspect-ratio:682/386"><img width="682" height="386" alt="Pregunta 40" data-pos="p0,1020640,6924"></span></div></article>
+<section id="claves"><div class="overline">Ordinario 2001-I</div><h2>Tabla de claves</h2><p>Selecciona el número para volver a la pregunta. Pulsa las letras azules para ver la solución.</p>
+<h3 class="sectionKeys" id="claves1"><span>Prueba I</span> · Aptitud Académica y Cultura General</h3>
+<table class="keys" aria-labelledby="claves1"><thead><tr><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th></tr></thead><tbody>
+<tr><td><a href="#p1-1" aria-label="Ir a la pregunta 1">1</a><button data-n="1-1" data-title="Prueba I · Pregunta 1" aria-label="Solución de la pregunta 1, clave D">D</button></td><td><a href="#p1-21" aria-label="Ir a la pregunta 21">21</a><button data-n="1-21" data-title="Prueba I · Pregunta 21" aria-label="Solución de la pregunta 21, clave E">E</button></td><td><a href="#p1-41" aria-label="Ir a la pregunta 41">41</a><button data-n="1-41" data-title="Prueba I · Pregunta 41" aria-label="Solución de la pregunta 41, clave C">C</button></td><td><a href="#p1-61" aria-label="Ir a la pregunta 61">61</a><button data-n="1-61" data-title="Prueba I · Pregunta 61" aria-label="Solución de la pregunta 61, clave C">C</button></td></tr>
+<tr><td><a href="#p1-2" aria-label="Ir a la pregunta 2">2</a><button data-n="1-2" data-title="Prueba I · Pregunta 2" aria-label="Solución de la pregunta 2, clave B">B</button></td><td><a href="#p1-22" aria-label="Ir a la pregunta 22">22</a><button data-n="1-22" data-title="Prueba I · Pregunta 22" aria-label="Solución de la pregunta 22, clave D">D</button></td><td><a href="#p1-42" aria-label="Ir a la pregunta 42">42</a><button data-n="1-42" data-title="Prueba I · Pregunta 42" aria-label="Solución de la pregunta 42, clave E">E</button></td><td><a href="#p1-62" aria-label="Ir a la pregunta 62">62</a><button data-n="1-62" data-title="Prueba I · Pregunta 62" aria-label="Solución de la pregunta 62, clave C">C</button></td></tr>
+<tr><td><a href="#p1-3" aria-label="Ir a la pregunta 3">3</a><button data-n="1-3" data-title="Prueba I · Pregunta 3" aria-label="Solución de la pregunta 3, clave A">A</button></td><td><a href="#p1-23" aria-label="Ir a la pregunta 23">23</a><button data-n="1-23" data-title="Prueba I · Pregunta 23" aria-label="Solución de la pregunta 23, clave C">C</button></td><td><a href="#p1-43" aria-label="Ir a la pregunta 43">43</a><button data-n="1-43" data-title="Prueba I · Pregunta 43" aria-label="Solución de la pregunta 43, clave A">A</button></td><td><a href="#p1-63" aria-label="Ir a la pregunta 63">63</a><button data-n="1-63" data-title="Prueba I · Pregunta 63" aria-label="Solución de la pregunta 63, clave B">B</button></td></tr>
+<tr><td><a href="#p1-4" aria-label="Ir a la pregunta 4">4</a><button data-n="1-4" data-title="Prueba I · Pregunta 4" aria-label="Solución de la pregunta 4, clave E">E</button></td><td><a href="#p1-24" aria-label="Ir a la pregunta 24">24</a><button data-n="1-24" data-title="Prueba I · Pregunta 24" aria-label="Solución de la pregunta 24, clave C">C</button></td><td><a href="#p1-44" aria-label="Ir a la pregunta 44">44</a><button data-n="1-44" data-title="Prueba I · Pregunta 44" aria-label="Solución de la pregunta 44, clave B">B</button></td><td><a href="#p1-64" aria-label="Ir a la pregunta 64">64</a><button data-n="1-64" data-title="Prueba I · Pregunta 64" aria-label="Solución de la pregunta 64, clave C">C</button></td></tr>
+<tr><td><a href="#p1-5" aria-label="Ir a la pregunta 5">5</a><button data-n="1-5" data-title="Prueba I · Pregunta 5" aria-label="Solución de la pregunta 5, clave C">C</button></td><td><a href="#p1-25" aria-label="Ir a la pregunta 25">25</a><button data-n="1-25" data-title="Prueba I · Pregunta 25" aria-label="Solución de la pregunta 25, clave B">B</button></td><td><a href="#p1-45" aria-label="Ir a la pregunta 45">45</a><button data-n="1-45" data-title="Prueba I · Pregunta 45" aria-label="Solución de la pregunta 45, clave D">D</button></td><td><a href="#p1-65" aria-label="Ir a la pregunta 65">65</a><button data-n="1-65" data-title="Prueba I · Pregunta 65" aria-label="Solución de la pregunta 65, clave C">C</button></td></tr>
+<tr><td><a href="#p1-6" aria-label="Ir a la pregunta 6">6</a><button data-n="1-6" data-title="Prueba I · Pregunta 6" aria-label="Solución de la pregunta 6, clave C">C</button></td><td><a href="#p1-26" aria-label="Ir a la pregunta 26">26</a><button data-n="1-26" data-title="Prueba I · Pregunta 26" aria-label="Solución de la pregunta 26, clave C">C</button></td><td><a href="#p1-46" aria-label="Ir a la pregunta 46">46</a><button data-n="1-46" data-title="Prueba I · Pregunta 46" aria-label="Solución de la pregunta 46, clave A">A</button></td><td><a href="#p1-66" aria-label="Ir a la pregunta 66">66</a><button data-n="1-66" data-title="Prueba I · Pregunta 66" aria-label="Solución de la pregunta 66, clave E">E</button></td></tr>
+<tr><td><a href="#p1-7" aria-label="Ir a la pregunta 7">7</a><button data-n="1-7" data-title="Prueba I · Pregunta 7" aria-label="Solución de la pregunta 7, clave B">B</button></td><td><a href="#p1-27" aria-label="Ir a la pregunta 27">27</a><button data-n="1-27" data-title="Prueba I · Pregunta 27" aria-label="Solución de la pregunta 27, clave C">C</button></td><td><a href="#p1-47" aria-label="Ir a la pregunta 47">47</a><button data-n="1-47" data-title="Prueba I · Pregunta 47" aria-label="Solución de la pregunta 47, clave D">D</button></td><td><a href="#p1-67" aria-label="Ir a la pregunta 67">67</a><button data-n="1-67" data-title="Prueba I · Pregunta 67" aria-label="Solución de la pregunta 67, clave A">A</button></td></tr>
+<tr><td><a href="#p1-8" aria-label="Ir a la pregunta 8">8</a><button data-n="1-8" data-title="Prueba I · Pregunta 8" aria-label="Solución de la pregunta 8, clave C">C</button></td><td><a href="#p1-28" aria-label="Ir a la pregunta 28">28</a><button data-n="1-28" data-title="Prueba I · Pregunta 28" aria-label="Solución de la pregunta 28, clave B">B</button></td><td><a href="#p1-48" aria-label="Ir a la pregunta 48">48</a><button data-n="1-48" data-title="Prueba I · Pregunta 48" aria-label="Solución de la pregunta 48, clave D">D</button></td><td><a href="#p1-68" aria-label="Ir a la pregunta 68">68</a><button data-n="1-68" data-title="Prueba I · Pregunta 68" aria-label="Solución de la pregunta 68, clave C">C</button></td></tr>
+<tr><td><a href="#p1-9" aria-label="Ir a la pregunta 9">9</a><button data-n="1-9" data-title="Prueba I · Pregunta 9" aria-label="Solución de la pregunta 9, clave B">B</button></td><td><a href="#p1-29" aria-label="Ir a la pregunta 29">29</a><button data-n="1-29" data-title="Prueba I · Pregunta 29" aria-label="Solución de la pregunta 29, clave A">A</button></td><td><a href="#p1-49" aria-label="Ir a la pregunta 49">49</a><button data-n="1-49" data-title="Prueba I · Pregunta 49" aria-label="Solución de la pregunta 49, clave E">E</button></td><td><a href="#p1-69" aria-label="Ir a la pregunta 69">69</a><button data-n="1-69" data-title="Prueba I · Pregunta 69" aria-label="Solución de la pregunta 69, clave C">C</button></td></tr>
+<tr><td><a href="#p1-10" aria-label="Ir a la pregunta 10">10</a><button data-n="1-10" data-title="Prueba I · Pregunta 10" aria-label="Solución de la pregunta 10, clave D">D</button></td><td><a href="#p1-30" aria-label="Ir a la pregunta 30">30</a><button data-n="1-30" data-title="Prueba I · Pregunta 30" aria-label="Solución de la pregunta 30, clave B">B</button></td><td><a href="#p1-50" aria-label="Ir a la pregunta 50">50</a><button data-n="1-50" data-title="Prueba I · Pregunta 50" aria-label="Solución de la pregunta 50, clave C">C</button></td><td><a href="#p1-70" aria-label="Ir a la pregunta 70">70</a><button data-n="1-70" data-title="Prueba I · Pregunta 70" aria-label="Solución de la pregunta 70, clave E">E</button></td></tr>
+<tr><td><a href="#p1-11" aria-label="Ir a la pregunta 11">11</a><button data-n="1-11" data-title="Prueba I · Pregunta 11" aria-label="Solución de la pregunta 11, clave C">C</button></td><td><a href="#p1-31" aria-label="Ir a la pregunta 31">31</a><button data-n="1-31" data-title="Prueba I · Pregunta 31" aria-label="Solución de la pregunta 31, clave C">C</button></td><td><a href="#p1-51" aria-label="Ir a la pregunta 51">51</a><button data-n="1-51" data-title="Prueba I · Pregunta 51" aria-label="Solución de la pregunta 51, clave B">B</button></td><td><a href="#p1-71" aria-label="Ir a la pregunta 71">71</a><button data-n="1-71" data-title="Prueba I · Pregunta 71" aria-label="Solución de la pregunta 71, clave D">D</button></td></tr>
+<tr><td><a href="#p1-12" aria-label="Ir a la pregunta 12">12</a><button data-n="1-12" data-title="Prueba I · Pregunta 12" aria-label="Solución de la pregunta 12, clave B">B</button></td><td><a href="#p1-32" aria-label="Ir a la pregunta 32">32</a><button data-n="1-32" data-title="Prueba I · Pregunta 32" aria-label="Solución de la pregunta 32, clave A">A</button></td><td><a href="#p1-52" aria-label="Ir a la pregunta 52">52</a><button data-n="1-52" data-title="Prueba I · Pregunta 52" aria-label="Solución de la pregunta 52, clave C">C</button></td><td><a href="#p1-72" aria-label="Ir a la pregunta 72">72</a><button data-n="1-72" data-title="Prueba I · Pregunta 72" aria-label="Solución de la pregunta 72, clave C">C</button></td></tr>
+<tr><td><a href="#p1-13" aria-label="Ir a la pregunta 13">13</a><button data-n="1-13" data-title="Prueba I · Pregunta 13" aria-label="Solución de la pregunta 13, clave E">E</button></td><td><a href="#p1-33" aria-label="Ir a la pregunta 33">33</a><button data-n="1-33" data-title="Prueba I · Pregunta 33" aria-label="Solución de la pregunta 33, clave D">D</button></td><td><a href="#p1-53" aria-label="Ir a la pregunta 53">53</a><button data-n="1-53" data-title="Prueba I · Pregunta 53" aria-label="Solución de la pregunta 53, clave B">B</button></td><td><a href="#p1-73" aria-label="Ir a la pregunta 73">73</a><button data-n="1-73" data-title="Prueba I · Pregunta 73" aria-label="Solución de la pregunta 73, clave C">C</button></td></tr>
+<tr><td><a href="#p1-14" aria-label="Ir a la pregunta 14">14</a><button data-n="1-14" data-title="Prueba I · Pregunta 14" aria-label="Solución de la pregunta 14, clave C">C</button></td><td><a href="#p1-34" aria-label="Ir a la pregunta 34">34</a><button data-n="1-34" data-title="Prueba I · Pregunta 34" aria-label="Solución de la pregunta 34, clave E">E</button></td><td><a href="#p1-54" aria-label="Ir a la pregunta 54">54</a><button data-n="1-54" data-title="Prueba I · Pregunta 54" aria-label="Solución de la pregunta 54, clave B">B</button></td><td><a href="#p1-74" aria-label="Ir a la pregunta 74">74</a><button data-n="1-74" data-title="Prueba I · Pregunta 74" aria-label="Solución de la pregunta 74, clave E">E</button></td></tr>
+<tr><td><a href="#p1-15" aria-label="Ir a la pregunta 15">15</a><button data-n="1-15" data-title="Prueba I · Pregunta 15" aria-label="Solución de la pregunta 15, clave E">E</button></td><td><a href="#p1-35" aria-label="Ir a la pregunta 35">35</a><button data-n="1-35" data-title="Prueba I · Pregunta 35" aria-label="Solución de la pregunta 35, clave C">C</button></td><td><a href="#p1-55" aria-label="Ir a la pregunta 55">55</a><button data-n="1-55" data-title="Prueba I · Pregunta 55" aria-label="Solución de la pregunta 55, clave D">D</button></td><td><a href="#p1-75" aria-label="Ir a la pregunta 75">75</a><button data-n="1-75" data-title="Prueba I · Pregunta 75" aria-label="Solución de la pregunta 75, clave C">C</button></td></tr>
+<tr><td><a href="#p1-16" aria-label="Ir a la pregunta 16">16</a><button data-n="1-16" data-title="Prueba I · Pregunta 16" aria-label="Solución de la pregunta 16, clave B">B</button></td><td><a href="#p1-36" aria-label="Ir a la pregunta 36">36</a><button data-n="1-36" data-title="Prueba I · Pregunta 36" aria-label="Solución de la pregunta 36, clave D">D</button></td><td><a href="#p1-56" aria-label="Ir a la pregunta 56">56</a><button data-n="1-56" data-title="Prueba I · Pregunta 56" aria-label="Solución de la pregunta 56, clave E">E</button></td><td><a href="#p1-76" aria-label="Ir a la pregunta 76">76</a><button data-n="1-76" data-title="Prueba I · Pregunta 76" aria-label="Solución de la pregunta 76, clave B">B</button></td></tr>
+<tr><td><a href="#p1-17" aria-label="Ir a la pregunta 17">17</a><button data-n="1-17" data-title="Prueba I · Pregunta 17" aria-label="Solución de la pregunta 17, clave A">A</button></td><td><a href="#p1-37" aria-label="Ir a la pregunta 37">37</a><button data-n="1-37" data-title="Prueba I · Pregunta 37" aria-label="Solución de la pregunta 37, clave B">B</button></td><td><a href="#p1-57" aria-label="Ir a la pregunta 57">57</a><button data-n="1-57" data-title="Prueba I · Pregunta 57" aria-label="Solución de la pregunta 57, clave A">A</button></td><td><a href="#p1-77" aria-label="Ir a la pregunta 77">77</a><button data-n="1-77" data-title="Prueba I · Pregunta 77" aria-label="Solución de la pregunta 77, clave C">C</button></td></tr>
+<tr><td><a href="#p1-18" aria-label="Ir a la pregunta 18">18</a><button data-n="1-18" data-title="Prueba I · Pregunta 18" aria-label="Solución de la pregunta 18, clave D">D</button></td><td><a href="#p1-38" aria-label="Ir a la pregunta 38">38</a><button data-n="1-38" data-title="Prueba I · Pregunta 38" aria-label="Solución de la pregunta 38, clave B">B</button></td><td><a href="#p1-58" aria-label="Ir a la pregunta 58">58</a><button data-n="1-58" data-title="Prueba I · Pregunta 58" aria-label="Solución de la pregunta 58, clave D">D</button></td><td><a href="#p1-78" aria-label="Ir a la pregunta 78">78</a><button data-n="1-78" data-title="Prueba I · Pregunta 78" aria-label="Solución de la pregunta 78, clave B">B</button></td></tr>
+<tr><td><a href="#p1-19" aria-label="Ir a la pregunta 19">19</a><button data-n="1-19" data-title="Prueba I · Pregunta 19" aria-label="Solución de la pregunta 19, clave D">D</button></td><td><a href="#p1-39" aria-label="Ir a la pregunta 39">39</a><button data-n="1-39" data-title="Prueba I · Pregunta 39" aria-label="Solución de la pregunta 39, clave A">A</button></td><td><a href="#p1-59" aria-label="Ir a la pregunta 59">59</a><button data-n="1-59" data-title="Prueba I · Pregunta 59" aria-label="Solución de la pregunta 59, clave C">C</button></td><td><a href="#p1-79" aria-label="Ir a la pregunta 79">79</a><button data-n="1-79" data-title="Prueba I · Pregunta 79" aria-label="Solución de la pregunta 79, clave D">D</button></td></tr>
+<tr><td><a href="#p1-20" aria-label="Ir a la pregunta 20">20</a><button data-n="1-20" data-title="Prueba I · Pregunta 20" aria-label="Solución de la pregunta 20, clave D">D</button></td><td><a href="#p1-40" aria-label="Ir a la pregunta 40">40</a><button data-n="1-40" data-title="Prueba I · Pregunta 40" aria-label="Solución de la pregunta 40, clave A">A</button></td><td><a href="#p1-60" aria-label="Ir a la pregunta 60">60</a><button data-n="1-60" data-title="Prueba I · Pregunta 60" aria-label="Solución de la pregunta 60, clave C">C</button></td><td><a href="#p1-80" aria-label="Ir a la pregunta 80">80</a><button data-n="1-80" data-title="Prueba I · Pregunta 80" aria-label="Solución de la pregunta 80, clave B">B</button></td></tr>
+</tbody></table>
+<h3 class="sectionKeys" id="claves2"><span>Prueba II</span> · Matemática</h3>
+<table class="keys" aria-labelledby="claves2"><thead><tr><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th></tr></thead><tbody>
+<tr><td><a href="#p2-1" aria-label="Ir a la pregunta 1">1</a><button data-n="2-1" data-title="Prueba II · Pregunta 1" aria-label="Solución de la pregunta 1, clave A">A</button></td><td><a href="#p2-11" aria-label="Ir a la pregunta 11">11</a><button data-n="2-11" data-title="Prueba II · Pregunta 11" aria-label="Solución de la pregunta 11, clave B">B</button></td><td><a href="#p2-21" aria-label="Ir a la pregunta 21">21</a><button data-n="2-21" data-title="Prueba II · Pregunta 21" aria-label="Solución de la pregunta 21, clave A">A</button></td><td><a href="#p2-31" aria-label="Ir a la pregunta 31">31</a><button data-n="2-31" data-title="Prueba II · Pregunta 31" aria-label="Solución de la pregunta 31, clave E">E</button></td></tr>
+<tr><td><a href="#p2-2" aria-label="Ir a la pregunta 2">2</a><button data-n="2-2" data-title="Prueba II · Pregunta 2" aria-label="Solución de la pregunta 2, clave D">D</button></td><td><a href="#p2-12" aria-label="Ir a la pregunta 12">12</a><button data-n="2-12" data-title="Prueba II · Pregunta 12" aria-label="Solución de la pregunta 12, clave D">D</button></td><td><a href="#p2-22" aria-label="Ir a la pregunta 22">22</a><button data-n="2-22" data-title="Prueba II · Pregunta 22" aria-label="Solución de la pregunta 22, clave D">D</button></td><td><a href="#p2-32" aria-label="Ir a la pregunta 32">32</a><button data-n="2-32" data-title="Prueba II · Pregunta 32" aria-label="Solución de la pregunta 32, clave B">B</button></td></tr>
+<tr><td><a href="#p2-3" aria-label="Ir a la pregunta 3">3</a><button data-n="2-3" data-title="Prueba II · Pregunta 3" aria-label="Solución de la pregunta 3, clave C">C</button></td><td><a href="#p2-13" aria-label="Ir a la pregunta 13">13</a><button data-n="2-13" data-title="Prueba II · Pregunta 13" aria-label="Solución de la pregunta 13, clave C">C</button></td><td><a href="#p2-23" aria-label="Ir a la pregunta 23">23</a><button data-n="2-23" data-title="Prueba II · Pregunta 23" aria-label="Solución de la pregunta 23, clave D">D</button></td><td><a href="#p2-33" aria-label="Ir a la pregunta 33">33</a><button data-n="2-33" data-title="Prueba II · Pregunta 33" aria-label="Solución de la pregunta 33, clave B">B</button></td></tr>
+<tr><td><a href="#p2-4" aria-label="Ir a la pregunta 4">4</a><button data-n="2-4" data-title="Prueba II · Pregunta 4" aria-label="Solución de la pregunta 4, clave B">B</button></td><td><a href="#p2-14" aria-label="Ir a la pregunta 14">14</a><button data-n="2-14" data-title="Prueba II · Pregunta 14" aria-label="Solución de la pregunta 14, clave B">B</button></td><td><a href="#p2-24" aria-label="Ir a la pregunta 24">24</a><button data-n="2-24" data-title="Prueba II · Pregunta 24" aria-label="Solución de la pregunta 24, clave A">A</button></td><td><a href="#p2-34" aria-label="Ir a la pregunta 34">34</a><button data-n="2-34" data-title="Prueba II · Pregunta 34" aria-label="Solución de la pregunta 34, clave B">B</button></td></tr>
+<tr><td><a href="#p2-5" aria-label="Ir a la pregunta 5">5</a><button data-n="2-5" data-title="Prueba II · Pregunta 5" aria-label="Solución de la pregunta 5, clave C">C</button></td><td><a href="#p2-15" aria-label="Ir a la pregunta 15">15</a><button data-n="2-15" data-title="Prueba II · Pregunta 15" aria-label="Solución de la pregunta 15, clave B">B</button></td><td><a href="#p2-25" aria-label="Ir a la pregunta 25">25</a><button data-n="2-25" data-title="Prueba II · Pregunta 25" aria-label="Solución de la pregunta 25, clave A">A</button></td><td><a href="#p2-35" aria-label="Ir a la pregunta 35">35</a><button data-n="2-35" data-title="Prueba II · Pregunta 35" aria-label="Solución de la pregunta 35, clave B">B</button></td></tr>
+<tr><td><a href="#p2-6" aria-label="Ir a la pregunta 6">6</a><button data-n="2-6" data-title="Prueba II · Pregunta 6" aria-label="Solución de la pregunta 6, clave D">D</button></td><td><a href="#p2-16" aria-label="Ir a la pregunta 16">16</a><button data-n="2-16" data-title="Prueba II · Pregunta 16" aria-label="Solución de la pregunta 16, clave B">B</button></td><td><a href="#p2-26" aria-label="Ir a la pregunta 26">26</a><button data-n="2-26" data-title="Prueba II · Pregunta 26" aria-label="Solución de la pregunta 26, clave E">E</button></td><td><a href="#p2-36" aria-label="Ir a la pregunta 36">36</a><button data-n="2-36" data-title="Prueba II · Pregunta 36" aria-label="Solución de la pregunta 36, clave A">A</button></td></tr>
+<tr><td><a href="#p2-7" aria-label="Ir a la pregunta 7">7</a><button data-n="2-7" data-title="Prueba II · Pregunta 7" aria-label="Solución de la pregunta 7, clave B">B</button></td><td><a href="#p2-17" aria-label="Ir a la pregunta 17">17</a><button data-n="2-17" data-title="Prueba II · Pregunta 17" aria-label="Solución de la pregunta 17, clave E">E</button></td><td><a href="#p2-27" aria-label="Ir a la pregunta 27">27</a><button data-n="2-27" data-title="Prueba II · Pregunta 27" aria-label="Solución de la pregunta 27, clave D">D</button></td><td><a href="#p2-37" aria-label="Ir a la pregunta 37">37</a><button data-n="2-37" data-title="Prueba II · Pregunta 37" aria-label="Solución de la pregunta 37, clave E">E</button></td></tr>
+<tr><td><a href="#p2-8" aria-label="Ir a la pregunta 8">8</a><button data-n="2-8" data-title="Prueba II · Pregunta 8" aria-label="Solución de la pregunta 8, clave C">C</button></td><td><a href="#p2-18" aria-label="Ir a la pregunta 18">18</a><button data-n="2-18" data-title="Prueba II · Pregunta 18" aria-label="Solución de la pregunta 18, clave E">E</button></td><td><a href="#p2-28" aria-label="Ir a la pregunta 28">28</a><button data-n="2-28" data-title="Prueba II · Pregunta 28" aria-label="Solución de la pregunta 28, clave C">C</button></td><td><a href="#p2-38" aria-label="Ir a la pregunta 38">38</a><button data-n="2-38" data-title="Prueba II · Pregunta 38" aria-label="Solución de la pregunta 38, clave E">E</button></td></tr>
+<tr><td><a href="#p2-9" aria-label="Ir a la pregunta 9">9</a><button data-n="2-9" data-title="Prueba II · Pregunta 9" aria-label="Solución de la pregunta 9, clave A">A</button></td><td><a href="#p2-19" aria-label="Ir a la pregunta 19">19</a><button data-n="2-19" data-title="Prueba II · Pregunta 19" aria-label="Solución de la pregunta 19, clave C">C</button></td><td><a href="#p2-29" aria-label="Ir a la pregunta 29">29</a><button data-n="2-29" data-title="Prueba II · Pregunta 29" aria-label="Solución de la pregunta 29, clave E">E</button></td><td><a href="#p2-39" aria-label="Ir a la pregunta 39">39</a><button data-n="2-39" data-title="Prueba II · Pregunta 39" aria-label="Solución de la pregunta 39, clave A">A</button></td></tr>
+<tr><td><a href="#p2-10" aria-label="Ir a la pregunta 10">10</a><button data-n="2-10" data-title="Prueba II · Pregunta 10" aria-label="Solución de la pregunta 10, clave E">E</button></td><td><a href="#p2-20" aria-label="Ir a la pregunta 20">20</a><button data-n="2-20" data-title="Prueba II · Pregunta 20" aria-label="Solución de la pregunta 20, clave D">D</button></td><td><a href="#p2-30" aria-label="Ir a la pregunta 30">30</a><button data-n="2-30" data-title="Prueba II · Pregunta 30" aria-label="Solución de la pregunta 30, clave C">C</button></td><td><a href="#p2-40" aria-label="Ir a la pregunta 40">40</a><button data-n="2-40" data-title="Prueba II · Pregunta 40" aria-label="Solución de la pregunta 40, clave B">B</button></td></tr>
+</tbody></table>
+<h3 class="sectionKeys" id="claves3"><span>Prueba III</span> · Física y Química</h3>
+<table class="keys" aria-labelledby="claves3"><thead><tr><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th></tr></thead><tbody>
+<tr><td><a href="#p3-1" aria-label="Ir a la pregunta 1">1</a><button data-n="3-1" data-title="Prueba III · Pregunta 1" aria-label="Solución de la pregunta 1, clave A">A</button></td><td><a href="#p3-11" aria-label="Ir a la pregunta 11">11</a><button data-n="3-11" data-title="Prueba III · Pregunta 11" aria-label="Solución de la pregunta 11, clave E">E</button></td><td><a href="#p3-21" aria-label="Ir a la pregunta 21">21</a><button data-n="3-21" data-title="Prueba III · Pregunta 21" aria-label="Solución de la pregunta 21, clave D">D</button></td><td><a href="#p3-31" aria-label="Ir a la pregunta 31">31</a><button data-n="3-31" data-title="Prueba III · Pregunta 31" aria-label="Solución de la pregunta 31, clave A">A</button></td></tr>
+<tr><td><a href="#p3-2" aria-label="Ir a la pregunta 2">2</a><button data-n="3-2" data-title="Prueba III · Pregunta 2" aria-label="Solución de la pregunta 2, clave C">C</button></td><td><a href="#p3-12" aria-label="Ir a la pregunta 12">12</a><button data-n="3-12" data-title="Prueba III · Pregunta 12" aria-label="Solución de la pregunta 12, clave B">B</button></td><td><a href="#p3-22" aria-label="Ir a la pregunta 22">22</a><button data-n="3-22" data-title="Prueba III · Pregunta 22" aria-label="Solución de la pregunta 22, clave C">C</button></td><td><a href="#p3-32" aria-label="Ir a la pregunta 32">32</a><button data-n="3-32" data-title="Prueba III · Pregunta 32" aria-label="Solución de la pregunta 32, clave D">D</button></td></tr>
+<tr><td><a href="#p3-3" aria-label="Ir a la pregunta 3">3</a><button data-n="3-3" data-title="Prueba III · Pregunta 3" aria-label="Solución de la pregunta 3, clave D">D</button></td><td><a href="#p3-13" aria-label="Ir a la pregunta 13">13</a><button data-n="3-13" data-title="Prueba III · Pregunta 13" aria-label="Solución de la pregunta 13, clave D">D</button></td><td><a href="#p3-23" aria-label="Ir a la pregunta 23">23</a><button data-n="3-23" data-title="Prueba III · Pregunta 23" aria-label="Solución de la pregunta 23, clave B">B</button></td><td><a href="#p3-33" aria-label="Ir a la pregunta 33">33</a><button data-n="3-33" data-title="Prueba III · Pregunta 33" aria-label="Solución de la pregunta 33, clave E">E</button></td></tr>
+<tr><td><a href="#p3-4" aria-label="Ir a la pregunta 4">4</a><button data-n="3-4" data-title="Prueba III · Pregunta 4" aria-label="Solución de la pregunta 4, clave C">C</button></td><td><a href="#p3-14" aria-label="Ir a la pregunta 14">14</a><button data-n="3-14" data-title="Prueba III · Pregunta 14" aria-label="Solución de la pregunta 14, clave D">D</button></td><td><a href="#p3-24" aria-label="Ir a la pregunta 24">24</a><button data-n="3-24" data-title="Prueba III · Pregunta 24" aria-label="Solución de la pregunta 24, clave E">E</button></td><td><a href="#p3-34" aria-label="Ir a la pregunta 34">34</a><button data-n="3-34" data-title="Prueba III · Pregunta 34" aria-label="Solución de la pregunta 34, clave B">B</button></td></tr>
+<tr><td><a href="#p3-5" aria-label="Ir a la pregunta 5">5</a><button data-n="3-5" data-title="Prueba III · Pregunta 5" aria-label="Solución de la pregunta 5, clave E">E</button></td><td><a href="#p3-15" aria-label="Ir a la pregunta 15">15</a><button data-n="3-15" data-title="Prueba III · Pregunta 15" aria-label="Solución de la pregunta 15, clave B">B</button></td><td><a href="#p3-25" aria-label="Ir a la pregunta 25">25</a><button data-n="3-25" data-title="Prueba III · Pregunta 25" aria-label="Solución de la pregunta 25, clave C">C</button></td><td><a href="#p3-35" aria-label="Ir a la pregunta 35">35</a><button data-n="3-35" data-title="Prueba III · Pregunta 35" aria-label="Solución de la pregunta 35, clave C">C</button></td></tr>
+<tr><td><a href="#p3-6" aria-label="Ir a la pregunta 6">6</a><button data-n="3-6" data-title="Prueba III · Pregunta 6" aria-label="Solución de la pregunta 6, clave D">D</button></td><td><a href="#p3-16" aria-label="Ir a la pregunta 16">16</a><button data-n="3-16" data-title="Prueba III · Pregunta 16" aria-label="Solución de la pregunta 16, clave B">B</button></td><td><a href="#p3-26" aria-label="Ir a la pregunta 26">26</a><button data-n="3-26" data-title="Prueba III · Pregunta 26" aria-label="Solución de la pregunta 26, clave B">B</button></td><td><a href="#p3-36" aria-label="Ir a la pregunta 36">36</a><button data-n="3-36" data-title="Prueba III · Pregunta 36" aria-label="Solución de la pregunta 36, clave D">D</button></td></tr>
+<tr><td><a href="#p3-7" aria-label="Ir a la pregunta 7">7</a><button data-n="3-7" data-title="Prueba III · Pregunta 7" aria-label="Solución de la pregunta 7, clave A">A</button></td><td><a href="#p3-17" aria-label="Ir a la pregunta 17">17</a><button data-n="3-17" data-title="Prueba III · Pregunta 17" aria-label="Solución de la pregunta 17, clave C">C</button></td><td><a href="#p3-27" aria-label="Ir a la pregunta 27">27</a><button data-n="3-27" data-title="Prueba III · Pregunta 27" aria-label="Solución de la pregunta 27, clave A">A</button></td><td><a href="#p3-37" aria-label="Ir a la pregunta 37">37</a><button data-n="3-37" data-title="Prueba III · Pregunta 37" aria-label="Solución de la pregunta 37, clave B">B</button></td></tr>
+<tr><td><a href="#p3-8" aria-label="Ir a la pregunta 8">8</a><button data-n="3-8" data-title="Prueba III · Pregunta 8" aria-label="Solución de la pregunta 8, clave E">E</button></td><td><a href="#p3-18" aria-label="Ir a la pregunta 18">18</a><button data-n="3-18" data-title="Prueba III · Pregunta 18" aria-label="Solución de la pregunta 18, clave A">A</button></td><td><a href="#p3-28" aria-label="Ir a la pregunta 28">28</a><button data-n="3-28" data-title="Prueba III · Pregunta 28" aria-label="Solución de la pregunta 28, clave D">D</button></td><td><a href="#p3-38" aria-label="Ir a la pregunta 38">38</a><button data-n="3-38" data-title="Prueba III · Pregunta 38" aria-label="Solución de la pregunta 38, clave A">A</button></td></tr>
+<tr><td><a href="#p3-9" aria-label="Ir a la pregunta 9">9</a><button data-n="3-9" data-title="Prueba III · Pregunta 9" aria-label="Solución de la pregunta 9, clave B">B</button></td><td><a href="#p3-19" aria-label="Ir a la pregunta 19">19</a><button data-n="3-19" data-title="Prueba III · Pregunta 19" aria-label="Solución de la pregunta 19, clave E">E</button></td><td><a href="#p3-29" aria-label="Ir a la pregunta 29">29</a><button data-n="3-29" data-title="Prueba III · Pregunta 29" aria-label="Solución de la pregunta 29, clave A">A</button></td><td><a href="#p3-39" aria-label="Ir a la pregunta 39">39</a><button data-n="3-39" data-title="Prueba III · Pregunta 39" aria-label="Solución de la pregunta 39, clave C">C</button></td></tr>
+<tr><td><a href="#p3-10" aria-label="Ir a la pregunta 10">10</a><button data-n="3-10" data-title="Prueba III · Pregunta 10" aria-label="Solución de la pregunta 10, clave A">A</button></td><td><a href="#p3-20" aria-label="Ir a la pregunta 20">20</a><button data-n="3-20" data-title="Prueba III · Pregunta 20" aria-label="Solución de la pregunta 20, clave C">C</button></td><td><a href="#p3-30" aria-label="Ir a la pregunta 30">30</a><button data-n="3-30" data-title="Prueba III · Pregunta 30" aria-label="Solución de la pregunta 30, clave E">E</button></td><td><a href="#p3-40" aria-label="Ir a la pregunta 40">40</a><button data-n="3-40" data-title="Prueba III · Pregunta 40" aria-label="Solución de la pregunta 40, clave E">E</button></td></tr>
+</tbody></table>
+<p class="source">Editorial Gómez, Exámenes de admisión UNI</p></section>
+<template id="why1-1"><span class="print" style="width:min(100%,280px);aspect-ratio:382/94"><img width="382" height="94" alt="Resolución de la pregunta 1" data-pos="r0,0,1156"></span><span class="print" style="width:min(100%,431px);aspect-ratio:588/185"><img width="588" height="185" alt="Resolución de la pregunta 1" data-pos="r0,1156,4094"></span></template>
+<template id="why1-21"><span class="print" style="width:min(100%,433px);aspect-ratio:591/184"><img width="591" height="184" alt="Resolución de la pregunta 21" data-pos="r0,89202,4164"></span></template>
+<template id="why1-41"><span class="print" style="width:min(100%,420px);aspect-ratio:573/1162"><img width="573" height="1162" alt="Resolución de la pregunta 41" data-pos="r0,188496,10056"></span><span class="print" style="width:min(100%,431px);aspect-ratio:588/347"><img width="588" height="347" alt="Resolución de la pregunta 41" data-pos="r0,198552,2646"></span></template>
+<template id="why1-61"><span class="print" style="width:min(100%,427px);aspect-ratio:583/131"><img width="583" height="131" alt="Resolución de la pregunta 61" data-pos="r0,313030,2884"></span></template>
+<template id="why1-2"><span class="print" style="width:min(100%,428px);aspect-ratio:585/259"><img width="585" height="259" alt="Resolución de la pregunta 2" data-pos="r0,5250,6364"></span></template>
+<template id="why1-22"><span class="print" style="width:min(100%,433px);aspect-ratio:591/217"><img width="591" height="217" alt="Resolución de la pregunta 22" data-pos="r0,93366,4530"></span></template>
+<template id="why1-42"><span class="print" style="width:min(100%,431px);aspect-ratio:589/871"><img width="589" height="871" alt="Resolución de la pregunta 42" data-pos="r0,201198,9044"></span></template>
+<template id="why1-62"><span class="print" style="width:min(100%,426px);aspect-ratio:582/131"><img width="582" height="131" alt="Resolución de la pregunta 62" data-pos="r0,315914,2940"></span></template>
+<template id="why1-3"><span class="print" style="width:min(100%,430px);aspect-ratio:587/251"><img width="587" height="251" alt="Resolución de la pregunta 3" data-pos="r0,11614,5622"></span></template>
+<template id="why1-23"><span class="print" style="width:min(100%,433px);aspect-ratio:591/148"><img width="591" height="148" alt="Resolución de la pregunta 23" data-pos="r0,97896,2932"></span></template>
+<template id="why1-43"><span class="print" style="width:min(100%,432px);aspect-ratio:590/317"><img width="590" height="317" alt="Resolución de la pregunta 43" data-pos="r0,210242,4228"></span></template>
+<template id="why1-63"><span class="print" style="width:min(100%,428px);aspect-ratio:584/435"><img width="584" height="435" alt="Resolución de la pregunta 63" data-pos="r0,318854,8644"></span></template>
+<template id="why1-4"><span class="print" style="width:min(100%,429px);aspect-ratio:586/266"><img width="586" height="266" alt="Resolución de la pregunta 4" data-pos="r0,17236,4778"></span></template>
+<template id="why1-24"><span class="print" style="width:min(100%,432px);aspect-ratio:590/199"><img width="590" height="199" alt="Resolución de la pregunta 24" data-pos="r0,100828,4258"></span></template>
+<template id="why1-44"><span class="print" style="width:min(100%,429px);aspect-ratio:586/476"><img width="586" height="476" alt="Resolución de la pregunta 44" data-pos="r0,214470,5596"></span></template>
+<template id="why1-64"><span class="print" style="width:min(100%,431px);aspect-ratio:588/253"><img width="588" height="253" alt="Resolución de la pregunta 64" data-pos="r0,327498,5914"></span></template>
+<template id="why1-5"><span class="print" style="width:min(100%,430px);aspect-ratio:587/188"><img width="587" height="188" alt="Resolución de la pregunta 5" data-pos="r0,22014,4092"></span></template>
+<template id="why1-25"><span class="print" style="width:min(100%,432px);aspect-ratio:590/270"><img width="590" height="270" alt="Resolución de la pregunta 25" data-pos="r0,105086,4996"></span></template>
+<template id="why1-45"><span class="print" style="width:min(100%,428px);aspect-ratio:584/414"><img width="584" height="414" alt="Resolución de la pregunta 45" data-pos="r0,220066,4292"></span></template>
+<template id="why1-65"><span class="print" style="width:min(100%,431px);aspect-ratio:588/138"><img width="588" height="138" alt="Resolución de la pregunta 65" data-pos="r0,333412,3022"></span></template>
+<template id="why1-6"><span class="print" style="width:min(100%,431px);aspect-ratio:588/123"><img width="588" height="123" alt="Resolución de la pregunta 6" data-pos="r0,26106,2548"></span></template>
+<template id="why1-26"><span class="print" style="width:min(100%,429px);aspect-ratio:586/477"><img width="586" height="477" alt="Resolución de la pregunta 26" data-pos="r0,110082,7574"></span></template>
+<template id="why1-46"><span class="print" style="width:min(100%,401px);aspect-ratio:547/605"><img width="547" height="605" alt="Resolución de la pregunta 46" data-pos="r0,224358,3906"></span><span class="print" style="width:min(100%,433px);aspect-ratio:591/244"><img width="591" height="244" alt="Resolución de la pregunta 46" data-pos="r0,228264,1560"></span></template>
+<template id="why1-66"><span class="print" style="width:min(100%,431px);aspect-ratio:588/287"><img width="588" height="287" alt="Resolución de la pregunta 66" data-pos="r0,336434,4360"></span></template>
+<template id="why1-7"><span class="print" style="width:min(100%,431px);aspect-ratio:589/322"><img width="589" height="322" alt="Resolución de la pregunta 7" data-pos="r0,28654,3974"></span></template>
+<template id="why1-27"><span class="print" style="width:min(100%,428px);aspect-ratio:585/185"><img width="585" height="185" alt="Resolución de la pregunta 27" data-pos="r0,117656,4060"></span></template>
+<template id="why1-47"><span class="print" style="width:min(100%,434px);aspect-ratio:593/736"><img width="593" height="736" alt="Resolución de la pregunta 47" data-pos="r0,229824,9938"></span></template>
+<template id="why1-67"><span class="print" style="width:min(100%,431px);aspect-ratio:588/226"><img width="588" height="226" alt="Resolución de la pregunta 67" data-pos="r0,340794,5334"></span></template>
+<template id="why1-8"><span class="print" style="width:min(100%,433px);aspect-ratio:591/125"><img width="591" height="125" alt="Resolución de la pregunta 8" data-pos="r0,32628,2646"></span></template>
+<template id="why1-28"><span class="print" style="width:min(100%,428px);aspect-ratio:585/211"><img width="585" height="211" alt="Resolución de la pregunta 28" data-pos="r0,121716,4654"></span></template>
+<template id="why1-48"><span class="print" style="width:min(100%,432px);aspect-ratio:590/500"><img width="590" height="500" alt="Resolución de la pregunta 48" data-pos="r0,239762,7812"></span></template>
+<template id="why1-68"><span class="print" style="width:min(100%,430px);aspect-ratio:587/444"><img width="587" height="444" alt="Resolución de la pregunta 68" data-pos="r0,346128,5734"></span></template>
+<template id="why1-9"><span class="print" style="width:min(100%,431px);aspect-ratio:589/165"><img width="589" height="165" alt="Resolución de la pregunta 9" data-pos="r0,35274,3628"></span></template>
+<template id="why1-29"><span class="print" style="width:min(100%,429px);aspect-ratio:586/335"><img width="586" height="335" alt="Resolución de la pregunta 29" data-pos="r0,126370,7280"></span></template>
+<template id="why1-49"><span class="print" style="width:min(100%,433px);aspect-ratio:592/348"><img width="592" height="348" alt="Resolución de la pregunta 49" data-pos="r0,247574,5606"></span></template>
+<template id="why1-69"><span class="print" style="width:min(100%,430px);aspect-ratio:587/678"><img width="587" height="678" alt="Resolución de la pregunta 69" data-pos="r0,351862,14428"></span></template>
+<template id="why1-10"><span class="print" style="width:min(100%,432px);aspect-ratio:590/154"><img width="590" height="154" alt="Resolución de la pregunta 10" data-pos="r0,38902,3142"></span></template>
+<template id="why1-30"><span class="print" style="width:min(100%,428px);aspect-ratio:584/254"><img width="584" height="254" alt="Resolución de la pregunta 30" data-pos="r0,133650,4038"></span></template>
+<template id="why1-50"><span class="print" style="width:min(100%,433px);aspect-ratio:592/831"><img width="592" height="831" alt="Resolución de la pregunta 50" data-pos="r0,253180,11574"></span></template>
+<template id="why1-70"><span class="print" style="width:min(100%,430px);aspect-ratio:587/121"><img width="587" height="121" alt="Resolución de la pregunta 70" data-pos="r0,366290,2810"></span></template>
+<template id="why1-11"><span class="print" style="width:min(100%,433px);aspect-ratio:591/229"><img width="591" height="229" alt="Resolución de la pregunta 11" data-pos="r0,42044,4076"></span></template>
+<template id="why1-31"><span class="print" style="width:min(100%,433px);aspect-ratio:591/298"><img width="591" height="298" alt="Resolución de la pregunta 31" data-pos="r0,137688,3232"></span></template>
+<template id="why1-51"><span class="print" style="width:min(100%,433px);aspect-ratio:591/165"><img width="591" height="165" alt="Resolución de la pregunta 51" data-pos="r0,264754,3762"></span></template>
+<template id="why1-71"><span class="print" style="width:min(100%,430px);aspect-ratio:587/124"><img width="587" height="124" alt="Resolución de la pregunta 71" data-pos="r0,369100,2398"></span></template>
+<template id="why1-12"><span class="print" style="width:min(100%,433px);aspect-ratio:591/125"><img width="591" height="125" alt="Resolución de la pregunta 12" data-pos="r0,46120,3212"></span><span class="print" style="width:min(100%,429px);aspect-ratio:586/181"><img width="586" height="181" alt="Resolución de la pregunta 12" data-pos="r0,49332,4300"></span></template>
+<template id="why1-32"><span class="print" style="width:min(100%,432px);aspect-ratio:590/241"><img width="590" height="241" alt="Resolución de la pregunta 32" data-pos="r0,140920,2378"></span></template>
+<template id="why1-52"><span class="print" style="width:min(100%,433px);aspect-ratio:591/129"><img width="591" height="129" alt="Resolución de la pregunta 52" data-pos="r0,268516,3702"></span><span class="print" style="width:min(100%,433px);aspect-ratio:592/153"><img width="592" height="153" alt="Resolución de la pregunta 52" data-pos="r0,272218,3074"></span></template>
+<template id="why1-72"><span class="print" style="width:min(100%,429px);aspect-ratio:586/245"><img width="586" height="245" alt="Resolución de la pregunta 72" data-pos="r0,371498,3512"></span></template>
+<template id="why1-13"><span class="print" style="width:min(100%,429px);aspect-ratio:586/272"><img width="586" height="272" alt="Resolución de la pregunta 13" data-pos="r0,53632,7090"></span></template>
+<template id="why1-33"><span class="print" style="width:min(100%,432px);aspect-ratio:590/377"><img width="590" height="377" alt="Resolución de la pregunta 33" data-pos="r0,143298,3016"></span></template>
+<template id="why1-53"><span class="print" style="width:min(100%,433px);aspect-ratio:591/147"><img width="591" height="147" alt="Resolución de la pregunta 53" data-pos="r0,275292,3244"></span></template>
+<template id="why1-73"><span class="print" style="width:min(100%,428px);aspect-ratio:585/216"><img width="585" height="216" alt="Resolución de la pregunta 73" data-pos="r0,375010,3702"></span></template>
+<template id="why1-14"><span class="print" style="width:min(100%,428px);aspect-ratio:584/219"><img width="584" height="219" alt="Resolución de la pregunta 14" data-pos="r0,60722,3220"></span></template>
+<template id="why1-34"><span class="print" style="width:min(100%,433px);aspect-ratio:591/529"><img width="591" height="529" alt="Resolución de la pregunta 34" data-pos="r0,146314,4372"></span></template>
+<template id="why1-54"><span class="print" style="width:min(100%,433px);aspect-ratio:591/218"><img width="591" height="218" alt="Resolución de la pregunta 54" data-pos="r0,278536,5222"></span></template>
+<template id="why1-74"><span class="print" style="width:min(100%,432px);aspect-ratio:590/132"><img width="590" height="132" alt="Resolución de la pregunta 74" data-pos="r0,378712,2812"></span></template>
+<template id="why1-15"><span class="print" style="width:min(100%,432px);aspect-ratio:590/180"><img width="590" height="180" alt="Resolución de la pregunta 15" data-pos="r0,63942,4732"></span></template>
+<template id="why1-35"><span class="print" style="width:min(100%,428px);aspect-ratio:585/918"><img width="585" height="918" alt="Resolución de la pregunta 35" data-pos="r0,150686,6206"></span></template>
+<template id="why1-55"><span class="print" style="width:min(100%,432px);aspect-ratio:590/194"><img width="590" height="194" alt="Resolución de la pregunta 55" data-pos="r0,283758,4344"></span></template>
+<template id="why1-75"><span class="print" style="width:min(100%,431px);aspect-ratio:589/99"><img width="589" height="99" alt="Resolución de la pregunta 75" data-pos="r0,381524,1964"></span></template>
+<template id="why1-16"><span class="print" style="width:min(100%,429px);aspect-ratio:586/206"><img width="586" height="206" alt="Resolución de la pregunta 16" data-pos="r0,68674,4930"></span></template>
+<template id="why1-36"><span class="print" style="width:min(100%,428px);aspect-ratio:585/373"><img width="585" height="373" alt="Resolución de la pregunta 36" data-pos="r0,156892,7468"></span></template>
+<template id="why1-56"><span class="print" style="width:min(100%,433px);aspect-ratio:591/217"><img width="591" height="217" alt="Resolución de la pregunta 56" data-pos="r0,288102,5158"></span></template>
+<template id="why1-76"><span class="print" style="width:min(100%,433px);aspect-ratio:591/151"><img width="591" height="151" alt="Resolución de la pregunta 76" data-pos="r0,383488,3436"></span></template>
+<template id="why1-17"><span class="print" style="width:min(100%,429px);aspect-ratio:586/141"><img width="586" height="141" alt="Resolución de la pregunta 17" data-pos="r0,73604,2948"></span></template>
+<template id="why1-37"><span class="print" style="width:min(100%,428px);aspect-ratio:584/228"><img width="584" height="228" alt="Resolución de la pregunta 37" data-pos="r0,164360,2476"></span><span class="print" style="width:min(100%,431px);aspect-ratio:588/339"><img width="588" height="339" alt="Resolución de la pregunta 37" data-pos="r0,166836,2596"></span></template>
+<template id="why1-57"><span class="print" style="width:min(100%,431px);aspect-ratio:589/225"><img width="589" height="225" alt="Resolución de la pregunta 57" data-pos="r0,293260,3758"></span></template>
+<template id="why1-77"><span class="print" style="width:min(100%,433px);aspect-ratio:591/154"><img width="591" height="154" alt="Resolución de la pregunta 77" data-pos="r0,386924,3346"></span></template>
+<template id="why1-18"><span class="print" style="width:min(100%,429px);aspect-ratio:586/185"><img width="586" height="185" alt="Resolución de la pregunta 18" data-pos="r0,76552,3974"></span></template>
+<template id="why1-38"><span class="print" style="width:min(100%,431px);aspect-ratio:589/694"><img width="589" height="694" alt="Resolución de la pregunta 38" data-pos="r0,169432,5692"></span></template>
+<template id="why1-58"><span class="print" style="width:min(100%,431px);aspect-ratio:588/183"><img width="588" height="183" alt="Resolución de la pregunta 58" data-pos="r0,297018,3242"></span><span class="print" style="width:min(100%,408px);aspect-ratio:557/242"><img width="557" height="242" alt="Resolución de la pregunta 58" data-pos="r0,300260,4312"></span></template>
+<template id="why1-78"><span class="print" style="width:min(100%,433px);aspect-ratio:591/153"><img width="591" height="153" alt="Resolución de la pregunta 78" data-pos="r0,390270,3372"></span></template>
+<template id="why1-19"><span class="print" style="width:min(100%,433px);aspect-ratio:591/153"><img width="591" height="153" alt="Resolución de la pregunta 19" data-pos="r0,80526,3826"></span></template>
+<template id="why1-39"><span class="print" style="width:min(100%,431px);aspect-ratio:589/401"><img width="589" height="401" alt="Resolución de la pregunta 39" data-pos="r0,175124,7066"></span></template>
+<template id="why1-59"><span class="print" style="width:min(100%,427px);aspect-ratio:583/150"><img width="583" height="150" alt="Resolución de la pregunta 59" data-pos="r0,304572,3310"></span></template>
+<template id="why1-79"><span class="print" style="width:min(100%,432px);aspect-ratio:590/156"><img width="590" height="156" alt="Resolución de la pregunta 79" data-pos="r0,393642,3206"></span></template>
+<template id="why1-20"><span class="print" style="width:min(100%,433px);aspect-ratio:591/221"><img width="591" height="221" alt="Resolución de la pregunta 20" data-pos="r0,84352,4850"></span></template>
+<template id="why1-40"><span class="print" style="width:min(100%,429px);aspect-ratio:586/408"><img width="586" height="408" alt="Resolución de la pregunta 40" data-pos="r0,182190,6306"></span></template>
+<template id="why1-60"><span class="print" style="width:min(100%,426px);aspect-ratio:582/266"><img width="582" height="266" alt="Resolución de la pregunta 60" data-pos="r0,307882,5148"></span></template>
+<template id="why1-80"><span class="print" style="width:min(100%,433px);aspect-ratio:591/154"><img width="591" height="154" alt="Resolución de la pregunta 80" data-pos="r0,396848,3126"></span></template>
+<template id="why2-1"><span class="print" style="width:min(100%,163px);aspect-ratio:222/32"><img width="222" height="32" alt="Resolución de la pregunta 1" data-pos="r0,399974,606"></span><span class="print" style="width:min(100%,430px);aspect-ratio:587/726"><img width="587" height="726" alt="Resolución de la pregunta 1" data-pos="r0,400580,6136"></span></template>
+<template id="why2-11"><span class="print" style="width:min(100%,433px);aspect-ratio:591/1188"><img width="591" height="1188" alt="Resolución de la pregunta 11" data-pos="r0,461428,7708"></span></template>
+<template id="why2-21"><span class="print" style="width:min(100%,431px);aspect-ratio:588/707"><img width="588" height="707" alt="Resolución de la pregunta 21" data-pos="r0,512066,6074"></span></template>
+<template id="why2-31"><span class="print" style="width:min(100%,411px);aspect-ratio:561/667"><img width="561" height="667" alt="Resolución de la pregunta 31" data-pos="r0,571016,6004"></span><span class="print" style="width:min(100%,433px);aspect-ratio:591/162"><img width="591" height="162" alt="Resolución de la pregunta 31" data-pos="r0,577020,1388"></span></template>
+<template id="why2-2"><span class="print" style="width:min(100%,430px);aspect-ratio:587/601"><img width="587" height="601" alt="Resolución de la pregunta 2" data-pos="r0,406716,4856"></span><span class="print" style="width:min(100%,432px);aspect-ratio:590/165"><img width="590" height="165" alt="Resolución de la pregunta 2" data-pos="r0,411572,1146"></span></template>
+<template id="why2-12"><span class="print" style="width:min(100%,429px);aspect-ratio:586/1073"><img width="586" height="1073" alt="Resolución de la pregunta 12" data-pos="r0,469136,4896"></span></template>
+<template id="why2-22"><span class="print" style="width:min(100%,431px);aspect-ratio:588/809"><img width="588" height="809" alt="Resolución de la pregunta 22" data-pos="r0,518140,7802"></span></template>
+<template id="why2-32"><span class="print" style="width:min(100%,433px);aspect-ratio:591/744"><img width="591" height="744" alt="Resolución de la pregunta 32" data-pos="r0,578408,4860"></span></template>
+<template id="why2-3"><span class="print" style="width:min(100%,435px);aspect-ratio:594/865"><img width="594" height="865" alt="Resolución de la pregunta 3" data-pos="r0,412718,9460"></span></template>
+<template id="why2-13"><span class="print" style="width:min(100%,419px);aspect-ratio:572/408"><img width="572" height="408" alt="Resolución de la pregunta 13" data-pos="r0,474032,3568"></span><span class="print" style="width:min(100%,432px);aspect-ratio:590/258"><img width="590" height="258" alt="Resolución de la pregunta 13" data-pos="r0,477600,1582"></span></template>
+<template id="why2-23"><span class="print" style="width:min(100%,433px);aspect-ratio:591/282"><img width="591" height="282" alt="Resolución de la pregunta 23" data-pos="r0,525942,1502"></span></template>
+<template id="why2-33"><span class="print" style="width:min(100%,419px);aspect-ratio:572/531"><img width="572" height="531" alt="Resolución de la pregunta 33" data-pos="r0,583268,5442"></span><span class="print" style="width:min(100%,428px);aspect-ratio:585/589"><img width="585" height="589" alt="Resolución de la pregunta 33" data-pos="r0,588710,4402"></span></template>
+<template id="why2-4"><span class="print" style="width:min(100%,449px);aspect-ratio:613/287"><img width="613" height="287" alt="Resolución de la pregunta 4" data-pos="r0,422178,2650"></span><span class="print" style="width:min(100%,430px);aspect-ratio:587/351"><img width="587" height="351" alt="Resolución de la pregunta 4" data-pos="r0,424828,3350"></span></template>
+<template id="why2-14"><span class="print" style="width:min(100%,432px);aspect-ratio:590/408"><img width="590" height="408" alt="Resolución de la pregunta 14" data-pos="r0,479182,3556"></span></template>
+<template id="why2-24"><span class="print" style="width:min(100%,436px);aspect-ratio:596/704"><img width="596" height="704" alt="Resolución de la pregunta 24" data-pos="r0,527444,5530"></span></template>
+<template id="why2-34"><span class="print" style="width:min(100%,431px);aspect-ratio:588/623"><img width="588" height="623" alt="Resolución de la pregunta 34" data-pos="r0,593112,4592"></span></template>
+<template id="why2-5"><span class="print" style="width:min(100%,431px);aspect-ratio:589/634"><img width="589" height="634" alt="Resolución de la pregunta 5" data-pos="r0,428178,6238"></span></template>
+<template id="why2-15"><span class="print" style="width:min(100%,431px);aspect-ratio:588/409"><img width="588" height="409" alt="Resolución de la pregunta 15" data-pos="r0,482738,4444"></span></template>
+<template id="why2-25"><span class="print" style="width:min(100%,433px);aspect-ratio:591/510"><img width="591" height="510" alt="Resolución de la pregunta 25" data-pos="r0,532974,5724"></span></template>
+<template id="why2-35"><span class="print" style="width:min(100%,334px);aspect-ratio:456/305"><img width="456" height="305" alt="Resolución de la pregunta 35" data-pos="r0,597704,1566"></span><span class="print" style="width:min(100%,433px);aspect-ratio:591/978"><img width="591" height="978" alt="Resolución de la pregunta 35" data-pos="r0,599270,6546"></span></template>
+<template id="why2-6"><span class="print" style="width:min(100%,430px);aspect-ratio:587/527"><img width="587" height="527" alt="Resolución de la pregunta 6" data-pos="r0,434416,4656"></span></template>
+<template id="why2-16"><span class="print" style="width:min(100%,433px);aspect-ratio:591/362"><img width="591" height="362" alt="Resolución de la pregunta 16" data-pos="r0,487182,4682"></span><span class="print" style="width:min(100%,428px);aspect-ratio:585/355"><img width="585" height="355" alt="Resolución de la pregunta 16" data-pos="r0,491864,3334"></span></template>
+<template id="why2-26"><span class="print" style="width:min(100%,428px);aspect-ratio:584/688"><img width="584" height="688" alt="Resolución de la pregunta 26" data-pos="r0,538698,6360"></span></template>
+<template id="why2-36"><span class="print" style="width:min(100%,389px);aspect-ratio:531/521"><img width="531" height="521" alt="Resolución de la pregunta 36" data-pos="r0,605816,4746"></span><span class="print" style="width:min(100%,430px);aspect-ratio:587/735"><img width="587" height="735" alt="Resolución de la pregunta 36" data-pos="r0,610562,8372"></span></template>
+<template id="why2-7"><span class="print" style="width:min(100%,433px);aspect-ratio:592/1010"><img width="592" height="1010" alt="Resolución de la pregunta 7" data-pos="r0,439072,6554"></span></template>
+<template id="why2-17"><span class="print" style="width:min(100%,428px);aspect-ratio:585/687"><img width="585" height="687" alt="Resolución de la pregunta 17" data-pos="r0,495198,3634"></span></template>
+<template id="why2-27"><span class="print" style="width:min(100%,428px);aspect-ratio:584/460"><img width="584" height="460" alt="Resolución de la pregunta 27" data-pos="r0,545058,3908"></span></template>
+<template id="why2-37"><span class="print" style="width:min(100%,430px);aspect-ratio:587/488"><img width="587" height="488" alt="Resolución de la pregunta 37" data-pos="r0,618934,4290"></span></template>
+<template id="why2-8"><span class="print" style="width:min(100%,339px);aspect-ratio:463/495"><img width="463" height="495" alt="Resolución de la pregunta 8" data-pos="r0,445626,3550"></span><span class="print" style="width:min(100%,429px);aspect-ratio:586/261"><img width="586" height="261" alt="Resolución de la pregunta 8" data-pos="r0,449176,1246"></span></template>
+<template id="why2-18"><span class="print" style="width:min(100%,428px);aspect-ratio:585/372"><img width="585" height="372" alt="Resolución de la pregunta 18" data-pos="r0,498832,3864"></span><span class="print" style="width:min(100%,433px);aspect-ratio:591/536"><img width="591" height="536" alt="Resolución de la pregunta 18" data-pos="r0,502696,3292"></span></template>
+<template id="why2-28"><span class="print" style="width:min(100%,400px);aspect-ratio:546/378"><img width="546" height="378" alt="Resolución de la pregunta 28" data-pos="r0,548966,4768"></span><span class="print" style="width:min(100%,432px);aspect-ratio:590/488"><img width="590" height="488" alt="Resolución de la pregunta 28" data-pos="r0,553734,2776"></span></template>
+<template id="why2-38"><span class="print" style="width:min(100%,348px);aspect-ratio:475/288"><img width="475" height="288" alt="Resolución de la pregunta 38" data-pos="r0,623224,2202"></span><span class="print" style="width:min(100%,432px);aspect-ratio:590/410"><img width="590" height="410" alt="Resolución de la pregunta 38" data-pos="r0,625426,3422"></span></template>
+<template id="why2-9"><span class="print" style="width:min(100%,429px);aspect-ratio:586/669"><img width="586" height="669" alt="Resolución de la pregunta 9" data-pos="r0,450422,4736"></span></template>
+<template id="why2-19"><span class="print" style="width:min(100%,433px);aspect-ratio:591/599"><img width="591" height="599" alt="Resolución de la pregunta 19" data-pos="r0,505988,3452"></span></template>
+<template id="why2-29"><span class="print" style="width:min(100%,433px);aspect-ratio:591/1035"><img width="591" height="1035" alt="Resolución de la pregunta 29" data-pos="r0,556510,7304"></span></template>
+<template id="why2-39"><span class="print" style="width:min(100%,432px);aspect-ratio:590/403"><img width="590" height="403" alt="Resolución de la pregunta 39" data-pos="r0,628848,3694"></span></template>
+<template id="why2-10"><span class="print" style="width:min(100%,431px);aspect-ratio:588/524"><img width="588" height="524" alt="Resolución de la pregunta 10" data-pos="r0,455158,4166"></span><span class="print" style="width:min(100%,433px);aspect-ratio:591/334"><img width="591" height="334" alt="Resolución de la pregunta 10" data-pos="r0,459324,2104"></span></template>
+<template id="why2-20"><span class="print" style="width:min(100%,432px);aspect-ratio:590/341"><img width="590" height="341" alt="Resolución de la pregunta 20" data-pos="r0,509440,2626"></span></template>
+<template id="why2-30"><span class="print" style="width:min(100%,431px);aspect-ratio:589/833"><img width="589" height="833" alt="Resolución de la pregunta 30" data-pos="r0,563814,7202"></span></template>
+<template id="why2-40"><span class="print" style="width:min(100%,431px);aspect-ratio:589/530"><img width="589" height="530" alt="Resolución de la pregunta 40" data-pos="r0,632542,4086"></span></template>
+<template id="why3-1"><span class="print" style="width:min(100%,113px);aspect-ratio:113/39"><img width="113" height="39" alt="Resolución de la pregunta 1" data-pos="r0,636628,342"></span><span class="print" style="width:min(100%,428px);aspect-ratio:585/460"><img width="585" height="460" alt="Resolución de la pregunta 1" data-pos="r0,636970,4340"></span><span class="print" style="width:min(100%,431px);aspect-ratio:589/515"><img width="589" height="515" alt="Resolución de la pregunta 1" data-pos="r0,641310,3220"></span></template>
+<template id="why3-11"><span class="print" style="width:min(100%,416px);aspect-ratio:568/602"><img width="568" height="602" alt="Resolución de la pregunta 11" data-pos="r0,733742,4052"></span><span class="print" style="width:min(100%,432px);aspect-ratio:590/482"><img width="590" height="482" alt="Resolución de la pregunta 11" data-pos="r0,737794,7508"></span></template>
+<template id="why3-21"><span class="print" style="width:min(100%,428px);aspect-ratio:585/542"><img width="585" height="542" alt="Resolución de la pregunta 21" data-pos="r0,837068,5246"></span></template>
+<template id="why3-31"><span class="print" style="width:min(100%,432px);aspect-ratio:590/939"><img width="590" height="939" alt="Resolución de la pregunta 31" data-pos="r0,915416,7630"></span></template>
+<template id="why3-2"><span class="print" style="width:min(100%,428px);aspect-ratio:584/1022"><img width="584" height="1022" alt="Resolución de la pregunta 2" data-pos="r0,644530,7864"></span></template>
+<template id="why3-12"><span class="print" style="width:min(100%,431px);aspect-ratio:589/966"><img width="589" height="966" alt="Resolución de la pregunta 12" data-pos="r0,745302,6956"></span></template>
+<template id="why3-22"><span class="print" style="width:min(100%,428px);aspect-ratio:584/187"><img width="584" height="187" alt="Resolución de la pregunta 22" data-pos="r0,842314,3506"></span><span class="print" style="width:min(100%,431px);aspect-ratio:589/515"><img width="589" height="515" alt="Resolución de la pregunta 22" data-pos="r0,845820,7104"></span></template>
+<template id="why3-32"><span class="print" style="width:min(100%,432px);aspect-ratio:590/1294"><img width="590" height="1294" alt="Resolución de la pregunta 32" data-pos="r0,923046,16082"></span></template>
+<template id="why3-3"><span class="print" style="width:min(100%,419px);aspect-ratio:572/505"><img width="572" height="505" alt="Resolución de la pregunta 3" data-pos="r0,652394,3776"></span><span class="print" style="width:min(100%,431px);aspect-ratio:588/569"><img width="588" height="569" alt="Resolución de la pregunta 3" data-pos="r0,656170,4902"></span></template>
+<template id="why3-13"><span class="print" style="width:min(100%,416px);aspect-ratio:568/1530"><img width="568" height="1530" alt="Resolución de la pregunta 13" data-pos="r0,752258,10650"></span><span class="print" style="width:min(100%,433px);aspect-ratio:591/974"><img width="591" height="974" alt="Resolución de la pregunta 13" data-pos="r0,762908,11018"></span></template>
+<template id="why3-23"><span class="print" style="width:min(100%,431px);aspect-ratio:589/1021"><img width="589" height="1021" alt="Resolución de la pregunta 23" data-pos="r0,852924,10300"></span></template>
+<template id="why3-33"><span class="print" style="width:min(100%,370px);aspect-ratio:505/213"><img width="505" height="213" alt="Resolución de la pregunta 33" data-pos="r0,939128,2326"></span><span class="print" style="width:min(100%,431px);aspect-ratio:588/219"><img width="588" height="219" alt="Resolución de la pregunta 33" data-pos="r0,941454,1460"></span></template>
+<template id="why3-4"><span class="print" style="width:min(100%,431px);aspect-ratio:589/956"><img width="589" height="956" alt="Resolución de la pregunta 4" data-pos="r0,661072,6132"></span><span class="print" style="width:min(100%,423px);aspect-ratio:578/383"><img width="578" height="383" alt="Resolución de la pregunta 4" data-pos="r0,667204,7370"></span></template>
+<template id="why3-14"><span class="print" style="width:min(100%,429px);aspect-ratio:586/550"><img width="586" height="550" alt="Resolución de la pregunta 14" data-pos="r0,773926,4964"></span></template>
+<template id="why3-24"><span class="print" style="width:min(100%,428px);aspect-ratio:584/794"><img width="584" height="794" alt="Resolución de la pregunta 24" data-pos="r0,863224,6024"></span></template>
+<template id="why3-34"><span class="print" style="width:min(100%,431px);aspect-ratio:589/407"><img width="589" height="407" alt="Resolución de la pregunta 34" data-pos="r0,942914,7902"></span></template>
+<template id="why3-5"><span class="print" style="width:min(100%,429px);aspect-ratio:586/500"><img width="586" height="500" alt="Resolución de la pregunta 5" data-pos="r0,674574,3694"></span></template>
+<template id="why3-15"><span class="print" style="width:min(100%,430px);aspect-ratio:587/1501"><img width="587" height="1501" alt="Resolución de la pregunta 15" data-pos="r0,778890,18714"></span></template>
+<template id="why3-25"><span class="print" style="width:min(100%,414px);aspect-ratio:566/720"><img width="566" height="720" alt="Resolución de la pregunta 25" data-pos="r0,869248,7826"></span><span class="print" style="width:min(100%,430px);aspect-ratio:587/203"><img width="587" height="203" alt="Resolución de la pregunta 25" data-pos="r0,877074,2314"></span></template>
+<template id="why3-35"><span class="print" style="width:min(100%,431px);aspect-ratio:589/416"><img width="589" height="416" alt="Resolución de la pregunta 35" data-pos="r0,950816,5974"></span></template>
+<template id="why3-6"><span class="print" style="width:min(100%,411px);aspect-ratio:561/589"><img width="561" height="589" alt="Resolución de la pregunta 6" data-pos="r0,678268,4060"></span><span class="print" style="width:min(100%,432px);aspect-ratio:590/429"><img width="590" height="429" alt="Resolución de la pregunta 6" data-pos="r0,682328,3144"></span></template>
+<template id="why3-16"><span class="print" style="width:min(100%,433px);aspect-ratio:591/1146"><img width="591" height="1146" alt="Resolución de la pregunta 16" data-pos="r0,797604,9342"></span></template>
+<template id="why3-26"><span class="print" style="width:min(100%,430px);aspect-ratio:587/200"><img width="587" height="200" alt="Resolución de la pregunta 26" data-pos="r0,879388,3832"></span></template>
+<template id="why3-36"><span class="print" style="width:min(100%,431px);aspect-ratio:589/439"><img width="589" height="439" alt="Resolución de la pregunta 36" data-pos="r0,956790,5360"></span><span class="print" style="width:min(100%,428px);aspect-ratio:585/520"><img width="585" height="520" alt="Resolución de la pregunta 36" data-pos="r0,962150,5270"></span></template>
+<template id="why3-7"><span class="print" style="width:min(100%,432px);aspect-ratio:590/1049"><img width="590" height="1049" alt="Resolución de la pregunta 7" data-pos="r0,685472,10344"></span></template>
+<template id="why3-17"><span class="print" style="width:min(100%,370px);aspect-ratio:505/375"><img width="505" height="375" alt="Resolución de la pregunta 17" data-pos="r0,806946,2138"></span><span class="print" style="width:min(100%,427px);aspect-ratio:583/974"><img width="583" height="974" alt="Resolución de la pregunta 17" data-pos="r0,809084,7196"></span></template>
+<template id="why3-27"><span class="print" style="width:min(100%,431px);aspect-ratio:589/522"><img width="589" height="522" alt="Resolución de la pregunta 27" data-pos="r0,883220,5284"></span></template>
+<template id="why3-37"><span class="print" style="width:min(100%,428px);aspect-ratio:585/545"><img width="585" height="545" alt="Resolución de la pregunta 37" data-pos="r0,967420,8150"></span></template>
+<template id="why3-8"><span class="print" style="width:min(100%,428px);aspect-ratio:585/1547"><img width="585" height="1547" alt="Resolución de la pregunta 8" data-pos="r0,695816,15260"></span></template>
+<template id="why3-18"><span class="print" style="width:min(100%,427px);aspect-ratio:583/523"><img width="583" height="523" alt="Resolución de la pregunta 18" data-pos="r0,816280,3924"></span></template>
+<template id="why3-28"><span class="print" style="width:min(100%,417px);aspect-ratio:569/547"><img width="569" height="547" alt="Resolución de la pregunta 28" data-pos="r0,888504,6224"></span><span class="print" style="width:min(100%,428px);aspect-ratio:585/159"><img width="585" height="159" alt="Resolución de la pregunta 28" data-pos="r0,894728,1726"></span></template>
+<template id="why3-38"><span class="print" style="width:min(100%,351px);aspect-ratio:479/413"><img width="479" height="413" alt="Resolución de la pregunta 38" data-pos="r0,975570,2636"></span><span class="print" style="width:min(100%,431px);aspect-ratio:588/426"><img width="588" height="426" alt="Resolución de la pregunta 38" data-pos="r0,978206,3356"></span></template>
+<template id="why3-9"><span class="print" style="width:min(100%,431px);aspect-ratio:589/1539"><img width="589" height="1539" alt="Resolución de la pregunta 9" data-pos="r0,711076,15172"></span></template>
+<template id="why3-19"><span class="print" style="width:min(100%,431px);aspect-ratio:588/892"><img width="588" height="892" alt="Resolución de la pregunta 19" data-pos="r0,820204,5274"></span></template>
+<template id="why3-29"><span class="print" style="width:min(100%,428px);aspect-ratio:585/579"><img width="585" height="579" alt="Resolución de la pregunta 29" data-pos="r0,896454,5198"></span></template>
+<template id="why3-39"><span class="print" style="width:min(100%,432px);aspect-ratio:590/355"><img width="590" height="355" alt="Resolución de la pregunta 39" data-pos="r0,981562,7150"></span></template>
+<template id="why3-10"><span class="print" style="width:min(100%,430px);aspect-ratio:587/898"><img width="587" height="898" alt="Resolución de la pregunta 10" data-pos="r0,726248,7494"></span></template>
+<template id="why3-20"><span class="print" style="width:min(100%,431px);aspect-ratio:588/619"><img width="588" height="619" alt="Resolución de la pregunta 20" data-pos="r0,825478,6550"></span><span class="print" style="width:min(100%,428px);aspect-ratio:585/769"><img width="585" height="769" alt="Resolución de la pregunta 20" data-pos="r0,832028,5040"></span></template>
+<template id="why3-30"><span class="print" style="width:min(100%,428px);aspect-ratio:584/726"><img width="584" height="726" alt="Resolución de la pregunta 30" data-pos="r0,901652,7404"></span><span class="print" style="width:min(100%,432px);aspect-ratio:590/591"><img width="590" height="591" alt="Resolución de la pregunta 30" data-pos="r0,909056,6360"></span></template>
+<template id="why3-40"><span class="print" style="width:min(100%,433px);aspect-ratio:591/651"><img width="591" height="651" alt="Resolución de la pregunta 40" data-pos="r0,988712,10902"></span></template>
+<dialog id="zoom" aria-labelledby="zoomLabel">
+<form method="dialog"><span id="zoomLabel" class="zoomName"></span>
+<button type="button" id="less" aria-label="Reducir">−</button><button type="button" id="more" aria-label="Ampliar">+</button>
+<button aria-label="Cerrar imagen" autofocus>×</button></form>
+<div id="pan"><img id="detailImg" alt=""></div></dialog><dialog id="reason" aria-labelledby="reasonTitle" aria-describedby="reasonText">
+<form method="dialog"><button aria-label="Cerrar" autofocus>×</button></form>
+<div class="overline">Solución</div>
+<h2 id="reasonTitle"></h2><div id="reasonText"></div>
+<a class="link" id="toQuestion" href="#inicio">Ver pregunta ↑</a>
+</dialog>
+<a href="#inicio" class="link">↑ Volver al inicio</a></main>
+<footer><div class="wrap flex foot">
+ <span>Banco UNI · Proyecto independiente</span>
+ <span class="footnote"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8-1M12 15v2"/></svg>Acceso libre</span>
+</div></footer>
+<script>
+const $ = selector => document.querySelector(selector);
+const root = document.documentElement;
+function read(key, fallback) {
+  try {return JSON.parse(localStorage.getItem('banco-'+key)) ?? fallback}
+  catch {return fallback}
+}
+function remember(key, value) {
+  try {localStorage.setItem('banco-'+key, value)} catch {}
+}
+function labelTheme(){
+  const label = root.dataset.theme === 'dark' ? 'Activar modo claro' : 'Activar modo oscuro';
+  $('#theme').setAttribute('aria-label', label);
+  $('#theme').title = label;
+}
+$('#theme').onclick = () => {
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  remember('tema', root.dataset.theme === 'dark' ? 'oscuro' : 'claro');
+  labelTheme();
+};
+labelTheme();
+
+if (new URLSearchParams(location.search).get('desde') === 'guardados') {
+  $('#back').href = '../../#guardados';
+  $('#back').textContent = '← Volver a guardados';
+}
+for (const select of document.querySelectorAll('.jump select')) {
+  select.onchange = () => {
+    const id = select.value;
+    if (!id) return;
+    select.selectedIndex = 0;
+    if (location.hash === '#' + id) document.getElementById(id).scrollIntoView();
+    else location.hash = id;
+  };
+}
+
+const packs = {"p0":"p0-c777776e8.bin","r0":"r0-da06691e5.bin"};
+const pending = new Map(), pictures = new Map();
+async function showImage(img){
+  if(img.src || img.dataset.busy) return;
+  img.dataset.busy = '1';
+  const position = img.dataset.pos;
+  const [id, start, length] = position.split(',');
+  try {
+    if (!pictures.has(position)) {
+      if (!pending.has(id)) pending.set(id, fetch(packs[id]).then(r=>{
+        if(!r.ok) throw new Error('No se pudo cargar el archivo');
+        return r.blob();
+      }));
+      const blob = await pending.get(id);
+      if (+start + +length > blob.size) throw new Error('Archivo incompleto');
+      if (!pictures.has(position)) pictures.set(position, URL.createObjectURL(blob.slice(+start, +start + +length, 'image/webp')));
+    }
+    img.src = pictures.get(position);
+    img.tabIndex = 0;
+    img.setAttribute('role','button');
+    img.title = 'Ampliar imagen';
+    img.setAttribute('aria-label','Ampliar imagen de ' + img.alt);
+  } catch {
+    pending.delete(id);
+    const retry = document.createElement('button');
+    retry.className = 'retry';
+    retry.textContent = 'Reintentar carga';
+    retry.onclick = () => {retry.remove(); showImage(img)};
+    img.after(retry);
+  } finally {
+    delete img.dataset.busy;
+  }
+}
+const clips = document.querySelectorAll('article img[data-pos]');
+if ('IntersectionObserver' in window){
+  const observer = new IntersectionObserver(items => {
+    for(const {target, isIntersecting} of items) if(isIntersecting){
+      observer.unobserve(target);
+      showImage(target);
+    }
+  },{rootMargin:'1500px 0px'});
+  clips.forEach(img => observer.observe(img));
+} else clips.forEach(showImage);
+window.addEventListener('beforeprint', () => clips.forEach(showImage));
+const zoom = $('#zoom'), full = $('#detailImg'), pan = $('#pan');
+let ratio = 100;
+function scale(value){
+  ratio = Math.min(400, Math.max(100, value));
+  full.style.width = ratio + '%';
+  $('#less').disabled = ratio===100;
+  $('#more').disabled = ratio===400;
+}
+$('#more').onclick = () => scale(ratio + 50);
+$('#less').onclick = () => scale(ratio - 50);
+function expand(img){
+  if (!img.src) return;
+  full.alt = img.alt;
+  full.src = img.src;
+  $('.zoomName').textContent = img.alt.split(' · ')[0];
+  zoom.showModal();
+  scale(100);
+  pan.scrollTo(0,0);
+}
+document.addEventListener('click',e => {
+  if(e.target.matches('img[data-pos]')) expand(e.target);
+  if(e.target===zoom) zoom.close();
+});
+document.addEventListener('keydown',e => {
+  if(e.target.matches('img[data-pos]') && (e.key==='Enter' || e.key===' ')){
+    e.preventDefault();
+    expand(e.target);
+  }
+});
+
+const reason = $('#reason');
+$('#claves').addEventListener('click', event => {
+  const answer = event.target.closest('button[data-n]');
+  if (!answer) return;
+  const number = answer.dataset.n;
+  $('#reasonTitle').textContent = answer.dataset.title + ' · ' + answer.textContent;
+  const formula = document.getElementById('why' + number);
+  if (formula) $('#reasonText').replaceChildren(formula.content.cloneNode(true));
+  else $('#reasonText').textContent = answer.dataset.why;
+  $('#toQuestion').href = '#p' + number;
+  reason.showModal();
+  document.querySelectorAll('#reasonText img[data-pos]').forEach(showImage);
+  reason.scrollTop = 0;
+});
+$('#toQuestion').onclick = () => reason.close();
+reason.addEventListener('click', event => {
+  if (event.target !== reason) return;
+  const r = reason.getBoundingClientRect();
+  if (event.clientX < r.left || event.clientX > r.right ||
+      event.clientY < r.top || event.clientY > r.bottom) reason.close();
+});
+</script>
+</body>
+</html>

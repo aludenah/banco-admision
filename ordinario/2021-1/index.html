@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ordinario 2021-I · Banco UNI</title>
+<meta name="description" content="Ordinario 2021-I de la UNI. 3 pruebas · 75 preguntas">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%232750dd'/%3E%3Cpath fill='white' d='M5 8q7 0 12 4v17q-5-4-12-4zm26 0q-7 0-12 4v17q5-4 12-4z'/%3E%3C/svg%3E">
+<script>try { if(localStorage.getItem('banco-tema')==='oscuro') document.documentElement.dataset.theme='dark' } catch {}</script>
+<style>
+*{box-sizing:border-box}
+:root{
+ --blue:#2458dc;--ink:#121f3d;--sub:#64718a;--line:#dee4ed;--paper:#fff;--hover:#f5f8fd;
+ --wash:#edf3ff;--sky:#e2edff;--outline:#4876cc;--light:#fafcff;--shade:#c8dcff;
+ --glass:#9dbef9;--shadow:#769fe7;--ghost:#e7efff;--focus:#5688f4;--brand:#2458dc;
+ font:16px/1.5 Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper)
+}
+:root[data-theme=dark]{
+ color-scheme:dark;--paper:#101727;--ink:#eff4ff;--sub:#adbbd4;--line:#303d55;--blue:#8cb1ff;
+ --wash:#1b2a45;--sky:#20355b;--outline:#87a9ee;--light:#233e6b;--shade:#284b80;
+ --glass:#3c609c;--shadow:#577ab2;--ghost:#203356;--hover:#1a2943;--brand:#7ba6ff
+}
+body,h1,h2,p{margin:0}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+a,button,select,input{font:inherit;color:inherit}
+button,a,select{cursor:pointer;-webkit-tap-highlight-color:transparent}
+button{background:none;border:0;padding:0}
+button,a{touch-action:manipulation}
+a{text-decoration:none}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+[hidden]{display:none!important}
+svg{display:block;flex-shrink:0}
+.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(1136px,90%);margin-inline:auto}
+.flex,.brand,.tab,.square,.tools,.search,.sort,.views,.link,.footnote{display:flex;align-items:center}
+header{border-bottom:1px solid var(--line)}
+.bar{height:76px;justify-content:space-between;position:relative}
+.brand{font-size:24px;letter-spacing:-1.05px;font-weight:750;gap:10px;line-height:1}
+.brand b{color:var(--blue);font-weight:inherit}
+.mark{color:var(--brand);width:39px;height:39px}
+nav{position:absolute;inset:0 auto 0 50%;transform:translateX(-50%);gap:32px}
+.tab{position:relative;height:100%;color:var(--sub);gap:9px;font-size:15px;font-weight:550;padding:0 5px}
+.tab[aria-current],.tab:hover,.link,.square:hover{color:var(--blue)}
+.tab[aria-current]:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:3px;border-radius:3px 3px 0 0;background:currentColor}
+.square{height:40px;width:40px;border-radius:9px;justify-content:center;color:var(--sub)}
+.square:hover{background:var(--hover)}
+#theme{color:var(--ink);border:1px solid var(--line);border-radius:50%}
+#theme .icon{width:19px}
+[data-theme=dark] .moon,:root:not([data-theme=dark]) .sun{display:none}
+main{flex:1;display:flex;flex-direction:column}
+.overline{display:flex;align-items:center;gap:10px;letter-spacing:1.55px;color:var(--blue);font-size:11.5px;font-weight:700;text-transform:uppercase}
+.overline:before{content:"";width:24px;height:2px;background:currentColor}
+h1{font-size:clamp(30px,3.72vw,49px);letter-spacing:-.052em;line-height:1.14;margin:14px 0 11px;font-weight:730}
+.link{color:var(--blue);gap:6px;font-weight:550;font-size:14px;margin-top:15px}
+.link:hover{text-decoration:underline}
+footer{color:var(--sub);font-size:13px}
+.foot{border-top:1px solid var(--line);min-height:78px;justify-content:space-between;gap:15px}
+.footnote{gap:8px}
+.footnote .icon{width:16px;height:16px}
+@media(max-width:760px){
+ .bar{height:auto;flex-wrap:wrap;padding-top:16px}.brand{font-size:21px}.mark{width:34px}
+ nav{order:3;position:static;transform:none;flex-basis:100%;height:52px;margin-top:7px;justify-content:space-evenly;gap:0}
+ .tab{font-size:14px;justify-content:center;flex:1}
+ #theme{width:36px;height:36px}
+}
+main{width:min(90%,750px);margin:15px auto 64px}
+#inicio{scroll-margin-top:96px}
+.intro{margin:34px 0 18px}
+.intro p{font-size:14px;letter-spacing:.04em;font-weight:600}
+.source{font-size:14px;color:var(--sub);margin-top:6px}
+.source a, h3 a,.jump a{color:var(--blue)}
+main a:hover{text-decoration:underline}
+.jump{position:sticky;top:0;z-index:3;display:flex;gap:10px;background:var(--paper);padding:14px 0;border-bottom:1px solid var(--line)}
+.jump select,.jump a{height:42px;border-radius:10px;background:var(--paper);border:1px solid var(--line);padding:0 12px;font-size:15px}
+.jump select{flex:1;min-width:0}
+.jump a{display:grid;place-items:center;font-size:22px;width:42px;background:var(--wash);border-color:transparent}
+.jump select:hover,.jump a:hover{border-color:var(--blue);text-decoration:none}
+.area,aside,article{scroll-margin-top:84px}
+.area{margin:44px 0 12px}
+h2{font-size:clamp(20px,3.8vw,26px);letter-spacing:-.03em;line-height:1.25;margin:8px 0}
+aside,.reading{padding:18px 22px;border-radius:12px;background:var(--hover);line-height:1.7}
+aside{margin:16px 0 0}
+aside small{display:block;color:var(--blue);font-weight:600}
+strong{display:block;margin:4px 0}
+.reading{margin:0 0 24px}
+article{font-size:18px;padding:28px 0 32px;line-height:1.72;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+article:target h3 a:first-child{background:var(--wash);padding:2px 10px;border-radius:6px}
+h3{margin:0 0 12px;font-size:16px;display:flex;align-items:center;justify-content:space-between}
+.hint{font-size:14px;font-weight:400;color:var(--sub)}
+ol{display:grid;gap:9px 16px;margin:18px 0 0;padding:0;counter-reset:letter}
+.short{grid-template-columns:repeat(auto-fit,minmax(121px,1fr))}
+li{display:flex;align-items:baseline;gap:9px;counter-increment:letter}
+li:before{content:counter(letter,upper-alpha) ")";font-size:15px;font-weight:600;color:var(--sub);min-width:1.35em}
+img{display:block;max-width:100%;height:auto;margin:20px auto;background:white;border-radius:5px;padding:6px}
+li img{max-width:calc(100% - 34px);margin:0}
+math{font-size:1.13em;math-style:normal}
+li math{margin-block:4px}
+
+.op{display:inline-grid;place-items:center;position:relative;vertical-align:middle;min-width:2.1em;min-height:2.1em;padding:.2em .45em;border:1px solid currentColor;margin:.25em}
+.circle{border-radius:50%;padding:.25em}
+.op:has(.op){width:3.4em;height:3.4em;padding:0}
+.triangle{border:none;width:3em;height:3.5em;padding:1em 0 0}
+.triangle svg{position:absolute;inset:0;width:100%;height:100%}
+.table{margin:20px 0}
+table{border-collapse:collapse;max-width:100%;font-size:16px}
+td,th{padding:7px 14px;border:1px solid var(--line);text-align:left}
+th{background:var(--hover)}
+.chem{margin:2.6em 0 1em}
+.chem>div{margin-bottom:1em}
+.carbon,.nitrogen{position:relative}
+.chem span span{position:absolute;left:50%;transform:translateX(-50%);line-height:1.1;text-align:center}
+.carbon span{bottom:100%}
+.nitrogen span{top:100%}
+.name{display:inline-block;margin:1em 0 0 8.5em}
+@media(max-width:600px){
+ .intro{margin-top:24px}.intro p{font-size:13px}
+ .jump{gap:6px}.jump select{padding:0 5px;font-size:14px}
+ .jump a{padding:0;width:34px}
+ .area{margin-top:30px}
+ article{font-size:17px}
+ aside,.reading{padding:14px}
+ .short{grid-template-columns:repeat(2,1fr);column-gap:10px}
+ td,th{font-size:14px;padding:6px}
+ .foot{font-size:11px}
+}
+@media print{
+ header,footer,.jump,.hint,.link{display:none}
+ main{width:100%;display:block}
+ article,aside{break-inside:avoid;font-size:12pt}
+}
+.jump .gotokeys{font-size:14px;font-weight:600;width:auto;padding-inline:15px}
+#claves{scroll-margin-top:85px;margin-top:44px}
+#claves p,dialog p{line-height:1.65}
+#claves>p{color:var(--sub)}
+table.keys{width:100%;table-layout:fixed;font-variant-numeric:tabular-nums;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.keys th,.keys td{text-align:center;padding:4px 0;border:0}
+.keys th{background:var(--wash);padding:12px 0}
+.keys td{border-top:1px solid var(--line)}
+.keys td+td,.keys th+th{border-left:1px solid var(--line)}
+.keys tr:nth-child(even){background:var(--hover)}
+.keys a,.keys button{width:43%;min-height:40px;display:inline-grid;place-items:center;border-radius:8px}
+.keys a{color:var(--sub)}
+.keys button{color:var(--blue);font-weight:700}
+.keys a:hover,.keys button:hover,.keys button:focus-visible{background:var(--wash)}
+dialog{color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px;width:min(90vw,490px);box-shadow:0 20px 58px #101e3926}
+dialog::backdrop{background:rgba(10,20,46,.42)}
+dialog form button{position:absolute;right:16px;top:16px;width:36px;height:36px;background:var(--hover);border-radius:50%;font-size:22px}
+dialog h2{margin:16px 0 10px}
+dialog .link{width:fit-content}
+@media(max-width:560px){
+ .jump .gotokeys{padding:0 8px;font-size:13px}
+ .jump select{font-size:13px;padding-inline:2px}
+ .jump a:last-child{display:none}
+ .keys a,.keys button{width:50%}
+}
+@media print{
+ #claves{break-before:page;margin:0}
+ .keys td,.keys th{padding:2px}
+ .keys a,.keys button{min-height:0}
+ #claves>p{display:none}
+}
+
+math{font-family:math}
+.op{font-family:inherit}
+.op math{font-size:1.1em}
+.chem math{font-size:1.04em}
+#reasonText{line-height:1.85;overflow-x:auto}
+#reasonText math{margin-block:3px}
+@media(max-width:420px){#reasonText math{font-size:1em}dialog{padding:20px}}
+/* La barra se ajusta a la base completa aunque la fuente no estire el macrón. */
+mover.math-bar > :first-child{border-top:max(1px,.065em) solid currentColor;padding-top:.1em}
+mover.math-bar > mo:last-child{opacity:0}
+
+.plot{margin:20px auto;max-width:100%;height:auto;overflow:visible}
+.ml{display:grid;place-items:center;font-size:16px;line-height:1;height:34px;color:var(--ink)}
+.ml math{margin:0!important}
+ol.art{grid-template-columns:repeat(auto-fit,minmax(min(100%,135px),1fr));gap:15px 5px}
+ol.art li{align-items:center;min-width:0}
+li .plot{margin:0;max-width:calc(100% - 32px)}
+.plotdata{margin:20px auto}
+.plotdata td,.plotdata th{text-align:center}
+.stem,li>span{min-width:0}
+.stem br+math{margin:6px 0}
+li:before{flex:none}
+@media(max-width:480px){
+ ol.art li{display:block}li .plot{max-width:100%;margin:auto}
+}
+@media print{.plot{max-height:215px}}
+
+.stem,.reading,aside,li>span{overflow-x:auto;overflow-y:visible}
+.stem,li>span{padding-block:4px}
+li img{max-width:100%;margin:0}
+.medium{grid-template-columns:repeat(auto-fit,minmax(min(100%,192px),1fr))}
+
+main{min-width:0}
+.stem,li>span,#reasonText{overflow-wrap:anywhere}
+.stem,li>span{max-width:100%}
+.stem svg.plot{display:block}
+.stem math,li math{margin-block:.3em}
+.stem .ml math,li .ml math{margin:0}
+.jump select{min-width:0;flex-basis:0}
+.jump select:first-child{flex-grow:1.15}
+.tag{color:var(--sub);font-size:13px;font-weight:400}
+.intro p{font-weight:500;letter-spacing:normal;font-size:16px}
+.intro .source{line-height:1.65;margin-top:8px}
+.intro .source a{font-weight:600}
+.sectionKeys{scroll-margin-top:85px;margin:30px 0 10px;display:block;font-size:18px;line-height:1.4}
+.sectionKeys span{color:var(--blue)}
+.keys{margin-bottom:12px}
+#reasonTitle{padding-right:15px}
+.jump a.gotokeys{flex:none}
+#reasonText:focus{outline:none}
+.stem small{color:var(--sub)}
+@media(max-width:600px){
+ .intro p{font-size:15px}
+ .overline{letter-spacing:1.2px;font-size:11px}
+ .tag{font-size:12px}
+ .short,.medium{grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr))}
+ .medium{grid-template-columns:repeat(auto-fit,minmax(min(100%,166px),1fr))}
+ article .long{grid-template-columns:minmax(0,1fr)}
+ .stem math,li math{font-size:1.07em}
+ .keys td{padding:1px 0}
+ .sectionKeys{font-size:16px}
+}
+@media(max-width:380px){
+ .jump select{font-size:12px}
+ .tag{max-width:50%;text-align:right}
+ .short{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media print{
+ .area,.sectionKeys{break-after:avoid}
+ .keys{break-inside:avoid}
+ .keys a,.keys button{min-height:0!important;padding:0}
+ .keys th,.keys td{padding:0;font-size:10pt}
+ .sectionKeys{font-size:12pt;margin:10px 0 4px}
+ .stem,li>span{overflow:visible}
+ .intro a,.intro .source{display:none}
+}
+.print{display:block;max-width:100%;position:relative;overflow:hidden;background:var(--hover);margin:6px 0;line-height:1.4}
+.print img{display:block;width:100%;height:100%;margin:0;padding:0;border-radius:0;object-fit:contain;opacity:0;cursor:zoom-in}
+.print img[src]{opacity:1}
+.print:has(img[src]){background:var(--paper)}
+.print img:focus-visible{outline-offset:-3px}
+.print .retry{position:absolute;inset:0;min-height:24px;background:var(--wash);color:var(--blue);font-size:14px}
+[data-theme=dark] .print img,[data-theme=dark] #detailImg{filter:invert(1);mix-blend-mode:screen}
+#reason{width:min(94vw,760px)}
+#zoom{padding:0;width:96vw;max-width:1250px;max-height:92dvh;overflow:hidden}
+#zoom form{display:flex;align-items:center;gap:5px;padding:9px 14px;border-bottom:1px solid var(--line);background:var(--paper)}
+#zoom form button{position:static;flex:none}
+#zoom form button:disabled{opacity:.5;cursor:default}
+#zoom .zoomName{flex:1;font-weight:600;font-size:15px}
+#pan{overflow:auto;max-height:calc(92dvh - 70px);overscroll-behavior:contain;background:var(--paper)}
+#detailImg{width:100%;max-width:none;margin:0;padding:10px;border-radius:0}
+.anchor{display:block;position:relative;scroll-margin-top:85px}
+.keys .letter{display:inline-grid;width:43%;font-weight:650;place-items:center}
+#claves .source{margin:32px 0 0;line-height:1.65;font-size:13px}
+.stem svg{max-width:100%;height:auto}
+.stem .print+br{display:none}
+.explanation{max-width:65ch;line-height:1.8;font-size:18px;margin:14px 0 34px}
+@media(max-width:560px){.keys .letter{width:50%}#reason{padding:18px}#zoom form{padding-inline:8px}.tag{flex:none}}
+@media print{.print img{filter:none!important;mix-blend-mode:normal!important}.print{background:#fff}article{break-inside:auto}.print,h3{break-inside:avoid}h3{break-after:avoid}#claves .source{display:none}}
+mtable.sum mtr:last-child mtd{border-top:1.4px solid currentColor}svg text{font-family:inherit} .stem svg{margin-block:8px} [data-theme=dark] .stem svg:not(.icon),[data-theme=dark] #reasonText svg{background:#fff;color:#111;border-radius:5px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="docs" viewBox="0 0 24 24"><path d="M14 2.8H6a2 2 0 0 0-2 2V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h6M8 9h2"/></symbol>
+ <symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.8L5 21z"/></symbol>
+ <symbol id="magnify" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+</svg>
+<header>
+ <div class="bar flex wrap">
+  <a class="brand" href="../../#examenes" aria-label="Banco UNI, inicio">
+   <svg class="mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M5 5q8 0 14 5v22Q13 27 5 27zM35 5q-8 0-14 5v22q6-5 14-5z"/><path d="M1 10h2v20q10 0 16 5v2Q11 33 1 33zM39 10h-2v20q-10 0-16 5v2q8-4 18-4z"/><path d="M25 4v13l3-2 3 1V3z" fill="var(--paper)"/></svg>
+   <span>Banco <b>UNI</b></span>
+  </a>
+  <nav class="flex" aria-label="Secciones">
+   <a class="tab" href="../../#examenes" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#docs"/></svg>Exámenes</a>
+   <a class="tab" href="../../#guardados"><svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>Guardados</a>
+  </nav>
+  <button class="square" id="theme" aria-label="Activar modo oscuro">
+   <svg viewBox="0 0 24 24" class="icon moon" aria-hidden="true"><path d="M20.8 14a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg>
+   <svg viewBox="0 0 24 24" class="icon sun" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+  </button>
+ </div>
+</header>
+<main id="inicio">
+<a id="back" class="link" href="../../#ordinario">← Volver a Ordinario</a>
+<div class="intro"><div class="overline">UNI · Admisión ordinaria</div><h1>Ordinario 2021-I</h1><p>3 pruebas · 75 preguntas</p></div>
+<div class="jump"><select aria-label="Ir a una prueba"><option value="">Ir a una prueba</option><option value="area1">Prueba I · Aptitud Académica y Humanidades</option><option value="area2">Prueba II · Matemática</option><option value="area3">Prueba III · Física y Química</option></select><select aria-label="Ir a una pregunta"><option value="">Ir a una pregunta</option><optgroup label="Prueba I · Aptitud Académica y Humanidades"><option value="p1-1">Prueba I · Pregunta 1</option><option value="p1-2">Prueba I · Pregunta 2</option><option value="p1-3">Prueba I · Pregunta 3</option><option value="p1-4">Prueba I · Pregunta 4</option><option value="p1-5">Prueba I · Pregunta 5</option><option value="p1-6">Prueba I · Pregunta 6</option><option value="p1-7">Prueba I · Pregunta 7</option><option value="p1-8">Prueba I · Pregunta 8</option><option value="p1-9">Prueba I · Pregunta 9</option><option value="p1-10">Prueba I · Pregunta 10</option><option value="p1-11">Prueba I · Pregunta 11</option><option value="p1-12">Prueba I · Pregunta 12</option><option value="p1-13">Prueba I · Pregunta 13</option><option value="p1-14">Prueba I · Pregunta 14</option><option value="p1-15">Prueba I · Pregunta 15</option><option value="p1-16">Prueba I · Pregunta 16</option><option value="p1-17">Prueba I · Pregunta 17</option><option value="p1-18">Prueba I · Pregunta 18</option><option value="p1-19">Prueba I · Pregunta 19</option><option value="p1-20">Prueba I · Pregunta 20</option><option value="p1-21">Prueba I · Pregunta 21</option><option value="p1-22">Prueba I · Pregunta 22</option><option value="p1-23">Prueba I · Pregunta 23</option><option value="p1-24">Prueba I · Pregunta 24</option><option value="p1-25">Prueba I · Pregunta 25</option><option value="p1-26">Prueba I · Pregunta 26</option><option value="p1-27">Prueba I · Pregunta 27</option><option value="p1-28">Prueba I · Pregunta 28</option><option value="p1-29">Prueba I · Pregunta 29</option><option value="p1-30">Prueba I · Pregunta 30</option><option value="p1-31">Prueba I · Pregunta 31</option><option value="p1-32">Prueba I · Pregunta 32</option><option value="p1-33">Prueba I · Pregunta 33</option><option value="p1-34">Prueba I · Pregunta 34</option><option value="p1-35">Prueba I · Pregunta 35</option></optgroup><optgroup label="Prueba II · Matemática"><option value="p2-1">Prueba II · Pregunta 1</option><option value="p2-2">Prueba II · Pregunta 2</option><option value="p2-3">Prueba II · Pregunta 3</option><option value="p2-4">Prueba II · Pregunta 4</option><option value="p2-5">Prueba II · Pregunta 5</option><option value="p2-6">Prueba II · Pregunta 6</option><option value="p2-7">Prueba II · Pregunta 7</option><option value="p2-8">Prueba II · Pregunta 8</option><option value="p2-9">Prueba II · Pregunta 9</option><option value="p2-10">Prueba II · Pregunta 10</option><option value="p2-11">Prueba II · Pregunta 11</option><option value="p2-12">Prueba II · Pregunta 12</option><option value="p2-13">Prueba II · Pregunta 13</option><option value="p2-14">Prueba II · Pregunta 14</option><option value="p2-15">Prueba II · Pregunta 15</option><option value="p2-16">Prueba II · Pregunta 16</option><option value="p2-17">Prueba II · Pregunta 17</option><option value="p2-18">Prueba II · Pregunta 18</option><option value="p2-19">Prueba II · Pregunta 19</option><option value="p2-20">Prueba II · Pregunta 20</option></optgroup><optgroup label="Prueba III · Física y Química"><option value="p3-1">Prueba III · Pregunta 1</option><option value="p3-2">Prueba III · Pregunta 2</option><option value="p3-3">Prueba III · Pregunta 3</option><option value="p3-4">Prueba III · Pregunta 4</option><option value="p3-5">Prueba III · Pregunta 5</option><option value="p3-6">Prueba III · Pregunta 6</option><option value="p3-7">Prueba III · Pregunta 7</option><option value="p3-8">Prueba III · Pregunta 8</option><option value="p3-9">Prueba III · Pregunta 9</option><option value="p3-10">Prueba III · Pregunta 10</option><option value="p3-11">Prueba III · Pregunta 11</option><option value="p3-12">Prueba III · Pregunta 12</option><option value="p3-13">Prueba III · Pregunta 13</option><option value="p3-14">Prueba III · Pregunta 14</option><option value="p3-15">Prueba III · Pregunta 15</option><option value="p3-16">Prueba III · Pregunta 16</option><option value="p3-17">Prueba III · Pregunta 17</option><option value="p3-18">Prueba III · Pregunta 18</option><option value="p3-19">Prueba III · Pregunta 19</option><option value="p3-20">Prueba III · Pregunta 20</option></optgroup></select><a href="#claves" class="gotokeys">Claves</a><a href="#inicio" aria-label="Volver al inicio">↑</a></div>
+<div class="area" id="area1"><div class="overline">Prueba I · 35 preguntas</div><h2>Aptitud Académica y Humanidades</h2></div>
+<article id="p1-1"><h3><a href="#p1-1">Pregunta 1</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,733px);aspect-ratio:960/115"><img width="960" height="115" alt="Pregunta 1 · 1. Si LIMA + COVID = WUHAN + SARS, entonces PANDEMIA = ¿? A) 6 B) 8 C) 9 D) 10 E) 12" data-pos="p0,0,2496"></span></div></article>
+<article id="p1-2"><h3><a href="#p1-2">Pregunta 2</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1222/462"><img width="1222" height="462" alt="Pregunta 2 · 2. Desde que asumió el mando del país, nuestro presidente se acuesta muy tarde pero no sabe cuán tarde. Su esposa tiene un reloj extraño de forma circular que le regalaron unos expertos de la UNI un 28 de diciembre. Este extraño reloj está dividido en ocho partes iguales. Cada “nueva hora” (NH) equivale a “40 nuevos minutos” (NM); y cada “nuevo minuto”(NM) equivale a “40 nuevos segundos”(NS). Si el Dr. Francisco Sagasti, un día le pregunta por la hora en que se está acostando y su esposa responde que son las 2NH12NM, ¿a qué hora realmente está durmiendo nuestro presidente? A) 3H 18M B) 3H 20M C) 3H 25M D) 3H 27M E) 2H 28M" data-pos="p0,2496,14616"></span></div></article>
+<article id="p1-3"><h3><a href="#p1-3">Pregunta 3</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1012/456"><img width="1012" height="456" alt="Pregunta 3 · 3. Establecer el elemento que reemplaza al signo de interrogación en la sucesión: A) B) C) D) E)" data-pos="p0,17112,4056"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1257/673"><img width="1257" height="673" alt="Pregunta 3 · 3. Establecer el elemento que reemplaza al signo de interrogación en la sucesión: A) B) C) D) E)" data-pos="p0,21168,2966"></span></div></article>
+<article id="p1-4"><h3><a href="#p1-4">Pregunta 4</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1220/413"><img width="1220" height="413" alt="Pregunta 4 · 4. En la siguiente pregunta se muestra un conjunto de nueve números que se relacionan entre ellos de una cierta forma. Establecer la forma en que se relacionan los números del primer conjunto de tal modo que pueda hallar la cifra que va en la caja vacía del segundo conjunto A) 7 B) 8 C) 9 D) 10 E) 11" data-pos="p0,24134,7924"></span></div></article>
+<article id="p1-5"><h3><a href="#p1-5">Pregunta 5</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1260/568"><img width="1260" height="568" alt="Pregunta 5 · , , 5. Establecer si el número x está entre 0 y 1. Hechos: I. Se cumple x2 &lt; x. II. x es positivo. A) I por si solo es suficiente para resolver el problema B) II por si solo es suficiente para resolver el problema C) Se necesita usar tanto I y II para resolver el problema D) Cada hecho en forma independiente puede resolver el problema E) Aparte de I y II se necesita información adicional para resolver el problema Solucionario ADMISIÓN UNI 2021-1" data-pos="p0,32058,9752"></span></div></article>
+<article id="p1-6"><h3><a href="#p1-6">Pregunta 6</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1213/436"><img width="1213" height="436" alt="Pregunta 6 · 6. En la figura mostrada cada uno de los símbolos tiene un determinado valor. La suma de los valores de los símbolos en cada fila esta dado a la derecha. Establecer el valor de ◆. A) 5 B) 6 C) 7 D) 8 E) 9" data-pos="p0,41810,6954"></span></div></article>
+<article id="p1-7"><h3><a href="#p1-7">Pregunta 7</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,608px);aspect-ratio:797/1077"><img width="797" height="1077" alt="Pregunta 7 · 7. Establecer la figura que reemplaza a “?”: A) B) C) D) E)" data-pos="p0,48764,5124"></span></div></article>
+<article id="p1-8"><h3><a href="#p1-8">Pregunta 8</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1214/633"><img width="1214" height="633" alt="Pregunta 8 · 8. Asuma que las pesas mostradas están balanceadas. De las siguientes opciones, establecer cuál tiene la misma masa que A) B) C) D) E)" data-pos="p0,53888,6592"></span></div></article>
+<article id="p1-9"><h3><a href="#p1-9">Pregunta 9</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1060/520"><img width="1060" height="520" alt="Pregunta 9 · 9. Establecer el número que reemplaza a “?”: A) 29 B) 38 C) 64 D) 76 E) 85" data-pos="p0,60480,4156"></span></div></article>
+<article id="p1-10"><h3><a href="#p1-10">Pregunta 10</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1075/436"><img width="1075" height="436" alt="Pregunta 10 · 10. Se desea averiguar si x = y I. (x − 50)2 = (y − 50)2 Å ã II. (x + y) 1 + 1 = 4 x y Escoger la mejor respuesta: A) I por si solo es suficiente para resolver el problema B) II por si solo es suficiente para resolver el problema C) Se necesita usar tanto I y II para resolver el problema D) Cada hecho en forma independiente puede resolver el problema E) Aparte de I y II se necesita información adicional para resolver el problema" data-pos="p0,64636,9476"></span></div></article>
+<article id="p1-11"><h3><a href="#p1-11">Pregunta 11</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1073/459"><img width="1073" height="459" alt="Pregunta 11 · 11. Si se define el operador mediante la tabla siguiente: Hallar el valor de (5Δ7)Δ(6Δ4) A) 16 B) 17 C) 18 D) 19 E) 20" data-pos="p0,74112,4394"></span></div></article>
+<article id="p1-12"><h3><a href="#p1-12">Pregunta 12</a><span class="tag">Prueba I</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1229/981"><img width="1229" height="981" alt="Pregunta 12 · 12. El gráfico de la derecha muestra la distribución de 500 alumnos en cuanto a su curso favorito (votaron por un solo curso). Dadas las siguientes proposiciones I. La cantidad total de alumnos que eligieron a Matemáticas y Física como su curso favorito es 300. II. Los que prefirieron Artes es la octava parte de los que eligieron los otros cursos. III. El total de alumnos que prefirieron Ciencias es igual a la suma de los que prefirieron Arte sumado a los que prefirieron Física. Señale la alternativa que presenta la secuencia correcta, después de determinar si la proposición es verdadera (V) o falsa (F): A) VVF B) VFF C) FVV D) FFV E) VFV 1.2. Razonami" data-pos="p0,78506,18702"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1257/90"><img width="1257" height="90" alt="Pregunta 12 · 12. El gráfico de la derecha muestra la distribución de 500 alumnos en cuanto a su curso favorito (votaron por un solo curso). Dadas las siguientes proposiciones I. La cantidad total de alumnos que eligieron a Matemáticas y Física como su curso favorito es 300. II. Los que prefirieron Artes es la octava parte de los que eligieron los otros cursos. III. El total de alumnos que prefirieron Ciencias es igual a la suma de los que prefirieron Arte sumado a los que prefirieron Física. Señale la alternativa que presenta la secuencia correcta, después de determinar si la proposición es verdadera (V) o falsa (F): A) VVF B) VFF C) FVV D) FFV E) VFV 1.2. Razonami" data-pos="p0,97208,1140"></span></div></article>
+<article id="p1-13"><h3><a href="#p1-13">Pregunta 13</a><span class="tag">Prueba I</span></h3><div class="stem">Elija el orden correcto que deben seguir los enunciados para que el texto resulte coherente y cohesivo.<br>I. Las bases científicas de la musicoterapia, aún en fase de estudio, descansan en el efecto de las ondas sonoras sobre la materia física.<br>II. La música tiene poderosos efectos sobre el organismo.<br>III. Además, las canciones también se relacionan con la secreción de endorfinas, los sedantes naturales del cerebro que potencian los efectos anestésicos.<br>IV. Una música pausada disminuye la frecuencia respiratoria y reduce la presión arterial y la temperatura corporal, por lo que se usa para combatir trastornos cardiacos o hipertensiones.<br>V. Por eso, las endorfinas producidas al escuchar una melodía mejoran el sistema inmunitario.</div><ol type="A" class="medium"><li><span>IV-II-I-V-III</span></li><li><span>II-I-IV-III-V</span></li><li><span>I-IV-III-V-II</span></li><li><span>V-II-III-IV-I</span></li><li><span>II-I-V-III-IV</span></li></ol></article>
+<article id="p1-14"><h3><a href="#p1-14">Pregunta 14</a><span class="tag">Prueba I</span></h3><div class="stem">TEXTO 1 Mercer y Mercer (1993) describen tres modelos de lectura. Primero, cuando la secuencia propuesta para entender el proceso de leer y comprender empieza en el texto, para llegar de allí al significado, el modelo se denomina de abajo-arriba o ascendente. Este modelo asume que primero se decodifican las palabras y, luego, se comprende el mensaje que quiere dar el texto. Segundo, cuando se plantea que al leer, prevalece la experiencia y la información previa que trae el lector consigo, este modelo se denomina de arriba-abajo o descendente. En este caso, se parte de la información no visual del lector para llegar, luego, a la información visual que presenta el texto. Un tercer grupo es aquella que propone que la información utilizada al leer, para poder entender un texto, proviene simultáneamente de varias fuentes de conocimiento del lector —léxica, ortográfica, sintáctica, semántica, etcétera— las cuales se influyen entre sí. Este modelo se denomina interactivo. Mercer y Mercer los describen como modelos que enfatizan tanto el significado como el texto, proponiendo que los lectores van moviendo su atención del uno al otro según sus necesidades. (Pinzas, J. (2012). Leer pensando. Introducción a la visión contemporánea de la lectura. Lima: Fondo Editorial PUCP; pp. 101-102) Se sugiere que la mejor alternativa para una provechosa lectura es</div><ol type="A" class="long"><li><span>el empleo del método ascendente.</span></li><li><span>la práctica cotidiana de la lectura.</span></li><li><span>el manejo del aprendizaje previo.</span></li><li><span>el uso eficaz del modelo interactivo.</span></li><li><span>el conocimiento de la lectura visual.</span></li></ol></article>
+<article id="p1-15"><h3><a href="#p1-15">Pregunta 15</a><span class="tag">Prueba I</span></h3><div class="stem">Elija la alternativa que mantiene una relación análoga con el par base escrito en mayúscula. NODRIZA : BARCO ::</div><ol type="A" class="medium"><li><span>madre : bebé</span></li><li><span>escuela : estudiante</span></li><li><span>aya : joven</span></li><li><span>congreso : políticos</span></li><li><span>plantas : campos</span></li></ol></article>
+<article id="p1-16"><h3><a href="#p1-16">Pregunta 16</a><span class="tag">Prueba I</span></h3><div class="stem">Señale la alternativa que no es pertinente o es redundante con el contenido global del texto.<br>I) Los dioses romanos carecían de formas antropomórficas y se han encontrado sus representaciones con rasgos humanos.<br>II) Los dioses romanos no tenían sexo o, por lo menos, un sexo determinado.<br>III) Estos espíritus vagos o numina estaban asociados a lugares particulares y se experimentaba hacia ellos un sentimiento indefinido de miedo.<br>IV) El numen no es una imagen sino una actividad; nunca llega a construir una personalidad.<br>V) Nunca fueron humanos y no han quedado representaciones de ellos con formas humanas ni antropomorfas.</div><ol type="A" class="short"><li><span>I</span></li><li><span>II</span></li><li><span>III</span></li><li><span>IV</span></li><li><span>V</span></li></ol></article>
+<article id="p1-17"><h3><a href="#p1-17">Pregunta 17</a><span class="tag">Prueba I</span></h3><div class="stem">Elija la alternativa que presenta la secuencia correcta que deben seguir los enunciados para que el sentido global del texto sea coherente. <strong>GARCÍA MÁRQUEZ Y ALBERT CAMUS</strong><br>I. En El amor en los tiempos del cólera (1985) también aparece una peste, la del cólera.<br>II. Empero, ambos escritores nos muestran cómo la peste condiciona la conducta humana.<br>III. A priori, podríamos pensar en la influencia de Camus en la obra de García Márquez.<br>IV. La peste, obra de Camus, narra un brote de peste en Orán hacia la década de 1940.<br>V. En la obra del colombiano, la peste del cólera no es el eje temático: abarca 15 páginas.</div><ol type="A" class="medium"><li><span>IV-I-III-V-II</span></li><li><span>I-IV-III-II-V</span></li><li><span>IV-I-V-III-II</span></li><li><span>I-III-V-II-IV</span></li><li><span>IV-I-II-V-III</span></li></ol></article>
+<article id="p1-18"><h3><a href="#p1-18">Pregunta 18</a><span class="tag">Prueba I</span></h3><div class="stem">Mercer y Mercer (1993) describen tres modelos de lectura. Primero, cuando la secuencia propuesta para entender el proceso de leer y comprender empieza en el texto, para llegar de allí al significado, el modelo se denomina de abajo-arriba o ascendente. Este modelo asume que primero se decodifican las palabras y, luego, se comprende el mensaje que quiere dar el texto. Segundo, cuando se plantea que al leer, prevalece la experiencia y la información previa que trae el lector consigo, este modelo se denomina de arriba-abajo o descendente. En este caso, se parte de la información no visual del lector para llegar, luego, a la información visual que presenta el texto. Un tercer grupo es aquella que propone que la información utilizada al leer, para poder entender un texto, proviene simultáneamente de varias fuentes de conocimiento del lector —léxica, ortográfica, sintáctica, semántica, etcétera— las cuales se influyen entre sí. Este modelo se denomina interactivo. Mercer y Mercer los describen como modelos que enfatizan tanto el significado como el texto, proponiendo que los lectores van moviendo su atención del uno al otro según sus necesidades. (Pinzas, J. (2012). Leer pensando. Introducción a la visión contemporánea de la lectura. Lima: Fondo Editorial PUCP; pp. 101-102) El término arriba-abajo significa</div><ol type="A" class="long"><li><span>De la información no visual del lector a la visual del texto.</span></li><li><span>La información proviene de varias fuentes.</span></li><li><span>Decodificar, luego comprender.</span></li><li><span>Proceso de leer y comprender</span></li><li><span>Es el método interactivo</span></li></ol></article>
+<article id="p1-19"><h3><a href="#p1-19">Pregunta 19</a><span class="tag">Prueba I</span></h3><div class="stem">Elija la alternativa que se ajusta a la siguiente definición.<br>__________ es un viaje o recorrido, por lo común, con regreso al punto de partida.</div><ol type="A" class="medium"><li><span>Periplo</span></li><li><span>Navegación</span></li><li><span>Trayectoria</span></li><li><span>Éxodo</span></li><li><span>Itinerario</span></li></ol></article>
+<article id="p1-20"><h3><a href="#p1-20">Pregunta 20</a><span class="tag">Prueba I</span></h3><div class="stem">Determine el término que, al sustituir la palabra subrayada, no altere el sentido de la oración.<br>Mario, no sé a qué <u>cosa</u> te refieres en tu ensayo sobre la metalurgia.</div><ol type="A" class="short"><li><span>teoría</span></li><li><span>tema</span></li><li><span>contenido</span></li><li><span>cuestión</span></li><li><span>dato</span></li></ol></article>
+<article id="p1-21"><h3><a href="#p1-21">Pregunta 21</a><span class="tag">Prueba I</span></h3><div class="stem">Señale el término que, al sustituir la palabra subrayada, permite formular el significado opuesto de la oración. Es importante que el Estado peruano brinde asistencia con campañas de alimentación saludable a los niños <u>enclenques</u> a fin de darles oportunidades de desarrollo en el futuro.</div><ol type="A" class="short"><li><span>enfermizos</span></li><li><span>macizos</span></li><li><span>hercúleos</span></li><li><span>robustos</span></li><li><span>vigorosos</span></li></ol></article>
+<article id="p1-22"><h3><a href="#p1-22">Pregunta 22</a><span class="tag">Prueba I</span></h3><div class="stem">Elija la alternativa que completa el texto de forma coherente.<br>Las clases presenciales en colegios y universidades se vieron reemplazadas por clases virtuales ______ la rápida propagación del coronavirus. ______ esta medida, el número de contagiados diarios no disminuía. ______ las clases virtuales se programaron durante todo el año.</div><ol type="A" class="long"><li><span>ya que – Entonces – Por tanto</span></li><li><span>a causa de – Ergo – Es así que</span></li><li><span>dada – Pese a – Porque</span></li><li><span>debido a – A pesar de – De modo que</span></li><li><span>por – Entonces – Si bien</span></li></ol></article>
+<article id="p1-23"><h3><a href="#p1-23">Pregunta 23</a><span class="tag">Prueba I</span></h3><div class="stem">Señale la alternativa que no es pertinente o es redundante con el contenido global del texto.<br>I) Los logros de las ciencias biomédicas pueden convertirse en instrumentos del poder.<br>II) Estos saberes se pueden utilizar como medios para mejorar o perfeccionar el cuerpo humano y la mente.<br>III) Kass recuerda el principio que dice «el saber es poder» de Francis Bacon, quien en 1620 enlazó la ciencia con la política.<br>IV) Pero aun cuando el entrelazamiento de la ciencia y la política es deseable para Bacon, aquella necesita de un cuidado delicado.<br>V) El político y filósofo inglés consideraba que la verdad solo puede ser alcanzada a través de la experiencia y el razonamiento inductivo, por lo que en 1620 publicó «Novum organum».</div><ol type="A" class="short"><li><span>I</span></li><li><span>II</span></li><li><span>III</span></li><li><span>IV</span></li><li><span>V</span></li></ol></article>
+<article id="p1-24"><h3><a href="#p1-24">Pregunta 24</a><span class="tag">Prueba I</span></h3><div class="stem">Elija el orden correcto que deben seguir los enunciados para que el texto resulte coherente y cohesivo<strong>LOS PUEBLOS PRERROMANOS DEL NORTE DE ARAGÓN</strong><br>I. Dentro de ella, al territorio que después, durante la Edad Media (s. V – s. XV), constituirá el reino de Aragón.<br>II. Adaptaron en diverso grado (fonético, morfología, etc.) la lengua de los conquistadores a sus propios hábitos lingüísticos.<br>III. Estas poblaciones autóctonas de la antigua España participaron en la formación de las lenguas románicas.<br>IV. Han llegado hasta nosotros noticias de algunos de los pueblos que encontraron los romanos a su llegada a la península ibérica.<br>V. Los datos versan sobre los nombres de dichos pueblos, sobre los territorios que ocupaban, sobre las lenguas que hablaban.</div><ol type="A" class="medium"><li><span>IV-II-V-III-I</span></li><li><span>III-II-IV-I-V</span></li><li><span>IV-III-I-V-II</span></li><li><span>III-IV-V-I-II</span></li><li><span>IV-I-V-III-II</span></li></ol></article>
+<article id="p1-25"><h3><a href="#p1-25">Pregunta 25</a><span class="tag">Prueba I</span></h3><div class="stem">Elija la opción que, al insertarse en el espacio dejado, complete mejor la información global del texto.<br>I. La formación de ingenieros en la actualidad exige una sólida formación científico-tecnológica.<br>II. Es un desafío para este tipo de profesional.<br>III. Para lograr esto, las universidades, a través de sus procesos de formación, necesitan desarrollar una serie de procesos.<br>IV. Por ejemplo, implementar currículos abiertos, de perfil amplio, flexibles, donde predominen aprendizajes novedosos. V. __________.</div><ol type="A" class="long"><li><span>Existe la necesidad de profesionales competentes que respondan a los problemas de la sociedad contemporánea.</span></li><li><span>Deben desarrollar sus habilidades y capacidades para tomar decisiones únicamente en el campo científico.</span></li><li><span>Un aprendizaje significativo y el compromiso de las instituciones universitarias de dar esas oportunidades.</span></li><li><span>La formación específica en una rama de la ingeniería con suficiente cantidad y calidad de conocimiento.</span></li><li><span>El ingeniero de hoy debe ser partícipe de su propia creación; no debe buscar trabajo, sino crearlo.</span></li></ol></article>
+<article id="p1-26"><h3><a href="#p1-26">Pregunta 26</a><span class="tag">Prueba I</span></h3><div class="stem">¿Cuál de las siguientes frases presenta el uso correcto de mayúsculas y minúsculas?</div><ol type="A" class="long"><li><span>El mes de Abril de este año tiene cinco Viernes, uno de los cuales es el Viernes Santo.</span></li><li><span>El mes de Abril de este año tiene cinco Viernes, uno de los cuales es el Viernes santo.</span></li><li><span>El mes de abril de este año tiene cinco viernes, uno de los cuales es el Viernes Santo.</span></li><li><span>El mes de abril de este año tiene cinco viernes, uno de los cuales es el viernes Santo.</span></li><li><span>El mes de Abril de este año tiene cinco Viernes, uno de los cuales es el viernes Santo.</span></li></ol></article>
+<article id="p1-27"><h3><a href="#p1-27">Pregunta 27</a><span class="tag">Prueba I</span></h3><div class="stem">Julio Ramón Ribeyro es considerado el mejor escritor de cuentos del Perú; en la siguiente lista diga usted cuáles son cuentos de su autoría:<br>I. La primera nevada<br>II. De color modesto<br>III. Canto de sirena<br>IV. Guitarra de Palisandro<br>V. Alienación</div><ol type="A" class="medium"><li><span>I, II y IV</span></li><li><span>II, IV y V</span></li><li><span>I, II y V</span></li><li><span>II, III y V</span></li><li><span>Sólo V</span></li></ol></article>
+<article id="p1-28"><h3><a href="#p1-28">Pregunta 28</a><span class="tag">Prueba I</span></h3><div class="stem">Dadas las siguientes culturas andinas peruanas<br>1. Paracas<br>2. Chimú<br>3. Chavín<br>4. Huari<br>5. Nazca<br>Ordene cronológicamente dichas culturas de la más a la menos antigua.</div><ol type="A" class="medium"><li><span>2, 1, 3, 4, 5</span></li><li><span>3, 1, 5, 4, 2</span></li><li><span>1, 3, 2, 5, 4</span></li><li><span>5, 2, 1, 3, 4</span></li><li><span>4, 3, 2, 4, 5</span></li></ol></article>
+<article id="p1-29"><h3><a href="#p1-29">Pregunta 29</a><span class="tag">Prueba I</span></h3><div class="stem">Señale el santuario que conserva el complejo arqueológico de la cultura Sicán.</div><ol type="A" class="long"><li><span>Manglares de Tumbes</span></li><li><span>Bosque de Pómac</span></li><li><span>Cerros de Amotape</span></li><li><span>Bosque de Protección Alto Mayo</span></li><li><span>Pampa de Ayacucho</span></li></ol></article>
+<article id="p1-30"><h3><a href="#p1-30">Pregunta 30</a><span class="tag">Prueba I</span></h3><div class="stem">Etapa del proceso económico ligada a la transformación de recursos en bienes de consumo.</div><ol type="A" class="medium"><li><span>Producción</span></li><li><span>Circulación</span></li><li><span>Distribución</span></li><li><span>Consumo</span></li><li><span>Inversión</span></li></ol></article>
+<article id="p1-31"><h3><a href="#p1-31">Pregunta 31</a><span class="tag">Prueba I</span></h3><div class="stem">Atribuir de manera inconsciente a otros las virtudes o defectos propios que uno no reconoce en sí mismo es un mecanismo de defensa. Identifique a cuál de las siguientes denominaciones corresponde.</div><ol type="A" class="medium"><li><span>Represión</span></li><li><span>Proyección</span></li><li><span>Negación</span></li><li><span>Racionalización</span></li><li><span>Sublimación</span></li></ol></article>
+<article id="p1-32"><h3><a href="#p1-32">Pregunta 32</a><span class="tag">Prueba I</span></h3><div class="stem">Elija la oración que es una proposición lógica.</div><ol type="A" class="long"><li><span>Ojalá, ahora no llueva como antes.</span></li><li><span>¡Vivan nuestros hermanos del campo!</span></li><li><span>Vuelve a verme en la ciudad, por favor.</span></li><li><span>El operario removió los escombros.</span></li><li><span>¿Cuándo volverán las golondrinas?</span></li></ol></article>
+<article id="p1-33"><h3><a href="#p1-33">Pregunta 33</a><span class="tag">Prueba I</span></h3><div class="stem">Which greeting would you use to ask how a person you already know is doing?</div><ol type="A" class="medium"><li><span>Hi! How are you?</span></li><li><span>Good to see you</span></li><li><span>Nice to meet you</span></li><li><span>How do you do</span></li><li><span>I’m pleased to meet you</span></li></ol></article>
+<article id="p1-34"><h3><a href="#p1-34">Pregunta 34</a><span class="tag">Prueba I</span></h3><div class="stem">En las elecciones generales peruanas del 11 de abril de 2021, además del presidente y los vicepresidentes, ¿a cuántos congresistas y parlamentarios andinos se eligió?</div><ol type="A" class="long"><li><span>125 congresistas y 5 congresistas andinos</span></li><li><span>130 congresistas y 10 parlamentarios andinos.</span></li><li><span>130 congresistas y 5 parlamentarios andinos</span></li><li><span>130 diputados y 5 senadores del parlamento andino</span></li><li><span>125 congresistas y 5 parlamentarios andinos</span></li></ol></article>
+<article id="p1-35"><h3><a href="#p1-35">Pregunta 35</a><span class="tag">Prueba I</span></h3><div class="stem">¿Cuáles fueron los tres últimos presidentes del Perú elegidos por votación popular antes de Francisco Sagasti?</div><ol type="A" class="long"><li><span>Manuel Merino – Martín Vizcarra – Pedro Pablo Kuczynski.</span></li><li><span>Martín Vizcarra – Pedro Pablo Kuczynski - Ollanta Humala.</span></li><li><span>Pedro Pablo Kuczynski - Ollanta Humala – Martín Vizcarra.</span></li><li><span>Manuel Merino – Martín Vizcarra – Ollanta Humala.</span></li><li><span>Pedro Pablo Kuczynski-Ollanta Humala – Alan García Pérez.</span></li></ol></article>
+<div class="area" id="area2"><div class="overline">Prueba II · 20 preguntas</div><h2>Matemática</h2></div>
+<article id="p2-1"><h3><a href="#p2-1">Pregunta 1</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1212/188"><img width="1212" height="188" alt="Pregunta 1 · 1. Un capital de $ 2 000 000 se deposita a una tasa nominal anual del 18 %. Si el dinero se capitaliza bimestralmente, ¿al cabo de cuántos meses se obtiene un monto de $ 2 185 454? A) 4 B) 5 C) 6 D) 7 E) 8" data-pos="p0,98348,4780"></span></div></article>
+<article id="p2-2"><h3><a href="#p2-2">Pregunta 2</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1213/155"><img width="1213" height="155" alt="Pregunta 2 · 2. De un lote de 12 panetones se observa que 8 tienen pasas y los restantes no. ¿Cuál es la probabilidad de obtener 3 panetones con pasas y 2 sin pasas al escoger 5 panetones? A) 12 33 B) 14 33 C) 16 33 D) 18 33 E) 20 33" data-pos="p0,103128,5296"></span></div></article>
+<article id="p2-3"><h3><a href="#p2-3">Pregunta 3</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1060/150"><img width="1060" height="150" alt="Pregunta 3 · 3. Un número N en base 27 se escribe: N = 12312327 Expresar N en base 10 y dar como respuesta la suma de sus cifras. A) 28 B) 29 C) 30 D) 31 E) 32" data-pos="p0,108424,3566"></span></div></article>
+<article id="p2-4"><h3><a href="#p2-4">Pregunta 4</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1218/191"><img width="1218" height="191" alt="Pregunta 4 · 4. ¿Cuántas fracciones irreductibles de la forma N ab al ser representadas como expresión decimal tienen la forma: 0, xyzwtr ? A) 11 B) 12 C) 13 D) 14 E) 15" data-pos="p0,111990,3758"></span></div></article>
+<article id="p2-5"><h3><a href="#p2-5">Pregunta 5</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1210/153"><img width="1210" height="153" alt="Pregunta 5 · 5. Si la expresión N = a3a. (a + 1)2a es la descomposición canónica del número N, halle la suma de los divisores compuestos de N. Dé como respuesta la suma de las cifras del resultado. A) 10 B) 12 C) 14 D) 16 E) 18" data-pos="p0,115748,4788"></span></div></article>
+<article id="p2-6"><h3><a href="#p2-6">Pregunta 6</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1218/495"><img width="1218" height="495" alt="Pregunta 6 · − 6. Indique la secuencia correcta después de determinar si la proposición es verdadera (V) o falsa (F) I. En el campo de los números reales todo polinomio p siempre es posible factorizar en polinomios de grado uno. II. Sí p y q son polinomios con raíces reales, entonces h(x) = p(x) q(x) es un polinomio con raíces reales. III. (x + 1) e un factor de ambos polinomios p(x) = 3x8 − 2x4 + x y q(x) = 2x3 − 3x − 2 A) VVV B) VFV C) FVV D) FVF E) FFF" data-pos="p0,120536,10104"></span></div></article>
+<article id="p2-7"><h3><a href="#p2-7">Pregunta 7</a><span class="tag">Prueba II</span></h3><div class="stem">Indique la secuencia correcta después de determinar si cada proposición es verdadera (V) o falsa (F). Respecto de la ecuación en la variable <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a(a^2-1)x=0</annotation></semantics></math><br>I. Si <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">a=-1</annotation></semantics></math>, la ecuación tiene infinitas soluciones.<br>II. Si <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0</annotation></semantics></math>, la ecuación tiene solución única.<br>III. Si <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mi>−</mi><mn>1</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">a\in\{-1,0,1\}</annotation></semantics></math>, la ecuación tiene solución única e igual a cero.</div><ol type="A" class="short"><li><span>VVV</span></li><li><span>VFV</span></li><li><span>VFF</span></li><li><span>FVF</span></li><li><span>FFF</span></li></ol></article>
+<article id="p2-8"><h3><a href="#p2-8">Pregunta 8</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1217/422"><img width="1217" height="422" alt="Pregunta 8 · 8. Indique la secuencia correcta después de determinar si la proposición es verdadera (V) o falsa (F) I. Para todo x &gt; 0 se tiene log3(x) = log9(x + 1) II. La función logarítmica es una función decreciente III. La función logaritmo es siempre positiva A) VVV B) VFV C) FVV D) FFV E) FFF" data-pos="p0,130640,6780"></span></div></article>
+<article id="p2-9"><h3><a href="#p2-9">Pregunta 9</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1043/206"><img width="1043" height="206" alt="Pregunta 9 · 9. Determine el valor de Å ã 1 1 1 1 L = √n 1 + √2 + √2 + √3 + . . . + √n − 1 + √n A) 1 B) 2 C) 3 D) 4 E) 5" data-pos="p0,137420,2540"></span></div></article>
+<article id="p2-10"><h3><a href="#p2-10">Pregunta 10</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,579px);aspect-ratio:759/545"><img width="759" height="545" alt="Pregunta 10 · 10. Consideremos el sistema de ecuaciones ß a11x + a12y = b1 a21x + a22y = b2 Entonces el sistema no posee solución si: A) Δ = a11a22 − a12a21 0 B) a11 = a21, a12 = a22 y b1 = b2 C) Δ = a11a22 − a12a21 = 0 D) a11 = a21 + 1, a12 = a22 − 1 y b1 = b2 + 2 E) Δ = a11a22 − a12a21 y b1 =/ b2 2.3. Geometría" data-pos="p0,139960,6614"></span></div></article>
+<article id="p2-11"><h3><a href="#p2-11">Pregunta 11</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1121/151"><img width="1121" height="151" alt="Pregunta 11 · 11. Desde 4 vértices consecutivos de un polígono regular se trazan 81 diagonales en total. Calcule la medida del ángulo central de dicho polígono. A) 12 B) 15 C) 18 D) 24 E) 30" data-pos="p0,146574,4134"></span></div></article>
+<article id="p2-12"><h3><a href="#p2-12">Pregunta 12</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1227/534"><img width="1227" height="534" alt="Pregunta 12 · 12. Una torre de antena se desea sujetar con alambres tensados de los cuales se muestra cuatro de ellos en la figura. Determine la medida del ángulo interior ABC, si BD y BM trisecan al ángulo B, y las longitudes AD = 2n u, DM = 1n u y MC = 3n u (A, D, M, C son colineales) A) 45◦ B) 60◦ C) 120◦ D) 135◦ E) 145◦" data-pos="p0,150708,9392"></span></div></article>
+<article id="p2-13"><h3><a href="#p2-13">Pregunta 13</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1232/406"><img width="1232" height="406" alt="Pregunta 13 · 13. En la figura mostrada AB es diámetro de la semicircunferencia, AO = OB = 10cm y O es punto de tangencia. Entonces, la longitud (en cm) de la circunferencia menor es: A) 4π B) 5π C) 6π D) 7π E) 8π" data-pos="p0,160100,7342"></span></div></article>
+<article id="p2-14"><h3><a href="#p2-14">Pregunta 14</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1232/497"><img width="1232" height="497" alt="Pregunta 14 · 14. En la figura se muestra un plano P conteniendo un ángulo de 60◦. Se considera un punto “Q&quot; fuera del plano, de modo que la distancia al punto O es de 25 m y las distancias hacia los lados del ángulo miden 20 y 7 m. Calcule la distancia del punto “Q” al plano P . A) √ 35 B) √ 37 C) √ 39 D) √ 41 E) √ 43" data-pos="p0,167442,9002"></span></div></article>
+<article id="p2-15"><h3><a href="#p2-15">Pregunta 15</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1232/521"><img width="1232" height="521" alt="Pregunta 15 · 15. Un tronco de prisma recto tiene por base un triángulo equilátero cuyo lado mide b unidades, las aristas miden 2b, 3b, y 4b unidades respectivamente. Calcule el volumen en unidades cúbicas del tronco del prisma. √3 A) b3 4 3 √ 3 B) b3 2 3 √ 3 C) b3 4 √3 D) b3 2 8 √ 3 E) b3 2 2.4. Trigonometría" data-pos="p0,176444,6690"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1257/100"><img width="1257" height="100" alt="Pregunta 15 · 15. Un tronco de prisma recto tiene por base un triángulo equilátero cuyo lado mide b unidades, las aristas miden 2b, 3b, y 4b unidades respectivamente. Calcule el volumen en unidades cúbicas del tronco del prisma. √3 A) b3 4 3 √ 3 B) b3 2 3 √ 3 C) b3 4 √3 D) b3 2 8 √ 3 E) b3 2 2.4. Trigonometría" data-pos="p0,183134,894"></span></div></article>
+<article id="p2-16"><h3><a href="#p2-16">Pregunta 16</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1232/186"><img width="1232" height="186" alt="Pregunta 16 · 16. La longitud de la sombra de un árbol mide 16 metros. Se sabe que los rayos del sol forman un ángulo de 30◦ con la horizontal, entonces determine aproximadamente (en metros) la altura del árbol. A) 9,2 B) 9,4 C) 9,5 D) 9,7 E) 9,9" data-pos="p0,184028,5288"></span></div></article>
+<article id="p2-17"><h3><a href="#p2-17">Pregunta 17</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1097/277"><img width="1097" height="277" alt="Pregunta 17 · √ 17. Si se cumplen las condiciones | tan θ| = − tan θ; | cos θ| = cos θ; 11 | sec θ + tan θ| = 8 Calcule E = sec θ cot θ A) 53 75 B) - 53 75 C) 1 D) - 75 53 E) 75 53" data-pos="p0,189316,3498"></span></div></article>
+<article id="p2-18"><h3><a href="#p2-18">Pregunta 18</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1105/505"><img width="1105" height="505" alt="Pregunta 18 · 18. En la siguiente estructura metálica, halle tan α A) -1 B) -2 C) -3 D) -4 E) -5" data-pos="p0,192814,3626"></span></div></article>
+<article id="p2-19"><h3><a href="#p2-19">Pregunta 19</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1012/418"><img width="1012" height="418" alt="Pregunta 19 · 19. Determine θ ∈ A) π 18 B) π 15 C) π 12 D) π 10 E) π 8 π [0; ] 6 si se satisface que: arc cos(sen 3θ) + arc sen(cos 2θ) = 5θ" data-pos="p0,196440,2952"></span></div></article>
+<article id="p2-20"><h3><a href="#p2-20">Pregunta 20</a><span class="tag">Prueba II</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1228/383"><img width="1228" height="383" alt="Pregunta 20 · 20. La distancia más cercana del planeta mercurio al sol es de 28 × 106 millas y la excentricidad de su órbita es 1 . Encuentre (en millas) la diferencia entre su máxima y su mínima distancia al sol. 5 A) 10 × 106 B) 11 × 106 C) 12 × 106 D) 13 × 106 E) 14 × 106" data-pos="p0,199392,5616"></span></div></article>
+<div class="area" id="area3"><div class="overline">Prueba III · 20 preguntas</div><h2>Física y Química</h2></div>
+<article id="p3-1"><h3><a href="#p3-1">Pregunta 1</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1218/354"><img width="1218" height="354" alt="Pregunta 1 · 1. Se lanza un cuerpo verticalmente hacia arriba con una rapidez inicial de 4 m/s desde una altura de 10 m. Calcule aproximadamente en m, la altura en donde su rapidez es el doble de la rapidez inicial. A) 4,55 B) 5,55 C) 6,55 D) 7,55 E) 8,55" data-pos="p0,205008,5458"></span></div></article>
+<article id="p3-2"><h3><a href="#p3-2">Pregunta 2</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1215/186"><img width="1215" height="186" alt="Pregunta 2 · 2. Dos deportistas corren sobre una pista circular con rapidez constante de v1 = 8 m/s y v2 = 6 m/s respectivamente. Si parten del mismo punto en sentido opuesto demoran 8 s en cruzarse. Calcule aproximadamente en m, el radio de la pista circular. A) 11,8 B) 13,8 C) 15,8 D) 17,8 E) 19,8" data-pos="p0,210466,6518"></span></div></article>
+<article id="p3-3"><h3><a href="#p3-3">Pregunta 3</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1109/397"><img width="1109" height="397" alt="Pregunta 3 · 3. Dos móviles A y B se mueven con velocidades constantes vA = 2ˆi m/s y vB = 3ˆj m/s. Calcule en m/s, la velocidad de A medida por el móvil B. A) 3ˆj − 2ˆi B) 2ˆi − 3ˆj C) 2ˆi + 3ˆj D) √ 13(ˆi + ˆj) E) 5(ˆi + ˆj)" data-pos="p0,216984,4566"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1257/276"><img width="1257" height="276" alt="Pregunta 3 · 3. Dos móviles A y B se mueven con velocidades constantes vA = 2ˆi m/s y vB = 3ˆj m/s. Calcule en m/s, la velocidad de A medida por el móvil B. A) 3ˆj − 2ˆi B) 2ˆi − 3ˆj C) 2ˆi + 3ˆj D) √ 13(ˆi + ˆj) E) 5(ˆi + ˆj)" data-pos="p0,221550,1672"></span></div></article>
+<article id="p3-4"><h3><a href="#p3-4">Pregunta 4</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1221/777"><img width="1221" height="777" alt="Pregunta 4 · 4. La masa puntual de un péndulo al ser golpeada en una dirección horizontal adecuada, se mueve en una trayectoria circular horizontal. Este péndulo se llama péndulo circular. Calcule aproximadamente en s, el período T (tiempo para una revolución completa en la trayectoria circular) del péndulo circular si su longitud es l=0,4 m y el radio de la órbita es r=0,3 m. g = 9, 81 m/s2 A) 0,27 B) 0,57 C) 1,27 D) 1,57 E) 1,77" data-pos="p0,223222,10808"></span></div></article>
+<article id="p3-5"><h3><a href="#p3-5">Pregunta 5</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1218/415"><img width="1218" height="415" alt="Pregunta 5 · 5. Calcule aproximadamente en N, el peso aparente de 100 g de aluminio que está sumergido en el agua. Densidad del aluminio 2 698,4 kg/m3 Densidad del agua 1 000 kg/m3 g=9,81 m/s2 A) 0,51 B) 0,61 C) 0,71 D) 0,81 E) 0,91" data-pos="p0,234030,5502"></span></div></article>
+<article id="p3-6"><h3><a href="#p3-6">Pregunta 6</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1221/140"><img width="1221" height="140" alt="Pregunta 6 · 6. En un hospital se observa que un termómetro mal calibrado indica 102◦C en el punto de ebullición del agua y que la única temperatura para al cual el termómetro indica un valor correcto es 36◦C. Calcule aproximadamente en ◦C, la temperatura que marca el termómetro mal calibrado en el punto de congelación del agua. A) -2,1 B) -1,1 C) -0,1 D) 1,1 E) 2,1" data-pos="p0,239532,6938"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1257/278"><img width="1257" height="278" alt="Pregunta 6 · 6. En un hospital se observa que un termómetro mal calibrado indica 102◦C en el punto de ebullición del agua y que la única temperatura para al cual el termómetro indica un valor correcto es 36◦C. Calcule aproximadamente en ◦C, la temperatura que marca el termómetro mal calibrado en el punto de congelación del agua. A) -2,1 B) -1,1 C) -0,1 D) 1,1 E) 2,1" data-pos="p0,246470,936"></span></div></article>
+<article id="p3-7"><h3><a href="#p3-7">Pregunta 7</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1220/311"><img width="1220" height="311" alt="Pregunta 7 · 7. Calcule aproximadamente en Ω, la resistencia de una radio que tiene una potencia de 10 W cuando se le conecta a una batería de 4,5 V. A) 0,025 B) 1,025 C) 2,025 D) 3,025 E) 4,025" data-pos="p0,247406,4430"></span></div></article>
+<article id="p3-8"><h3><a href="#p3-8">Pregunta 8</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1218/347"><img width="1218" height="347" alt="Pregunta 8 · 8. Una onda electromagnética plana que se propaga en el vacío tiene una frecuencia de 101,1 MHz. Calcule aproximadamente en m, la longitud de onda. Velocidad de la luz en el vacío 3 × 108m/s A) 1,97 B) 2,97 C) 3,97 D) 4,97 E) 5,97" data-pos="p0,251836,5500"></span></div></article>
+<article id="p3-9"><h3><a href="#p3-9">Pregunta 9</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1220/346"><img width="1220" height="346" alt="Pregunta 9 · 9. En un laboratorio de química se encuentra un balón con ozono (O3) a una temperatura de 270,45◦C. Después, todo el ozono se convierte en oxigeno (O2) manteniendo la presión constante. Calcule en ◦C, la temperatura final. A) 29,3 B) 49,3 C) 69,3 D) 89,3 E) 109,3" data-pos="p0,257336,6070"></span></div></article>
+<article id="p3-10"><h3><a href="#p3-10">Pregunta 10</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1233/311"><img width="1233" height="311" alt="Pregunta 10 · 10. Un objeto se coloca a una distancia de 20 cm de un espejo cóncavo. La distancia entre el objeto y la imagen es de 5 cm. Calcule aproximadamente en cm, el radio de curvatura del espejo. A) 11,1 B) 13,1 C) 15,1 D) 17,1 E) 19,1 3.2. Química" data-pos="p0,263406,5140"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1257/97"><img width="1257" height="97" alt="Pregunta 10 · 10. Un objeto se coloca a una distancia de 20 cm de un espejo cóncavo. La distancia entre el objeto y la imagen es de 5 cm. Calcule aproximadamente en cm, el radio de curvatura del espejo. A) 11,1 B) 13,1 C) 15,1 D) 17,1 E) 19,1 3.2. Química" data-pos="p0,268546,686"></span></div></article>
+<article id="p3-11"><h3><a href="#p3-11">Pregunta 11</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,456px);aspect-ratio:597/252"><img width="597" height="252" alt="Pregunta 11 · 11. ¿Cuál es el ácido correctamente nombrado? A) HClO2 : Ácido hipocloroso B) H2SO3 : Ácido Sulfúrico C) H2S(ac) : Ácido Sulfhídrico D) H3PO4 : Ácido Fosforoso E) HNO2 : Ácido Nítrico" data-pos="p0,269232,4018"></span></div></article>
+<article id="p3-12"><h3><a href="#p3-12">Pregunta 12</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1231/443"><img width="1231" height="443" alt="Pregunta 12 · 12. En la siguiente tabla se muestra a cinco líquidos : X, Y, Z, R y S con diferentes valores de temperatura (◦C) y presiones de vapor saturadas de líquidos (mmHg). Indique la sustancia que tiene la menor temperatura de ebullición normal. A) X B) Y C) Z D) R E) S" data-pos="p0,273250,9974"></span></div></article>
+<article id="p3-13"><h3><a href="#p3-13">Pregunta 13</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1232/553"><img width="1232" height="553" alt="Pregunta 13 · 13. De acuerdo a la nomenclatura IUPAC, señale a ¿cuál de los siguientes nombres le corresponde la estructura mostrada? A) 1,2-ciclohexanodiol B) 1,2-bencenodiol C) 1,2-ciclohexanol D) 1,2-alcohol hexano E) Ciclohexano" data-pos="p0,283224,5946"></span></div></article>
+<article id="p3-14"><h3><a href="#p3-14">Pregunta 14</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1234/205"><img width="1234" height="205" alt="Pregunta 14 · 14. Al contar con un pequeño volumen de cierta muestra líquida se optó por determinar su densidad mediante un método sencillo, para lo cual se obtuvo la masa de un vaso vacío y seco de 12,074 gramos. El volumen del líquido llenado en el vaso fue de 5,6 mL y la masa total obtenida, de 17,632 gramos ¿Cuál fue la densidad en kg/m3 del líquido? A) 8, 8 × 102 B) 9, 9 × 102 C) 1, 2 × 103 D) 2, 09 × 103 E) 3, 06 × 103" data-pos="p0,289170,7876"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1257/242"><img width="1257" height="242" alt="Pregunta 14 · 14. Al contar con un pequeño volumen de cierta muestra líquida se optó por determinar su densidad mediante un método sencillo, para lo cual se obtuvo la masa de un vaso vacío y seco de 12,074 gramos. El volumen del líquido llenado en el vaso fue de 5,6 mL y la masa total obtenida, de 17,632 gramos ¿Cuál fue la densidad en kg/m3 del líquido? A) 8, 8 × 102 B) 9, 9 × 102 C) 1, 2 × 103 D) 2, 09 × 103 E) 3, 06 × 103" data-pos="p0,297046,1438"></span></div></article>
+<article id="p3-15"><h3><a href="#p3-15">Pregunta 15</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1231/151"><img width="1231" height="151" alt="Pregunta 15 · 15. ¿Cuántos valores teóricos de energía de ionización podría tener el elemento químico sodio (Z=11)? A) 1 B) 5 C) 7 D) 9 E) 11" data-pos="p0,298484,3098"></span></div></article>
+<article id="p3-16"><h3><a href="#p3-16">Pregunta 16</a><span class="tag">Prueba III</span></h3><div class="stem">La fuerza electromotriz en una celda galvánica es independiente de:</div><ol type="A" class="long"><li><span>Naturaleza de los electrodos</span></li><li><span>Concentración de los cationes</span></li><li><span>Concentración de los aniones</span></li><li><span>Temperatura del sistema</span></li><li><span>Volumen de los electrolitos</span></li></ol></article>
+<article id="p3-17"><h3><a href="#p3-17">Pregunta 17</a><span class="tag">Prueba III</span></h3><div class="stem">La laguna de Cushuno (La Libertad) posee plantas acuáticas, peces y aves; recientemente se ha descubierto que relaves mineros han contaminado las aguas de la laguna. Con respecto a ello, indique la secuencia correcta después de determinar si la proposición es verdadera (V) o falsa (F):<br>I. En la laguna encontramos componentes bióticos y abióticos.<br>II. Las relaciones entre los seres vivos y su entorno (laguna) es estudiada por la ecología.<br>III. Los relaves mineros provocan la ruptura del equilibrio ecológico.</div><ol type="A" class="short"><li><span>VVV</span></li><li><span>VVF</span></li><li><span>VFF</span></li><li><span>FFF</span></li><li><span>VFV</span></li></ol></article>
+<article id="p3-18"><h3><a href="#p3-18">Pregunta 18</a><span class="tag">Prueba III</span></h3><div class="stem">Respecto al plasma podemos afirmar correctamente que:<br>I. Se forma por ionización de los átomos.<br>II. Puede presentarse en la materia expulsada por los cohetes.<br>III. Se presenta en ciertas descargas eléctricas.</div><ol type="A" class="medium"><li><span>Solo I</span></li><li><span>Solo II</span></li><li><span>Solo III</span></li><li><span>I y II</span></li><li><span>I, II y III</span></li></ol></article>
+<article id="p3-19"><h3><a href="#p3-19">Pregunta 19</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1233/221"><img width="1233" height="221" alt="Pregunta 19 · 19. Una mezcla combustible de 4L, formada por los gases CH4 y C2H6, es quemada completamente utilizando 25L de O2(g) puro. Después de la reacción, se enfría el sistema hasta la temperatura ambiente obteniéndose agua líquida y 20,5L de una mezcla gaseosa de CO2 y de O2 que no reaccionó. Determine el porcentaje molar de CH4 en la mezcla combustible. A) 25 B) 50 C) 75 D) 80 E) 95" data-pos="p0,301582,8988"></span></div></article>
+<article id="p3-20"><h3><a href="#p3-20">Pregunta 20</a><span class="tag">Prueba III</span></h3><div class="stem"><span class="print" style="width:min(100%,750px);aspect-ratio:1156/120"><img width="1156" height="120" alt="Pregunta 20 · 20. Indique cuál de las siguientes sustancias genera H+ al ser disuelto en agua. A) CaO(s) B) NH3(l) C) SO3(g) D) Na(s) E) Cl2(g)" data-pos="p0,310570,3174"></span></div></article>
+<section id="claves"><div class="overline">Ordinario 2021-I</div><h2>Tabla de claves</h2><p>Selecciona el número para volver a la pregunta. Pulsa las letras azules para ver la solución.</p>
+<h3 class="sectionKeys" id="claves1"><span>Prueba I</span> · Aptitud Académica y Humanidades</h3>
+<table class="keys" aria-labelledby="claves1"><thead><tr><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th></tr></thead><tbody>
+<tr><td><a href="#p1-1" aria-label="Ir a la pregunta 1">1</a><button data-n="1-1" data-title="Prueba I · Pregunta 1" aria-label="Solución de la pregunta 1, clave B">B</button></td><td><a href="#p1-10" aria-label="Ir a la pregunta 10">10</a><button data-n="1-10" data-title="Prueba I · Pregunta 10" aria-label="Solución de la pregunta 10, clave B">B</button></td><td><a href="#p1-19" aria-label="Ir a la pregunta 19">19</a><button data-n="1-19" data-title="Prueba I · Pregunta 19" aria-label="Solución de la pregunta 19, clave A">A</button></td><td><a href="#p1-28" aria-label="Ir a la pregunta 28">28</a><button data-n="1-28" data-title="Prueba I · Pregunta 28" aria-label="Solución de la pregunta 28, clave B">B</button></td></tr>
+<tr><td><a href="#p1-2" aria-label="Ir a la pregunta 2">2</a><button data-n="1-2" data-title="Prueba I · Pregunta 2" aria-label="Solución de la pregunta 2, clave D">D</button></td><td><a href="#p1-11" aria-label="Ir a la pregunta 11">11</a><button data-n="1-11" data-title="Prueba I · Pregunta 11" aria-label="Solución de la pregunta 11, clave D">D</button></td><td><a href="#p1-20" aria-label="Ir a la pregunta 20">20</a><button data-n="1-20" data-title="Prueba I · Pregunta 20" aria-label="Solución de la pregunta 20, clave B">B</button></td><td><a href="#p1-29" aria-label="Ir a la pregunta 29">29</a><button data-n="1-29" data-title="Prueba I · Pregunta 29" aria-label="Solución de la pregunta 29, clave B">B</button></td></tr>
+<tr><td><a href="#p1-3" aria-label="Ir a la pregunta 3">3</a><button data-n="1-3" data-title="Prueba I · Pregunta 3" aria-label="Solución de la pregunta 3, clave A">A</button></td><td><a href="#p1-12" aria-label="Ir a la pregunta 12">12</a><button data-n="1-12" data-title="Prueba I · Pregunta 12" aria-label="Solución de la pregunta 12, clave E">E</button></td><td><a href="#p1-21" aria-label="Ir a la pregunta 21">21</a><button data-n="1-21" data-title="Prueba I · Pregunta 21" aria-label="Solución de la pregunta 21, clave D">D</button></td><td><a href="#p1-30" aria-label="Ir a la pregunta 30">30</a><button data-n="1-30" data-title="Prueba I · Pregunta 30" aria-label="Solución de la pregunta 30, clave A">A</button></td></tr>
+<tr><td><a href="#p1-4" aria-label="Ir a la pregunta 4">4</a><button data-n="1-4" data-title="Prueba I · Pregunta 4" aria-label="Solución de la pregunta 4, clave A">A</button></td><td><a href="#p1-13" aria-label="Ir a la pregunta 13">13</a><button data-n="1-13" data-title="Prueba I · Pregunta 13" aria-label="Solución de la pregunta 13, clave B">B</button></td><td><a href="#p1-22" aria-label="Ir a la pregunta 22">22</a><button data-n="1-22" data-title="Prueba I · Pregunta 22" aria-label="Solución de la pregunta 22, clave D">D</button></td><td><a href="#p1-31" aria-label="Ir a la pregunta 31">31</a><button data-n="1-31" data-title="Prueba I · Pregunta 31" aria-label="Solución de la pregunta 31, clave B">B</button></td></tr>
+<tr><td><a href="#p1-5" aria-label="Ir a la pregunta 5">5</a><button data-n="1-5" data-title="Prueba I · Pregunta 5" aria-label="Solución de la pregunta 5, clave A">A</button></td><td><a href="#p1-14" aria-label="Ir a la pregunta 14">14</a><button data-n="1-14" data-title="Prueba I · Pregunta 14" aria-label="Solución de la pregunta 14, clave D">D</button></td><td><a href="#p1-23" aria-label="Ir a la pregunta 23">23</a><button data-n="1-23" data-title="Prueba I · Pregunta 23" aria-label="Solución de la pregunta 23, clave E">E</button></td><td><a href="#p1-32" aria-label="Ir a la pregunta 32">32</a><button data-n="1-32" data-title="Prueba I · Pregunta 32" aria-label="Solución de la pregunta 32, clave D">D</button></td></tr>
+<tr><td><a href="#p1-6" aria-label="Ir a la pregunta 6">6</a><button data-n="1-6" data-title="Prueba I · Pregunta 6" aria-label="Solución de la pregunta 6, clave A">A</button></td><td><a href="#p1-15" aria-label="Ir a la pregunta 15">15</a><button data-n="1-15" data-title="Prueba I · Pregunta 15" aria-label="Solución de la pregunta 15, clave A">A</button></td><td><a href="#p1-24" aria-label="Ir a la pregunta 24">24</a><button data-n="1-24" data-title="Prueba I · Pregunta 24" aria-label="Solución de la pregunta 24, clave E">E</button></td><td><a href="#p1-33" aria-label="Ir a la pregunta 33">33</a><button data-n="1-33" data-title="Prueba I · Pregunta 33" aria-label="Solución de la pregunta 33, clave A">A</button></td></tr>
+<tr><td><a href="#p1-7" aria-label="Ir a la pregunta 7">7</a><button data-n="1-7" data-title="Prueba I · Pregunta 7" aria-label="Solución de la pregunta 7, clave B">B</button></td><td><a href="#p1-16" aria-label="Ir a la pregunta 16">16</a><button data-n="1-16" data-title="Prueba I · Pregunta 16" aria-label="Solución de la pregunta 16, clave A">A</button></td><td><a href="#p1-25" aria-label="Ir a la pregunta 25">25</a><button data-n="1-25" data-title="Prueba I · Pregunta 25" aria-label="Solución de la pregunta 25, clave A">A</button></td><td><a href="#p1-34" aria-label="Ir a la pregunta 34">34</a><button data-n="1-34" data-title="Prueba I · Pregunta 34" aria-label="Solución de la pregunta 34, clave C">C</button></td></tr>
+<tr><td><a href="#p1-8" aria-label="Ir a la pregunta 8">8</a><button data-n="1-8" data-title="Prueba I · Pregunta 8" aria-label="Solución de la pregunta 8, clave C">C</button></td><td><a href="#p1-17" aria-label="Ir a la pregunta 17">17</a><button data-n="1-17" data-title="Prueba I · Pregunta 17" aria-label="Solución de la pregunta 17, clave A">A</button></td><td><a href="#p1-26" aria-label="Ir a la pregunta 26">26</a><button data-n="1-26" data-title="Prueba I · Pregunta 26" aria-label="Solución de la pregunta 26, clave C">C</button></td><td><a href="#p1-35" aria-label="Ir a la pregunta 35">35</a><button data-n="1-35" data-title="Prueba I · Pregunta 35" aria-label="Solución de la pregunta 35, clave E">E</button></td></tr>
+<tr><td><a href="#p1-9" aria-label="Ir a la pregunta 9">9</a><button data-n="1-9" data-title="Prueba I · Pregunta 9" aria-label="Solución de la pregunta 9, clave E">E</button></td><td><a href="#p1-18" aria-label="Ir a la pregunta 18">18</a><button data-n="1-18" data-title="Prueba I · Pregunta 18" aria-label="Solución de la pregunta 18, clave A">A</button></td><td><a href="#p1-27" aria-label="Ir a la pregunta 27">27</a><button data-n="1-27" data-title="Prueba I · Pregunta 27" aria-label="Solución de la pregunta 27, clave C">C</button></td><td></td></tr>
+</tbody></table>
+<h3 class="sectionKeys" id="claves2"><span>Prueba II</span> · Matemática</h3>
+<table class="keys" aria-labelledby="claves2"><thead><tr><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th></tr></thead><tbody>
+<tr><td><a href="#p2-1" aria-label="Ir a la pregunta 1">1</a><button data-n="2-1" data-title="Prueba II · Pregunta 1" aria-label="Solución de la pregunta 1, clave C">C</button></td><td><a href="#p2-6" aria-label="Ir a la pregunta 6">6</a><button data-n="2-6" data-title="Prueba II · Pregunta 6" aria-label="Solución de la pregunta 6, clave E">E</button></td><td><a href="#p2-11" aria-label="Ir a la pregunta 11">11</a><button data-n="2-11" data-title="Prueba II · Pregunta 11" aria-label="Solución de la pregunta 11, clave B">B</button></td><td><a href="#p2-16" aria-label="Ir a la pregunta 16">16</a><button data-n="2-16" data-title="Prueba II · Pregunta 16" aria-label="Solución de la pregunta 16, clave A">A</button></td></tr>
+<tr><td><a href="#p2-2" aria-label="Ir a la pregunta 2">2</a><button data-n="2-2" data-title="Prueba II · Pregunta 2" aria-label="Solución de la pregunta 2, clave B">B</button></td><td><a href="#p2-7" aria-label="Ir a la pregunta 7">7</a><button data-n="2-7" data-title="Prueba II · Pregunta 7" aria-label="Solución de la pregunta 7, clave C">C</button></td><td><a href="#p2-12" aria-label="Ir a la pregunta 12">12</a><button data-n="2-12" data-title="Prueba II · Pregunta 12" aria-label="Solución de la pregunta 12, clave D">D</button></td><td><a href="#p2-17" aria-label="Ir a la pregunta 17">17</a><button data-n="2-17" data-title="Prueba II · Pregunta 17" aria-label="Solución de la pregunta 17, clave D">D</button></td></tr>
+<tr><td><a href="#p2-3" aria-label="Ir a la pregunta 3">3</a><button data-n="2-3" data-title="Prueba II · Pregunta 3" aria-label="Solución de la pregunta 3, clave C">C</button></td><td><a href="#p2-8" aria-label="Ir a la pregunta 8">8</a><button data-n="2-8" data-title="Prueba II · Pregunta 8" aria-label="Solución de la pregunta 8, clave E">E</button></td><td><a href="#p2-13" aria-label="Ir a la pregunta 13">13</a><button data-n="2-13" data-title="Prueba II · Pregunta 13" aria-label="Solución de la pregunta 13, clave B">B</button></td><td><a href="#p2-18" aria-label="Ir a la pregunta 18">18</a><button data-n="2-18" data-title="Prueba II · Pregunta 18" aria-label="Solución de la pregunta 18, clave E">E</button></td></tr>
+<tr><td><a href="#p2-4" aria-label="Ir a la pregunta 4">4</a><button data-n="2-4" data-title="Prueba II · Pregunta 4" aria-label="Solución de la pregunta 4, clave B">B</button></td><td><a href="#p2-9" aria-label="Ir a la pregunta 9">9</a><button data-n="2-9" data-title="Prueba II · Pregunta 9" aria-label="Solución de la pregunta 9, clave A">A</button></td><td><a href="#p2-14" aria-label="Ir a la pregunta 14">14</a><button data-n="2-14" data-title="Prueba II · Pregunta 14" aria-label="Solución de la pregunta 14, clave B">B</button></td><td><a href="#p2-19" aria-label="Ir a la pregunta 19">19</a><button data-n="2-19" data-title="Prueba II · Pregunta 19" aria-label="Solución de la pregunta 19, clave D">D</button></td></tr>
+<tr><td><a href="#p2-5" aria-label="Ir a la pregunta 5">5</a><button data-n="2-5" data-title="Prueba II · Pregunta 5" aria-label="Solución de la pregunta 5, clave D">D</button></td><td><a href="#p2-10" aria-label="Ir a la pregunta 10">10</a><button data-n="2-10" data-title="Prueba II · Pregunta 10" aria-label="Solución de la pregunta 10, clave E">E</button></td><td><a href="#p2-15" aria-label="Ir a la pregunta 15">15</a><button data-n="2-15" data-title="Prueba II · Pregunta 15" aria-label="Solución de la pregunta 15, clave C">C</button></td><td><a href="#p2-20" aria-label="Ir a la pregunta 20">20</a><button data-n="2-20" data-title="Prueba II · Pregunta 20" aria-label="Solución de la pregunta 20, clave E">E</button></td></tr>
+</tbody></table>
+<h3 class="sectionKeys" id="claves3"><span>Prueba III</span> · Física y Química</h3>
+<table class="keys" aria-labelledby="claves3"><thead><tr><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th><th scope="col">N.º · Clave</th></tr></thead><tbody>
+<tr><td><a href="#p3-1" aria-label="Ir a la pregunta 1">1</a><button data-n="3-1" data-title="Prueba III · Pregunta 1" aria-label="Solución de la pregunta 1, clave D">D</button></td><td><a href="#p3-6" aria-label="Ir a la pregunta 6">6</a><button data-n="3-6" data-title="Prueba III · Pregunta 6" aria-label="Solución de la pregunta 6, clave B">B</button></td><td><a href="#p3-11" aria-label="Ir a la pregunta 11">11</a><button data-n="3-11" data-title="Prueba III · Pregunta 11" aria-label="Solución de la pregunta 11, clave C">C</button></td><td><a href="#p3-16" aria-label="Ir a la pregunta 16">16</a><button data-n="3-16" data-title="Prueba III · Pregunta 16" aria-label="Solución de la pregunta 16, clave E">E</button></td></tr>
+<tr><td><a href="#p3-2" aria-label="Ir a la pregunta 2">2</a><button data-n="3-2" data-title="Prueba III · Pregunta 2" aria-label="Solución de la pregunta 2, clave D">D</button></td><td><a href="#p3-7" aria-label="Ir a la pregunta 7">7</a><button data-n="3-7" data-title="Prueba III · Pregunta 7" aria-label="Solución de la pregunta 7, clave C">C</button></td><td><a href="#p3-12" aria-label="Ir a la pregunta 12">12</a><button data-n="3-12" data-title="Prueba III · Pregunta 12" aria-label="Solución de la pregunta 12, clave E">E</button></td><td><a href="#p3-17" aria-label="Ir a la pregunta 17">17</a><button data-n="3-17" data-title="Prueba III · Pregunta 17" aria-label="Solución de la pregunta 17, clave A">A</button></td></tr>
+<tr><td><a href="#p3-3" aria-label="Ir a la pregunta 3">3</a><button data-n="3-3" data-title="Prueba III · Pregunta 3" aria-label="Solución de la pregunta 3, clave B">B</button></td><td><a href="#p3-8" aria-label="Ir a la pregunta 8">8</a><button data-n="3-8" data-title="Prueba III · Pregunta 8" aria-label="Solución de la pregunta 8, clave B">B</button></td><td><a href="#p3-13" aria-label="Ir a la pregunta 13">13</a><button data-n="3-13" data-title="Prueba III · Pregunta 13" aria-label="Solución de la pregunta 13, clave A">A</button></td><td><a href="#p3-18" aria-label="Ir a la pregunta 18">18</a><button data-n="3-18" data-title="Prueba III · Pregunta 18" aria-label="Solución de la pregunta 18, clave E">E</button></td></tr>
+<tr><td><a href="#p3-4" aria-label="Ir a la pregunta 4">4</a><button data-n="3-4" data-title="Prueba III · Pregunta 4" aria-label="Solución de la pregunta 4, clave C">C</button></td><td><a href="#p3-9" aria-label="Ir a la pregunta 9">9</a><button data-n="3-9" data-title="Prueba III · Pregunta 9" aria-label="Solución de la pregunta 9, clave D">D</button></td><td><a href="#p3-14" aria-label="Ir a la pregunta 14">14</a><button data-n="3-14" data-title="Prueba III · Pregunta 14" aria-label="Solución de la pregunta 14, clave B">B</button></td><td><a href="#p3-19" aria-label="Ir a la pregunta 19">19</a><button data-n="3-19" data-title="Prueba III · Pregunta 19" aria-label="Solución de la pregunta 19, clave C">C</button></td></tr>
+<tr><td><a href="#p3-5" aria-label="Ir a la pregunta 5">5</a><button data-n="3-5" data-title="Prueba III · Pregunta 5" aria-label="Solución de la pregunta 5, clave B">B</button></td><td><a href="#p3-10" aria-label="Ir a la pregunta 10">10</a><button data-n="3-10" data-title="Prueba III · Pregunta 10" aria-label="Solución de la pregunta 10, clave D">D</button></td><td><a href="#p3-15" aria-label="Ir a la pregunta 15">15</a><button data-n="3-15" data-title="Prueba III · Pregunta 15" aria-label="Solución de la pregunta 15, clave E">E</button></td><td><a href="#p3-20" aria-label="Ir a la pregunta 20">20</a><button data-n="3-20" data-title="Prueba III · Pregunta 20" aria-label="Solución de la pregunta 20, clave C">C</button></td></tr>
+</tbody></table>
+<p class="source">Universidad Nacional de Ingeniería · Admisión 2021-I</p></section>
+<template id="why1-1"><span class="print" style="width:min(100%,750px);aspect-ratio:1094/359"><img width="1094" height="359" alt="Resolución de la pregunta 1" data-pos="r0,0,8926"></span></template>
+<template id="why1-10"><span class="print" style="width:min(100%,750px);aspect-ratio:1107/409"><img width="1107" height="409" alt="Resolución de la pregunta 10" data-pos="r0,93662,10658"></span></template>
+<template id="why1-19">El periplo es un viaje o recorrido que suele concluir en el lugar desde el que se partió. Un itinerario señala el trayecto previsto.</template>
+<template id="why1-28">Chavín y Paracas preceden a Nazca. Después se desarrollaron Huari, en el Horizonte Medio, y Chimú, en el Intermedio Tardío. El orden es 3, 1, 5, 4, 2.</template>
+<template id="why1-2"><span class="print" style="width:min(100%,750px);aspect-ratio:1097/605"><img width="1097" height="605" alt="Resolución de la pregunta 2" data-pos="r0,8926,11586"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1129/217"><img width="1129" height="217" alt="Resolución de la pregunta 2" data-pos="r0,20512,2752"></span></template>
+<template id="why1-11"><span class="print" style="width:min(100%,750px);aspect-ratio:1107/626"><img width="1107" height="626" alt="Resolución de la pregunta 11" data-pos="r0,104320,8848"></span></template>
+<template id="why1-20">La oración pregunta por el asunto que se aborda en el ensayo. La expresión «a qué tema te refieres» precisa el significado de «cosa» en este contexto.</template>
+<template id="why1-29">El Santuario Histórico Bosque de Pómac, en Lambayeque, protege las pirámides de la antigua ciudad de Sicán.</template>
+<template id="why1-3"><span class="print" style="width:min(100%,750px);aspect-ratio:1096/413"><img width="1096" height="413" alt="Resolución de la pregunta 3" data-pos="r0,23264,9284"></span></template>
+<template id="why1-12"><span class="print" style="width:min(100%,750px);aspect-ratio:1107/474"><img width="1107" height="474" alt="Resolución de la pregunta 12" data-pos="r0,113168,12362"></span></template>
+<template id="why1-21">«Enclenque» describe a una persona débil o de salud quebradiza. En un contexto de alimentación y desarrollo infantil, «robusto» expresa la condición opuesta.</template>
+<template id="why1-30">La producción es la fase en la que se combinan y transforman recursos para obtener bienes y servicios.</template>
+<template id="why1-4"><span class="print" style="width:min(100%,750px);aspect-ratio:1097/419"><img width="1097" height="419" alt="Resolución de la pregunta 4" data-pos="r0,32548,8408"></span></template>
+<template id="why1-13">La idea general es el efecto de la música en el organismo (II). Siguen la base científica (I), un ejemplo (IV), el papel de las endorfinas (III) y su consecuencia (V).</template>
+<template id="why1-22">«Debido a» introduce la causa del cambio de modalidad. «A pesar de» contrasta la medida y su resultado. «De modo que» presenta la consecuencia.</template>
+<template id="why1-31">En la proyección, la persona atribuye a otros rasgos, deseos o sentimientos propios que no reconoce en sí misma.</template>
+<template id="why1-5"><span class="print" style="width:min(100%,750px);aspect-ratio:1097/285"><img width="1097" height="285" alt="Resolución de la pregunta 5" data-pos="r0,40956,6934"></span></template>
+<template id="why1-14">El modelo interactivo combina la información que aporta el texto con los conocimientos previos del lector. La atención pasa de una fuente a otra según la necesidad de comprensión.</template>
+<template id="why1-23">Los cuatro primeros enunciados tratan la relación entre saber científico y poder político. El último cambia el asunto al método inductivo de Bacon.</template>
+<template id="why1-32">La oración sobre el operario afirma un hecho que puede ser verdadero o falso. Las otras expresan un deseo, una exclamación, una orden o una pregunta.</template>
+<template id="why1-6"><span class="print" style="width:min(100%,750px);aspect-ratio:1096/129"><img width="1096" height="129" alt="Resolución de la pregunta 6" data-pos="r0,47890,4806"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1129/200"><img width="1129" height="200" alt="Resolución de la pregunta 6" data-pos="r0,52696,2642"></span></template>
+<template id="why1-15">La nave nodriza abastece y sostiene a otras embarcaciones. La relación análoga es la de la madre que alimenta y cuida a su bebé.</template>
+<template id="why1-24">Primero se sitúa a los pueblos en la península ibérica y luego en Aragón (IV, I). Se presentan los datos conocidos (V), su contribución a las lenguas románicas (III) y el modo en que adaptaron la lengua de los conquistadores (II).</template>
+<template id="why1-33">«Hi! How are you?» saluda y pregunta directamente cómo está la persona conocida. «Nice to meet you» y «I’m pleased to meet you» se usan al conocer a alguien.</template>
+<template id="why1-7"><span class="print" style="width:min(100%,750px);aspect-ratio:1097/1238"><img width="1097" height="1238" alt="Resolución de la pregunta 7" data-pos="r0,55338,21956"></span></template>
+<template id="why1-16">La primera oración afirma que se hallaron representaciones humanas. Esto contradice el carácter impersonal de los númenes y la ausencia de tales imágenes señalada en V.</template>
+<template id="why1-25">La oración final explica para qué se propone flexibilizar la formación de los ingenieros. La sociedad necesita profesionales capaces de resolver sus problemas.</template>
+<template id="why1-34">En las elecciones generales peruanas de 2021 se eligieron 130 congresistas y cinco representantes titulares ante el Parlamento Andino.</template>
+<template id="why1-8"><span class="print" style="width:min(100%,750px);aspect-ratio:1097/855"><img width="1097" height="855" alt="Resolución de la pregunta 8" data-pos="r0,77294,10416"></span></template>
+<template id="why1-17">Se presenta la obra de Camus (IV) y luego la del escritor colombiano (I). La hipótesis de una influencia (III) se matiza al precisar el espacio dedicado al cólera (V). El cierre recoge lo que las dos obras comparten (II).</template>
+<template id="why1-26">Los nombres de meses y días de la semana se escriben en minúscula. Las dos palabras de «Viernes Santo» llevan mayúscula porque nombran una festividad.</template>
+<template id="why1-35">En orden inverso, las últimas tres elecciones presidenciales previas dieron la victoria a Pedro Pablo Kuczynski (2016), Ollanta Humala (2011) y Alan García (2006).</template>
+<template id="why1-9"><span class="print" style="width:min(100%,750px);aspect-ratio:1097/284"><img width="1097" height="284" alt="Resolución de la pregunta 9" data-pos="r0,87710,5952"></span></template>
+<template id="why1-18">El modelo descendente parte de la experiencia del lector, es decir, de la información no visual. Con ella interpreta los signos que observa en el texto.</template>
+<template id="why1-27">«La primera nevada», «De color modesto» y «Alienación» son cuentos de Julio Ramón Ribeyro. Corresponden a I, II y V.</template>
+<template id="why2-1"><span class="print" style="width:min(100%,750px);aspect-ratio:1094/384"><img width="1094" height="384" alt="Resolución de la pregunta 1" data-pos="r0,125530,6078"></span></template>
+<template id="why2-6"><span class="print" style="width:min(100%,750px);aspect-ratio:1097/330"><img width="1097" height="330" alt="Resolución de la pregunta 6" data-pos="r0,154704,7268"></span></template>
+<template id="why2-11"><span class="print" style="width:min(100%,750px);aspect-ratio:1108/707"><img width="1108" height="707" alt="Resolución de la pregunta 11" data-pos="r0,176534,9070"></span></template>
+<template id="why2-16"><span class="print" style="width:min(100%,704px);aspect-ratio:828/561"><img width="828" height="561" alt="Resolución de la pregunta 16" data-pos="r0,219578,3202"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1129/182"><img width="1129" height="182" alt="Resolución de la pregunta 16" data-pos="r0,222780,1320"></span></template>
+<template id="why2-2"><span class="print" style="width:min(100%,750px);aspect-ratio:1098/414"><img width="1098" height="414" alt="Resolución de la pregunta 2" data-pos="r0,131608,5106"></span></template>
+<template id="why2-7">El coeficiente <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">a(a-1)(a+1)</annotation></semantics></math> se anula para <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">a=-1</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0</annotation></semantics></math> y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a=1</annotation></semantics></math>. En los tres casos queda <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0x=0</annotation></semantics></math>, que se cumple para todo número real. La secuencia es VFF.</template>
+<template id="why2-12"><span class="print" style="width:min(100%,750px);aspect-ratio:1110/730"><img width="1110" height="730" alt="Resolución de la pregunta 12" data-pos="r0,185604,8516"></span></template>
+<template id="why2-17"><span class="print" style="width:min(100%,750px);aspect-ratio:1108/802"><img width="1108" height="802" alt="Resolución de la pregunta 17" data-pos="r0,224100,10364"></span></template>
+<template id="why2-3"><span class="print" style="width:min(100%,750px);aspect-ratio:946/94"><img width="946" height="94" alt="Resolución de la pregunta 3" data-pos="r0,136714,1948"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1129/168"><img width="1129" height="168" alt="Resolución de la pregunta 3" data-pos="r0,138662,1692"></span></template>
+<template id="why2-8"><span class="print" style="width:min(100%,750px);aspect-ratio:1097/335"><img width="1097" height="335" alt="Resolución de la pregunta 8" data-pos="r0,161972,5434"></span></template>
+<template id="why2-13"><span class="print" style="width:min(100%,750px);aspect-ratio:1108/703"><img width="1108" height="703" alt="Resolución de la pregunta 13" data-pos="r0,194120,7148"></span></template>
+<template id="why2-18"><span class="print" style="width:min(100%,750px);aspect-ratio:882/390"><img width="882" height="390" alt="Resolución de la pregunta 18" data-pos="r0,234464,2220"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1129/371"><img width="1129" height="371" alt="Resolución de la pregunta 18" data-pos="r0,236684,4740"></span></template>
+<template id="why2-4"><span class="print" style="width:min(100%,750px);aspect-ratio:1098/340"><img width="1098" height="340" alt="Resolución de la pregunta 4" data-pos="r0,140354,4866"></span></template>
+<template id="why2-9"><span class="print" style="width:min(100%,721px);aspect-ratio:848/235"><img width="848" height="235" alt="Resolución de la pregunta 9" data-pos="r0,167406,2438"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1129/305"><img width="1129" height="305" alt="Resolución de la pregunta 9" data-pos="r0,169844,2334"></span></template>
+<template id="why2-14"><span class="print" style="width:min(100%,750px);aspect-ratio:1108/1039"><img width="1108" height="1039" alt="Resolución de la pregunta 14" data-pos="r0,201268,12462"></span></template>
+<template id="why2-19"><span class="print" style="width:min(100%,750px);aspect-ratio:1107/608"><img width="1107" height="608" alt="Resolución de la pregunta 19" data-pos="r0,241424,5742"></span></template>
+<template id="why2-5"><span class="print" style="width:min(100%,750px);aspect-ratio:1097/634"><img width="1097" height="634" alt="Resolución de la pregunta 5" data-pos="r0,145220,8846"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1129/97"><img width="1129" height="97" alt="Resolución de la pregunta 5" data-pos="r0,154066,638"></span></template>
+<template id="why2-10"><span class="print" style="width:min(100%,750px);aspect-ratio:1107/347"><img width="1107" height="347" alt="Resolución de la pregunta 10" data-pos="r0,172178,4356"></span></template>
+<template id="why2-15"><span class="print" style="width:min(100%,750px);aspect-ratio:1107/877"><img width="1107" height="877" alt="Resolución de la pregunta 15" data-pos="r0,213730,5848"></span></template>
+<template id="why2-20"><span class="print" style="width:min(100%,677px);aspect-ratio:796/497"><img width="796" height="497" alt="Resolución de la pregunta 20" data-pos="r0,247166,3496"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1130/282"><img width="1130" height="282" alt="Resolución de la pregunta 20" data-pos="r0,250662,3130"></span></template>
+<template id="why3-1"><span class="print" style="width:min(100%,750px);aspect-ratio:1096/558"><img width="1096" height="558" alt="Resolución de la pregunta 1" data-pos="r0,253792,6492"></span></template>
+<template id="why3-6"><span class="print" style="width:min(100%,750px);aspect-ratio:1097/362"><img width="1097" height="362" alt="Resolución de la pregunta 6" data-pos="r0,278628,6600"></span></template>
+<template id="why3-11"><span class="print" style="width:min(100%,750px);aspect-ratio:1107/288"><img width="1107" height="288" alt="Resolución de la pregunta 11" data-pos="r0,305182,4078"></span></template>
+<template id="why3-16"><span class="print" style="width:min(100%,750px);aspect-ratio:1107/348"><img width="1107" height="348" alt="Resolución de la pregunta 16" data-pos="r0,346910,9612"></span></template>
+<template id="why3-2"><span class="print" style="width:min(100%,750px);aspect-ratio:1098/395"><img width="1098" height="395" alt="Resolución de la pregunta 2" data-pos="r0,260284,6136"></span></template>
+<template id="why3-7"><span class="print" style="width:min(100%,750px);aspect-ratio:1098/238"><img width="1098" height="238" alt="Resolución de la pregunta 7" data-pos="r0,285228,1736"></span></template>
+<template id="why3-12"><span class="print" style="width:min(100%,750px);aspect-ratio:1107/284"><img width="1107" height="284" alt="Resolución de la pregunta 12" data-pos="r0,309260,7586"></span></template>
+<template id="why3-17"><span class="print" style="width:min(100%,750px);aspect-ratio:1105/255"><img width="1105" height="255" alt="Resolución de la pregunta 17" data-pos="r0,356522,7236"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1129/210"><img width="1129" height="210" alt="Resolución de la pregunta 17" data-pos="r0,363758,3154"></span></template>
+<template id="why3-3"><span class="print" style="width:min(100%,750px);aspect-ratio:1097/155"><img width="1097" height="155" alt="Resolución de la pregunta 3" data-pos="r0,266420,1534"></span></template>
+<template id="why3-8"><span class="print" style="width:min(100%,750px);aspect-ratio:1097/262"><img width="1097" height="262" alt="Resolución de la pregunta 8" data-pos="r0,286964,2420"></span></template>
+<template id="why3-13"><span class="print" style="width:min(100%,750px);aspect-ratio:1107/745"><img width="1107" height="745" alt="Resolución de la pregunta 13" data-pos="r0,316846,8974"></span></template>
+<template id="why3-18"><span class="print" style="width:min(100%,750px);aspect-ratio:1107/624"><img width="1107" height="624" alt="Resolución de la pregunta 18" data-pos="r0,366912,12844"></span></template>
+<template id="why3-4"><span class="print" style="width:min(100%,750px);aspect-ratio:1098/624"><img width="1098" height="624" alt="Resolución de la pregunta 4" data-pos="r0,267954,6798"></span></template>
+<template id="why3-9"><span class="print" style="width:min(100%,750px);aspect-ratio:1002/522"><img width="1002" height="522" alt="Resolución de la pregunta 9" data-pos="r0,289384,6348"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1129/350"><img width="1129" height="350" alt="Resolución de la pregunta 9" data-pos="r0,295732,4030"></span></template>
+<template id="why3-14"><span class="print" style="width:min(100%,750px);aspect-ratio:1025/387"><img width="1025" height="387" alt="Resolución de la pregunta 14" data-pos="r0,325820,5566"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1129/168"><img width="1129" height="168" alt="Resolución de la pregunta 14" data-pos="r0,331386,1064"></span></template>
+<template id="why3-19"><span class="print" style="width:min(100%,750px);aspect-ratio:1043/631"><img width="1043" height="631" alt="Resolución de la pregunta 19" data-pos="r0,379756,9268"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1130/249"><img width="1130" height="249" alt="Resolución de la pregunta 19" data-pos="r0,389024,2838"></span></template>
+<template id="why3-5"><span class="print" style="width:min(100%,750px);aspect-ratio:1098/550"><img width="1098" height="550" alt="Resolución de la pregunta 5" data-pos="r0,274752,3876"></span></template>
+<template id="why3-10"><span class="print" style="width:min(100%,750px);aspect-ratio:1107/654"><img width="1107" height="654" alt="Resolución de la pregunta 10" data-pos="r0,299762,5420"></span></template>
+<template id="why3-15"><span class="print" style="width:min(100%,750px);aspect-ratio:1107/661"><img width="1107" height="661" alt="Resolución de la pregunta 15" data-pos="r0,332450,14460"></span></template>
+<template id="why3-20"><span class="print" style="width:min(100%,750px);aspect-ratio:1110/310"><img width="1110" height="310" alt="Resolución de la pregunta 20" data-pos="r0,391862,5436"></span><span class="print" style="width:min(100%,750px);aspect-ratio:1147/1539"><img width="1147" height="1539" alt="Resolución de la pregunta 20" data-pos="r0,397298,25594"></span></template>
+<dialog id="zoom" aria-labelledby="zoomLabel">
+<form method="dialog"><span id="zoomLabel" class="zoomName"></span>
+<button type="button" id="less" aria-label="Reducir">−</button><button type="button" id="more" aria-label="Ampliar">+</button>
+<button aria-label="Cerrar imagen" autofocus>×</button></form>
+<div id="pan"><img id="detailImg" alt=""></div></dialog><dialog id="reason" aria-labelledby="reasonTitle" aria-describedby="reasonText">
+<form method="dialog"><button aria-label="Cerrar" autofocus>×</button></form>
+<div class="overline">Solución</div>
+<h2 id="reasonTitle"></h2><div id="reasonText"></div>
+<a class="link" id="toQuestion" href="#inicio">Ver pregunta ↑</a>
+</dialog>
+<a href="#inicio" class="link">↑ Volver al inicio</a></main>
+<footer><div class="wrap flex foot">
+ <span>Banco UNI · Proyecto independiente</span>
+ <span class="footnote"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8-1M12 15v2"/></svg>Acceso libre</span>
+</div></footer>
+<script>
+const $ = selector => document.querySelector(selector);
+const root = document.documentElement;
+function read(key, fallback) {
+  try {return JSON.parse(localStorage.getItem('banco-'+key)) ?? fallback}
+  catch {return fallback}
+}
+function remember(key, value) {
+  try {localStorage.setItem('banco-'+key, value)} catch {}
+}
+function labelTheme(){
+  const label = root.dataset.theme === 'dark' ? 'Activar modo claro' : 'Activar modo oscuro';
+  $('#theme').setAttribute('aria-label', label);
+  $('#theme').title = label;
+}
+$('#theme').onclick = () => {
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  remember('tema', root.dataset.theme === 'dark' ? 'oscuro' : 'claro');
+  labelTheme();
+};
+labelTheme();
+
+if (new URLSearchParams(location.search).get('desde') === 'guardados') {
+  $('#back').href = '../../#guardados';
+  $('#back').textContent = '← Volver a guardados';
+}
+for (const select of document.querySelectorAll('.jump select')) {
+  select.onchange = () => {
+    const id = select.value;
+    if (!id) return;
+    select.selectedIndex = 0;
+    if (location.hash === '#' + id) document.getElementById(id).scrollIntoView();
+    else location.hash = id;
+  };
+}
+
+const packs = {"p0":"p0-cd517eaef.bin","r0":"r0-c6d0fc13e.bin"};
+const pending = new Map(), pictures = new Map();
+async function showImage(img){
+  if(img.src || img.dataset.busy) return;
+  img.dataset.busy = '1';
+  const position = img.dataset.pos;
+  const [id, start, length] = position.split(',');
+  try {
+    if (!pictures.has(position)) {
+      if (!pending.has(id)) pending.set(id, fetch(packs[id]).then(r=>{
+        if(!r.ok) throw new Error('No se pudo cargar el archivo');
+        return r.blob();
+      }));
+      const blob = await pending.get(id);
+      if (+start + +length > blob.size) throw new Error('Archivo incompleto');
+      if (!pictures.has(position)) pictures.set(position, URL.createObjectURL(blob.slice(+start, +start + +length, 'image/webp')));
+    }
+    img.src = pictures.get(position);
+    img.tabIndex = 0;
+    img.setAttribute('role','button');
+    img.title = 'Ampliar imagen';
+    img.setAttribute('aria-label','Ampliar imagen de ' + img.alt);
+  } catch {
+    pending.delete(id);
+    const retry = document.createElement('button');
+    retry.className = 'retry';
+    retry.textContent = 'Reintentar carga';
+    retry.onclick = () => {retry.remove(); showImage(img)};
+    img.after(retry);
+  } finally {
+    delete img.dataset.busy;
+  }
+}
+const clips = document.querySelectorAll('article img[data-pos]');
+if ('IntersectionObserver' in window){
+  const observer = new IntersectionObserver(items => {
+    for(const {target, isIntersecting} of items) if(isIntersecting){
+      observer.unobserve(target);
+      showImage(target);
+    }
+  },{rootMargin:'1500px 0px'});
+  clips.forEach(img => observer.observe(img));
+} else clips.forEach(showImage);
+window.addEventListener('beforeprint', () => clips.forEach(showImage));
+const zoom = $('#zoom'), full = $('#detailImg'), pan = $('#pan');
+let ratio = 100;
+function scale(value){
+  ratio = Math.min(400, Math.max(100, value));
+  full.style.width = ratio + '%';
+  $('#less').disabled = ratio===100;
+  $('#more').disabled = ratio===400;
+}
+$('#more').onclick = () => scale(ratio + 50);
+$('#less').onclick = () => scale(ratio - 50);
+function expand(img){
+  if (!img.src) return;
+  full.alt = img.alt;
+  full.src = img.src;
+  $('.zoomName').textContent = img.alt.split(' · ')[0];
+  zoom.showModal();
+  scale(100);
+  pan.scrollTo(0,0);
+}
+document.addEventListener('click',e => {
+  if(e.target.matches('img[data-pos]')) expand(e.target);
+  if(e.target===zoom) zoom.close();
+});
+document.addEventListener('keydown',e => {
+  if(e.target.matches('img[data-pos]') && (e.key==='Enter' || e.key===' ')){
+    e.preventDefault();
+    expand(e.target);
+  }
+});
+
+const reason = $('#reason');
+$('#claves').addEventListener('click', event => {
+  const answer = event.target.closest('button[data-n]');
+  if (!answer) return;
+  const number = answer.dataset.n;
+  $('#reasonTitle').textContent = answer.dataset.title + ' · ' + answer.textContent;
+  const formula = document.getElementById('why' + number);
+  if (formula) $('#reasonText').replaceChildren(formula.content.cloneNode(true));
+  else $('#reasonText').textContent = answer.dataset.why;
+  $('#toQuestion').href = '#p' + number;
+  reason.showModal();
+  document.querySelectorAll('#reasonText img[data-pos]').forEach(showImage);
+  reason.scrollTop = 0;
+});
+$('#toQuestion').onclick = () => reason.close();
+reason.addEventListener('click', event => {
+  if (event.target !== reason) return;
+  const r = reason.getBoundingClientRect();
+  if (event.clientX < r.left || event.clientX > r.right ||
+      event.clientY < r.top || event.clientY > r.bottom) reason.close();
+});
+</script>
+</body>
+</html>

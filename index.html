@@ -252,7 +252,8 @@ footer{color:var(--sub);font-size:13px}
 const examenes = [
   {id:'2007', anio:2007, titulo:'IEN 2007', total:100, url:'ien/2007/'},
   {id:'2008', anio:2008, titulo:'IEN 2008', total:80, url:'ien/2008/'},
-  {id:'2009', anio:2009, titulo:'IEN 2009', total:75, url:'ien/2009/'}
+  {id:'2009', anio:2009, titulo:'IEN 2009', total:75, url:'ien/2009/'},
+  {id:'2010', anio:2010, titulo:'IEN 2010', total:65, url:'ien/2010/'}
 ];
 const $ = selector => document.querySelector(selector);
 const root = document.documentElement;
@@ -287,7 +288,7 @@ function card(exam){
   const row = element('div', null, 'exam flex');
   const link = element('a', exam.titulo);
   link.href = exam.url + (savedOnly ? '?desde=guardados' : '');
-  link.append(element('small', 'Concurso Nacional Escolar · ' + exam.total + ' preguntas'));
+  link.append(element('small', (exam.anio < 2017 ? 'Concurso Nacional Escolar · ' : 'Ingreso Escolar Nacional · ') + exam.total + ' preguntas'));
   const save = element('button', null, 'square');
   save.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>';
   function label(){

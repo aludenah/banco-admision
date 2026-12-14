@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banco UNI · Exámenes de admisión IEN</title>
+<meta name="description" content="Archivo de acceso libre de exámenes de admisión de la Universidad Nacional de Ingeniería, modalidad Ingreso Escolar Nacional (IEN).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%232750dd'/%3E%3Cpath fill='white' d='M5 8q7 0 12 4v17q-5-4-12-4zm26 0q-7 0-12 4v17q5-4 12-4z'/%3E%3C/svg%3E">
+<script>try { if(localStorage.getItem('banco-tema')==='oscuro') document.documentElement.dataset.theme='dark' } catch {}</script>
+<style>
+*{box-sizing:border-box}
+:root{
+ --blue:#2458dc;--ink:#121f3d;--sub:#64718a;--line:#dee4ed;--paper:#fff;--hover:#f5f8fd;
+ --wash:#edf3ff;--sky:#e2edff;--outline:#4876cc;--light:#fafcff;--shade:#c8dcff;
+ --glass:#9dbef9;--shadow:#769fe7;--ghost:#e7efff;--focus:#5688f4;--brand:#2458dc;
+ font:16px/1.5 Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper)
+}
+:root[data-theme=dark]{
+ color-scheme:dark;--paper:#101727;--ink:#eff4ff;--sub:#adbbd4;--line:#303d55;--blue:#8cb1ff;
+ --wash:#1b2a45;--sky:#20355b;--outline:#87a9ee;--light:#233e6b;--shade:#284b80;
+ --glass:#3c609c;--shadow:#577ab2;--ghost:#203356;--hover:#1a2943;--brand:#7ba6ff
+}
+body,h1,h2,p{margin:0}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+a,button,select,input{font:inherit;color:inherit}
+button,a,select{cursor:pointer;-webkit-tap-highlight-color:transparent}
+button{background:none;border:0;padding:0}
+button,a{touch-action:manipulation}
+a{text-decoration:none}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+[hidden]{display:none!important}
+svg{display:block;flex-shrink:0}
+.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(1136px,90%);margin-inline:auto}
+.flex,.brand,.tab,.square,.tools,.search,.sort,.views,.link,.footnote{display:flex;align-items:center}
+header{border-bottom:1px solid var(--line)}
+.bar{height:76px;justify-content:space-between;position:relative}
+.brand{font-size:24px;letter-spacing:-1.05px;font-weight:750;gap:10px;line-height:1}
+.brand b{color:var(--blue);font-weight:inherit}
+.mark{color:var(--brand);width:39px;height:39px}
+nav{position:absolute;inset:0 auto 0 50%;transform:translateX(-50%);gap:32px}
+.tab{position:relative;height:100%;color:var(--sub);gap:9px;font-size:15px;font-weight:550;padding:0 5px}
+.tab[aria-current],.tab:hover,.link,.square:hover{color:var(--blue)}
+.tab[aria-current]:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:3px;border-radius:3px 3px 0 0;background:currentColor}
+.square{height:40px;width:40px;border-radius:9px;justify-content:center;color:var(--sub)}
+.square:hover{background:var(--hover)}
+#theme{color:var(--ink);border:1px solid var(--line);border-radius:50%}
+#theme .icon{width:19px}
+[data-theme=dark] .moon,:root:not([data-theme=dark]) .sun{display:none}
+main{flex:1;display:flex;flex-direction:column}
+.hero{margin:36px 0 32px;min-height:230px;position:relative;isolation:isolate;overflow:hidden;border-radius:21px;background:linear-gradient(108deg,var(--wash) 30%,var(--sky));display:flex;align-items:center;padding:40px 4%}
+.hero-copy{z-index:1}
+.overline{display:flex;align-items:center;gap:10px;letter-spacing:1.55px;color:var(--blue);font-size:11.5px;font-weight:700;text-transform:uppercase}
+.overline:before{content:"";width:24px;height:2px;background:currentColor}
+h1{font-size:clamp(30px,3.72vw,49px);letter-spacing:-.052em;line-height:1.14;margin:14px 0 11px;font-weight:730}
+.hero p{font-size:clamp(16px,1.55vw,20px);letter-spacing:-.025em;color:var(--sub)}
+.hero strong{color:var(--blue);font-weight:650}
+.campus{width:49%;position:absolute;bottom:-1px;right:0;z-index:-1;color:var(--outline)}
+.tools{gap:14px}
+.search,.sort,.views{height:48px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.search{width:min(42%,418px);gap:11px;padding:0 10px 0 16px;color:var(--sub);margin-right:auto}
+.search:focus-within,.sort:focus-within{border-color:var(--focus);box-shadow:0 0 0 3px var(--ghost)}
+.search input{min-width:0;flex:1;height:100%;padding:0;background:transparent;border:none;outline:none;color:var(--ink);font-size:15px}
+input::placeholder{color:var(--sub);opacity:1}
+input::-webkit-search-cancel-button{display:none}
+#clear{width:29px;height:29px}
+.sort{position:relative;font-weight:500;font-size:14px;color:var(--ink)}
+.sort select{border:0;background:transparent;appearance:none;height:100%;padding:0 38px 0 43px;outline:none}
+.sort .icon{position:absolute;left:15px;pointer-events:none;width:19px}
+.sort .down{left:auto;right:13px;width:16px}
+.views{padding:4px;gap:2px}
+.views .square{height:38px;width:40px;border-radius:8px}
+.views .square[aria-pressed=true]{background:var(--ghost);color:var(--blue)}
+#catalog{display:flex;flex-direction:column;flex:1}
+.empty{flex:1;text-align:center;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:58px 10px 84px}
+.art{width:144px;height:112px;color:var(--outline);margin-bottom:16px}
+.empty h2{font-size:21px;letter-spacing:-.035em;font-weight:650}
+.empty p{font-size:15px;color:var(--sub);margin-top:7px;text-wrap:balance}
+.link{color:var(--blue);gap:6px;font-weight:550;font-size:14px;margin-top:15px}
+.link:hover{text-decoration:underline}
+footer{color:var(--sub);font-size:13px}
+.foot{border-top:1px solid var(--line);min-height:78px;justify-content:space-between;gap:15px}
+.footnote{gap:8px}
+.footnote .icon{width:16px;height:16px}
+#results{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:18px;margin:32px 0}
+#results.list{grid-template-columns:1fr;gap:10px}
+.exam{border:1px solid var(--line);border-radius:15px;padding:16px;justify-content:space-between;gap:12px}
+.exam a{flex:1;font-size:18px;font-weight:650;letter-spacing:-.02em}
+.exam a:hover{color:var(--blue)}
+.exam small{display:block;font-size:14px;font-weight:400;color:var(--sub)}
+.exam button[aria-pressed=true]{color:var(--blue)}
+.exam button[aria-pressed=true] svg{fill:currentColor}
+#reader{width:min(100%,790px);margin:40px auto 64px}
+#reader h1{font-size:34px;margin-bottom:30px}
+#reader article{padding:24px 0;border-top:1px solid var(--line);line-height:1.75}
+#reader h2{font-size:17px;color:var(--blue);margin-bottom:10px}
+#reader p{white-space:pre-wrap}
+#reader li{margin:6px 0}
+@media(max-width:980px){
+ .hero{min-height:200px;margin:28px 0}.overline{font-size:10px;letter-spacing:1px}.campus{width:47%}
+}
+@media(max-width:760px){
+ .bar{height:auto;flex-wrap:wrap;padding-top:16px}.brand{font-size:21px}.mark{width:34px}
+ nav{order:3;position:static;transform:none;flex-basis:100%;height:52px;margin-top:7px;justify-content:space-evenly;gap:0}
+ .tab{font-size:14px;justify-content:center;flex:1}
+ #theme{width:36px;height:36px}
+ .hero{min-height:0;padding:26px 0 0;flex-direction:column;text-align:center;gap:6px;border-radius:16px;margin:22px 0}
+ .overline{justify-content:center;font-size:clamp(8px,2.24vw,11px);letter-spacing:1px}.overline:before{display:none}
+ .hero h1{font-size:clamp(22px,6.95vw,36px);margin:9px 0 6px}
+ .hero p{font-size:clamp(14px,3.6vw,17px)}
+ .campus{width:min(103%,430px);position:relative;margin-bottom:-1px;margin-top:-4px}
+ .tools{flex-wrap:wrap;gap:12px}
+ .search{width:100%}.search input{font-size:16px}
+ .sort,.views{height:43px;border-radius:10px}.views .square{height:33px}.sort{margin-right:auto;font-size:13px}
+ .empty{padding:40px 0 55px}.empty h2{font-size:19px}.empty p{font-size:14px;max-width:330px}
+ .art{width:121px;height:94px;margin-bottom:12px}
+ .foot{font-size:12px;min-height:64px}
+}
+@media(max-width:355px){.tools{gap:8px}.views .square{width:32px}.sort select{padding-left:32px;padding-right:30px}.sort .icon{left:7px}.sort .down{left:auto;right:8px}.foot{font-size:11px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="docs" viewBox="0 0 24 24"><path d="M14 2.8H6a2 2 0 0 0-2 2V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h6M8 9h2"/></symbol>
+ <symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.8L5 21z"/></symbol>
+ <symbol id="magnify" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+</svg>
+<header>
+ <div class="bar flex wrap">
+  <a class="brand" href="#examenes" aria-label="Banco UNI, inicio">
+   <svg class="mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M5 5q8 0 14 5v22Q13 27 5 27zM35 5q-8 0-14 5v22q6-5 14-5z"/><path d="M1 10h2v20q10 0 16 5v2Q11 33 1 33zM39 10h-2v20q-10 0-16 5v2q8-4 18-4z"/><path d="M25 4v13l3-2 3 1V3z" fill="var(--paper)"/></svg>
+   <span>Banco <b>UNI</b></span>
+  </a>
+  <nav class="flex" aria-label="Secciones">
+   <a class="tab" href="#examenes" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#docs"/></svg>Exámenes</a>
+   <a class="tab" href="#guardados"><svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>Guardados</a>
+  </nav>
+  <button class="square" id="theme" aria-label="Activar modo oscuro">
+   <svg viewBox="0 0 24 24" class="icon moon" aria-hidden="true"><path d="M20.8 14a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg>
+   <svg viewBox="0 0 24 24" class="icon sun" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+  </button>
+ </div>
+</header>
+<main class="wrap">
+ <section id="catalog" aria-labelledby="title">
+  <div class="hero">
+   <div class="hero-copy">
+    <div class="overline">Universidad Nacional de Ingeniería</div>
+    <h1 id="title">Exámenes de admisión</h1>
+    <p>Ingreso Escolar Nacional <strong>(IEN)</strong></p>
+   </div>
+   <!-- Pabellón central, ilustración vectorial -->
+   <svg class="campus" aria-hidden="true" viewBox="0 0 560 230" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+    <defs>
+     <pattern id="mesh" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke-width=".65"/></pattern>
+     <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".35" stop-color="white"/></linearGradient>
+     <mask id="fader"><path fill="url(#fade)" stroke="none" d="M0 0h560v230H0z"/></mask>
+     <g id="bay">
+      <path fill="var(--glass)" d="M0 0h17v97H0z"/><path fill="var(--shadow)" d="M0 0h17v4H3v93H0z" stroke="none"/>
+      <path d="M8.5 0v97M0 8h17M0 19h17M0 42h17M0 53h17M0 78h17M0 87h17" stroke-width=".8"/>
+      <path d="M0 28h17v8H0zM0 64h17v7H0z" fill="var(--shade)"/>
+     </g>
+     <g id="wing">
+      <path fill="var(--shade)" d="M0 0h147v118H0z"/>
+      <path fill="var(--light)" d="M-3 -4h150v6H-3zM0 5h147v5H0zM0 109h147v9H0z"/>
+      <use href="#bay" x="7" y="11"/><use href="#bay" x="35" y="11"/><use href="#bay" x="63" y="11"/><use href="#bay" x="91" y="11"/><use href="#bay" x="119" y="11"/>
+      <path d="M29 11v97M57 11v97M85 11v97M113 11v97" stroke="var(--light)" stroke-width="6"/>
+     </g>
+     <g id="pillar">
+      <path fill="var(--shade)" d="M0 0h18v118H0z"/><path fill="var(--light)" d="M0 0h13v118H0z"/>
+      <path d="M-1 0h20v5H-1zM-1 112h20v6H-1z" fill="var(--light)"/>
+     </g>
+     <g id="door">
+      <path fill="var(--shadow)" d="M0 0h26v101H0z"/>
+      <path d="M0 11h26M0 20h26M0 45h26M0 55h26M0 78h26M8 0v70m10-70v70m-5 0v31"/>
+      <path d="M0 29h26v7H0zM0 65h26v6H0z" fill="var(--shade)"/>
+     </g>
+     <g id="palm" stroke-width="1.35">
+      <path d="M0 0Q6 45-5 100h8Q10 48 0 0" fill="var(--glass)"/>
+      <g fill="var(--shadow)">
+       <path d="M0 0Q-25-31-46-5q11-6 21-3l-2-3 9 4-1-3zM1 1Q-29-8-38 26l13-15-1 5 8-11v4zM1 0Q-23 8-14 36l5-18 1 5 2-11 2 3zM0 0Q-20-20-9-32l5 14 1-6zM0 0Q9-33 34-23l-16 6 6 1-12 3 4 1zM0 0Q31-19 45 8L28-1l4 5L21-2l2 4zM0 0Q26-2 29 32L18 15v6l-6-12-1 5z"/>
+      </g>
+     </g>
+     <g id="bush"><path d="M0 24Q-2 11 10 11Q13 1 25 6Q36-6 44 9Q57 6 58 17Q66 16 66 24Z" fill="var(--shade)"/><path d="M10 19q3-6 8-5m13-5q4-3 7 1m3 8q5-4 8 0"/></g>
+    </defs>
+    <g mask="url(#fader)">
+     <path d="M0 0h560v230H0z" stroke="none" opacity=".16" fill="url(#mesh)"/>
+     <circle cx="310" cy="200" r="179" stroke-dasharray="4 5" opacity=".5"/>
+     <circle cx="310" cy="200" r="169" opacity=".33"/>
+     <path d="M18 187l54-34 27-12 31-24 19-4 32-21 14 5 26-12 70 50 106-23 38-25 17 3 36-20 24 8 50-24v177H18z" fill="var(--shade)" opacity=".5" stroke-width=".8"/>
+     <path d="m135 142 22-11 24-39m-5 31 19-26m262 18 31-45-17 42m12-6 29-28m-5 16 52-28M33 96h121m316-55h90M90 59v161M526 48v179M55 174h505" opacity=".42"/>
+     <path d="M69 96h9m-4.5-4.5v9M155 46h10m-5-5v10M521 41h10m-5-5v10M42 155h8m-4-4v8M410 24h8m-4-4v8" opacity=".75"/>
+     <g stroke-width="1.4"><path d="M112 67q5-1 8 4 3-6 10-7m-34 15q4 0 6 3 2-4 6-4m73-20q5 0 7 3 3-5 8-5m264 6q5-1 9 4 3-5 8-6"/></g>
+    </g>
+    <path d="M310 15v49" stroke-width="1.6"/>
+    <path d="M311 17c12-8 22 7 36 0v18c-14 7-24-8-36 0z" fill="#ed5866" stroke="none"/>
+    <path d="M322 15.5q6 1 13 3v18q-6-1-13-3z" fill="white" stroke="none"/>
+    <use href="#wing" x="85" y="102"/><use href="#wing" transform="translate(535 102) scale(-1 1)"/>
+    <path d="M214 67h192v153H214z" fill="var(--shade)"/>
+    <path d="M220 82h180v130H220z" fill="var(--glass)"/>
+    <use href="#door" x="231" y="107"/><use href="#door" x="275" y="107"/><use href="#door" x="319" y="107"/><use href="#door" x="363" y="107"/>
+    <use href="#pillar" x="213" y="89"/><use href="#pillar" x="257" y="89"/><use href="#pillar" x="301" y="89"/><use href="#pillar" x="345" y="89"/><use href="#pillar" x="389" y="89"/>
+    <path fill="var(--light)" d="M208 62h204v28H208zM204 58h212v6H204zM206 85h208v5H206zM211 207h198v5H211zM206 212h208v5H206zM200 217h220v5H200zM195 222h230v5H195z"/>
+    <text x="310" y="77.8" text-anchor="middle" font-family="Arial,sans-serif" font-size="7.7" letter-spacing=".7" font-weight="bold" fill="currentColor" stroke="none">UNIVERSIDAD NACIONAL DE INGENIERÍA</text>
+    <use href="#palm" transform="translate(104 129) scale(.94)"/><use href="#palm" transform="translate(510 121) scale(-1 1)"/>
+    <path fill="var(--shade)" d="M36 222h157v8H36m392-8h132v8H428"/>
+    <use href="#bush" x="64" y="197"/><use href="#bush" transform="translate(140 204) scale(.72)"/><use href="#bush" x="445" y="197"/><use href="#bush" transform="translate(504 192) scale(1.2)"/>
+    <path d="M22 222h176m225 0h137M57 227h503"/>
+   </svg>
+  </div>
+  <div class="tools" role="group" aria-label="Controles del archivo">
+   <div class="search">
+    <svg class="icon" aria-hidden="true"><use href="#magnify"/></svg>
+    <input id="query" aria-label="Buscar por año" type="search" inputmode="numeric" placeholder="Buscar por año" autocomplete="off" maxlength="4">
+    <button id="clear" class="square" aria-label="Limpiar búsqueda" hidden><svg viewBox="0 0 24 24" class="icon"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+   </div>
+   <div class="sort">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h12M3 11h8M3 16h4M17 10v10m-4-4 4 4 4-4"/></svg>
+    <select id="order" aria-label="Ordenar exámenes"><option value="desc">Más recientes</option><option value="asc">Más antiguos</option></select>
+    <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+   </div>
+   <div class="views" role="group" aria-label="Vista">
+    <button class="square" id="grid" title="Cuadrícula" aria-label="Vista de cuadrícula" aria-pressed="true"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></svg></button>
+    <button class="square" id="list" title="Lista" aria-label="Vista de lista" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></svg></button>
+   </div>
+  </div>
+  <div id="results" hidden></div>
+  <div class="empty" aria-live="polite">
+   <svg class="art" viewBox="0 0 144 112" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true">
+    <ellipse cx="72" cy="96" rx="60" ry="6" fill="var(--ghost)" stroke="none"/>
+    <path d="M15 43h10m-5-5v10m86-31h8m-4-4v8m14 20h9m-4.5-4.5v9M9 78h5m-2.5-2.5v5" stroke="var(--shadow)"/>
+    <circle cx="36" cy="23" r="2" stroke="var(--shadow)"/><circle cx="126" cy="82" r="2" stroke="var(--shadow)"/>
+    <g id="folder">
+     <path fill="var(--glass)" d="M28 85 24 41q0-5 5-5h27l9 9h42q6 0 6 6l-3 37q-1 6-7 6H36q-7 0-8-9z"/>
+     <rect x="38" y="26" width="53" height="53" rx="4" fill="var(--shade)" transform="rotate(-12 38 26)"/>
+     <g transform="rotate(8 80 45)">
+      <path d="M56 18h34l13 13v43H52V22q0-4 4-4Z" fill="var(--light)"/><path d="M90 18v13h13" fill="var(--shade)"/>
+      <path d="M63 34h14M63 42h28M63 50h22" stroke="var(--shadow)" stroke-width="2.5"/>
+     </g>
+     <path fill="var(--shade)" d="M30 91 39 58q1-4 6-4h69q6 0 5 6l-9 30q-1 4-7 4H37q-5 0-7-3Z"/>
+     <path d="m43 60 68 0" stroke="var(--light)" stroke-width="2"/>
+    </g>
+    <use id="emptyIcon" href="#bookmark" x="39" y="22" width="66" height="66" fill="var(--shade)" stroke-width=".8" visibility="hidden"/>
+   </svg>
+   <h2 id="status">Aún no hay exámenes</h2>
+   <p id="detail">Los exámenes IEN aparecerán aquí cuando se publiquen.</p>
+   <button class="link" id="reset" hidden>Limpiar búsqueda</button>
+  </div>
+ </section>
+ <section id="reader" hidden aria-labelledby="examTitle">
+  <a class="link" id="back" href="#examenes">← Volver a exámenes</a>
+  <h1 id="examTitle" tabindex="-1"></h1>
+  <div id="questions"></div>
+ </section>
+</main>
+<footer><div class="wrap flex foot">
+ <span>Banco UNI · Proyecto independiente</span>
+ <span class="footnote"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8-1M12 15v2"/></svg>Acceso libre</span>
+</div></footer>
+<script>
+'use strict';
+// Cada examen tendrá id, anio, titulo y preguntas [{numero, enunciado, alternativas}].
+const examenes = [];
+const $ = selector => document.querySelector(selector);
+const root = document.documentElement;
+function read(key, fallback) {
+  try {return JSON.parse(localStorage.getItem('banco-'+key)) ?? fallback}
+  catch {return fallback}
+}
+function remember(key, value) {
+  try {localStorage.setItem('banco-'+key, value)} catch {}
+}
+function labelTheme(){
+  const label = root.dataset.theme === 'dark' ? 'Activar modo claro' : 'Activar modo oscuro';
+  $('#theme').setAttribute('aria-label', label);
+  $('#theme').title = label;
+}
+$('#theme').onclick = () => {
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  remember('tema', root.dataset.theme === 'dark' ? 'oscuro' : 'claro');
+  labelTheme();
+};
+labelTheme();
+const saved = new Set(read('guardados', []));
+const query = $('#query');
+let savedOnly = false;
+function element(tag, label, className){
+  const node = document.createElement(tag);
+  if(label != null) node.textContent = label;
+  if(className) node.className = className;
+  return node;
+}
+function card(exam){
+  const row = element('div', null, 'exam flex');
+  const link = element('a', exam.titulo);
+  link.href = (savedOnly ? '#guardados/' : '#examenes/') + encodeURIComponent(exam.id);
+  link.append(element('small', exam.anio + ' · ' + exam.preguntas.length + ' preguntas'));
+  const save = element('button', null, 'square');
+  save.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>';
+  function label(){
+    const active = saved.has(exam.id);
+    save.setAttribute('aria-pressed', active);
+    save.title = (active ? 'Quitar de guardados' : 'Guardar examen') + ' · ' + exam.titulo;
+    save.setAttribute('aria-label', save.title);
+  }
+  label();
+  save.onclick = () => {
+    if(saved.has(exam.id)) saved.delete(exam.id);
+    else saved.add(exam.id);
+    remember('guardados', JSON.stringify([...saved]));
+    if(savedOnly) render(); else label();
+  };
+  row.append(link, save);
+  return row;
+}
+function render(){
+  const term = query.value.trim();
+  const direction = $('#order').value === 'asc' ? 1 : -1;
+  const matching = examenes.filter(e => (!savedOnly || saved.has(e.id)) && String(e.anio).includes(term))
+    .sort((a,b) => direction * (a.anio-b.anio));
+  $('#results').replaceChildren(...matching.map(card));
+  $('#results').hidden = !matching.length;
+  $('.empty').hidden = matching.length > 0;
+  $('#clear').hidden = !query.value;
+  $('#reset').hidden = !term && !savedOnly;
+  $('#reset').textContent = term ? 'Limpiar búsqueda' : 'Ver exámenes';
+  $('#folder').setAttribute('visibility', term || savedOnly ? 'hidden' : 'visible');
+  $('#emptyIcon').setAttribute('visibility', term || savedOnly ? 'visible' : 'hidden');
+  $('#emptyIcon').setAttribute('href', term ? '#magnify' : '#bookmark');
+  $('#status').textContent = term ? 'Sin resultados' : savedOnly ? 'Aún no tienes exámenes guardados' : 'Aún no hay exámenes';
+  $('#detail').textContent = term ? 'Prueba con otro año o limpia la búsqueda.' : savedOnly ?
+    'Usa el marcador de un examen para guardarlo en este navegador.' :
+    'Los exámenes IEN aparecerán aquí cuando se publiquen.';
+}
+function route(){
+  const [section, id] = location.hash.slice(1).split('/');
+  const exam = examenes.find(e => encodeURIComponent(e.id) === id);
+  const nextSaved = section === 'guardados';
+  if(nextSaved !== savedOnly) query.value = '';
+  savedOnly = nextSaved;
+  document.querySelectorAll('.tab').forEach(tab => {
+    if(tab.hash === (savedOnly ? '#guardados' : '#examenes')) tab.setAttribute('aria-current','page');
+    else tab.removeAttribute('aria-current');
+  });
+  $('#catalog').hidden = Boolean(exam);
+  $('#reader').hidden = !exam;
+  $('#title').textContent = savedOnly ? 'Exámenes guardados' : 'Exámenes de admisión';
+  document.title = 'Banco UNI · ' + (exam ? exam.titulo : $('#title').textContent + ' IEN');
+  if(!exam) {render();return}
+  $('#back').href = savedOnly ? '#guardados' : '#examenes';
+  $('#back').textContent = savedOnly ? '← Volver a guardados' : '← Volver a exámenes';
+  $('#examTitle').textContent = exam.titulo;
+  $('#questions').replaceChildren(...exam.preguntas.map((question,i) => {
+    const item = element('article');
+    item.append(element('h2','Pregunta ' + (question.numero ?? i+1)), element('p',question.enunciado));
+    if(question.alternativas?.length){
+      const choices = element('ol');
+      choices.type = 'A';
+      choices.append(...question.alternativas.map(text => element('li',text)));
+      item.append(choices);
+    }
+    return item;
+  }));
+  window.scrollTo(0,0);
+  $('#examTitle').focus({preventScroll:true});
+}
+function setLayout(list){
+  $('#results').classList.toggle('list',list);
+  $('#grid').setAttribute('aria-pressed',!list);
+  $('#list').setAttribute('aria-pressed',list);
+}
+for(const layout of ['grid','list']){
+  $('#'+layout).onclick = () => {
+    setLayout(layout === 'list');
+    remember('lista', JSON.stringify(layout === 'list'));
+  };
+}
+setLayout(read('lista',false));
+query.oninput = render;
+$('#order').onchange = render;
+$('#clear').onclick = () => {query.value = ''; render(); query.focus()};
+$('#reset').onclick = () => {
+  if(query.value) $('#clear').click();
+  else location.hash = 'examenes';
+};
+window.addEventListener('hashchange',route);
+route();
+</script>
+</body>
+</html>

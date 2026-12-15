@@ -20,9 +20,19 @@ $('#theme').onclick = () => {
   labelTheme();
 };
 labelTheme();
-if (new URLSearchParams(location.search).get('desde')==='guardados') {
-  $('#return').href='../../#guardados';
-  $('#return').textContent='← Volver a guardados';
+
+const chosen=new URLSearchParams(location.search).get('area')||'';
+const cohort=document.body.dataset.period;
+const allowed=(document.body.dataset.codes||'').split(',');
+const activeArea=allowed.includes(chosen)?chosen:'';
+if(cohort==='2016-i'&&activeArea){
+ for(const q of document.querySelectorAll('article[data-area^="Adicionales"]'))if(!q.dataset.area.split(' · ')[1].split(' y ').includes(activeArea))q.remove();
+ const intro=document.querySelector('.introduction p');
+ const n=document.querySelectorAll('article').length-100;
+ intro.textContent='Área '+activeArea+' · 100 preguntas comunes'+(n?' y '+n+' adicionales':'');
+}else if(cohort.startsWith('20')&&activeArea&&allowed.length>1){
+ const intro=document.querySelector('.introduction p');
+ intro.textContent='Área '+activeArea+' · Cuadernillo compartido · '+document.querySelectorAll('article').length+' preguntas';
 }
 const qs=[...document.querySelectorAll('article')],reads=[...document.querySelectorAll('aside')],search=$('#find'),subject=$('#course'),area=$('#area');
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
@@ -30,15 +40,23 @@ const idx=qs.map(a=>norm([a.dataset.area,a.dataset.subject,a.querySelector('.top
 const passages=reads.map(a=>({el:a,start:+a.dataset.first,end:+a.dataset.last,txt:norm(a.textContent)}));
 const storageName='marcas:'+location.pathname.replace(/index\.html$/,'');
 let marks=read(storageName,{});
+function scope(){return cohort.startsWith('19')&&area.value?qs.filter(q=>q.dataset.area===area.value):qs}
+function progress(){
+ const items=scope(),m=items.filter(q=>marks[q.id]).length;
+ $('#count').textContent=m+' / '+items.length;
+ $('#bar').style.width=(100*m/(items.length||1))+'%';
+ if(cohort.startsWith('19')){
+  document.querySelector('.introduction p').textContent=(area.value||'Aptitud Académica y Conocimientos')+' · '+items.length+' preguntas';
+  $('#resetSM').textContent=area.value?'Borrar marcas de la sección':'Borrar marcas';
+ }
+}
 function counter(){
- let m=0;
  for(const a of qs){
   const checked=a.querySelector('input:checked');
   a.querySelector('.actions button').disabled=!checked;
-  if(checked)m++;
+
  }
- $('#count').textContent=m+' / '+qs.length;
- $('#bar').style.width=(100*m/qs.length)+'%';
+ progress();
  remember(storageName,JSON.stringify(marks));
 }
 function options(){
@@ -48,6 +66,7 @@ function options(){
  subject.value=names.includes(current)?current:'';
 }
 function filter(){
+ progress();
  const word=norm(search.value), isNum=/^\d+$/.test(word);
  const found=new Set;
  for(let i=0;i<qs.length;i++){
@@ -75,7 +94,7 @@ area.onchange=()=>{subject.value=search.value='';options();start()};
 subject.onchange=()=>{search.value='';start()};
 search.oninput=()=>{if(/^\d+$/.test(search.value.trim())){area.value=subject.value='';options()} start()};
 $('#all').onclick=()=>{area.value=subject.value=search.value='';options();start()};
-$('#resetSM').onclick=()=>{if(confirm('¿Borrar las marcas de este examen en este navegador?')){marks={};for(const i of document.querySelectorAll('article input'))i.checked=false;counter()}};
+$('#resetSM').onclick=()=>{if(confirm(scope().length<qs.length?'¿Borrar las marcas de esta sección?':'¿Borrar las marcas de este examen en este navegador?')){for(const a of scope()){delete marks[a.id];for(const i of a.querySelectorAll('input'))i.checked=false}counter()}};
 const viewer=$('#viewer'),canvas=$('#canvas');
 let width=100;
 function resize(v){width=Math.max(50,Math.min(500,v));canvas.firstElementChild.style.width=width+'%'}
@@ -95,4 +114,7 @@ for(const pic of document.querySelectorAll('figure svg')){
 $('#minus').onclick=()=>resize(width-30);$('#plus').onclick=()=>resize(width+50);$('#fit').onclick=fit;
 $('#closeViewer').onclick=()=>viewer.close();viewer.onclose=()=>canvas.replaceChildren();
 viewer.onclick=e=>{if(e.target===viewer)viewer.close()};
-counter();filter();
+if(cohort.startsWith('19')&&activeArea&&(!/^#p\d+$/.test(location.hash)||document.querySelector(location.hash)?.dataset.area.startsWith(activeArea==='AP'?'Aptitud':'Área '+activeArea+' ·'))){
+ area.value=Array.from(area.options).find(o=>o.value.startsWith(activeArea==='AP'?'Aptitud':'Área '+activeArea+' ·'))?.value||'';
+}
+options();counter();filter();

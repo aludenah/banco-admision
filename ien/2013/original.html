@@ -167,11 +167,11 @@ li:before{flex:none}
 li img{max-width:100%;margin:0}
 .medium{grid-template-columns:repeat(auto-fit,minmax(min(100%,192px),1fr))}
 </style>
+<link rel="stylesheet" href="../../banco-v2.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <symbol id="docs" viewBox="0 0 24 24"><path d="M14 2.8H6a2 2 0 0 0-2 2V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h6M8 9h2"/></symbol>
- <symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.8L5 21z"/></symbol>
  <symbol id="magnify" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
 </svg>
 <header>
@@ -182,7 +182,6 @@ li img{max-width:100%;margin:0}
   </a>
   <nav class="flex" aria-label="Secciones">
    <a class="tab" href="../../#examenes" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#docs"/></svg>Exámenes</a>
-   <a class="tab" href="../../#guardados"><svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>Guardados</a>
   </nav>
   <button class="square" id="theme" aria-label="Activar modo oscuro">
    <svg viewBox="0 0 24 24" class="icon moon" aria-hidden="true"><path d="M20.8 14a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg>
@@ -384,10 +383,7 @@ $('#theme').onclick = () => {
 };
 labelTheme();
 
-if (new URLSearchParams(location.search).get('desde') === 'guardados') {
-  $('#back').href = '../../#guardados';
-  $('#back').textContent = '← Volver a guardados';
-}
+
 for (const select of document.querySelectorAll('.jump select')) {
   select.onchange = () => {
     const id = select.value;

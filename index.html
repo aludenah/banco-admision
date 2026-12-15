@@ -144,8 +144,8 @@ footer{color:var(--sub);font-size:13px}
 [data-theme=dark] #catalog[data-university="sm"],[data-theme=dark] .school.sm,[data-theme=dark] body[data-institution="sm"]{
  --blue:#ffa49e;--wash:#382230;--sky:#532933;--outline:#f49e9b;--light:#43293a;--shade:#753748;--glass:#b55d64;--shadow:#d88480;--hover:#362531;--ghost:#532b38;--focus:#ffaaa6
 }
-#catalog[data-university="home"] .hero,#catalog[data-university="saved"] .hero{min-height:0;background:none;margin:clamp(38px,7vh,80px) 0 32px;padding:0}
-#catalog[data-university="home"] .overline,#catalog[data-university="home"] .campus,#catalog[data-university="saved"] .campus{display:none}
+#catalog[data-university="home"] .hero{min-height:0;background:none;margin:clamp(38px,7vh,80px) 0 32px;padding:0}
+#catalog[data-university="home"] .overline,#catalog[data-university="home"] .campus{display:none}
 #catalog[data-university="home"] .hero-copy{margin:auto;text-align:center}
 #catalog[data-university="home"] h1{margin-top:0;font-size:clamp(29px,3.6vw,46px)}
 #catalog[data-university="home"] .hero p{font-size:clamp(16px,1.55vw,19px)}
@@ -175,7 +175,7 @@ footer{color:var(--sub);font-size:13px}
 @media(max-width:760px){
  .brand{font-size:20px}
  #universities{gap:15px;margin-bottom:29px;max-width:460px}
- #catalog[data-university="home"] .hero,#catalog[data-university="saved"] .hero{margin:28px 0 23px}
+ #catalog[data-university="home"] .hero{margin:28px 0 23px}
  #catalog[data-university="home"] h1{font-size:clamp(24px,6.4vw,31px)}
  .school{border-radius:17px}
  .school-sky{padding:6px 0 0}.school-sky svg{max-height:119px;width:min(100%,312px)}
@@ -195,11 +195,11 @@ footer{color:var(--sub);font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){.school{transition:none}.school:hover,.school:focus-visible{transform:none}}
 </style>
+<link rel="stylesheet" href="banco-v2.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <symbol id="docs" viewBox="0 0 24 24"><path d="M14 2.8H6a2 2 0 0 0-2 2V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h6M8 9h2"/></symbol>
- <symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.8L5 21z"/></symbol>
  <symbol id="magnify" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
 <symbol id="pabellon" viewBox="0 0 560 230" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
     <defs>
@@ -307,7 +307,6 @@ footer{color:var(--sub);font-size:13px}
   </a>
   <nav class="flex" aria-label="Secciones">
    <a class="tab" href="#examenes" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#docs"/></svg>Exámenes</a>
-   <a class="tab" href="#guardados"><svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>Guardados</a>
   </nav>
   <button class="square" id="theme" aria-label="Activar modo oscuro">
    <svg viewBox="0 0 24 24" class="icon moon" aria-hidden="true"><path d="M20.8 14a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg>
@@ -392,7 +391,7 @@ footer{color:var(--sub);font-size:13px}
      <path fill="var(--shade)" d="M30 91 39 58q1-4 6-4h69q6 0 5 6l-9 30q-1 4-7 4H37q-5 0-7-3Z"/>
      <path d="m43 60 68 0" stroke="var(--light)" stroke-width="2"/>
     </g>
-    <use id="emptyIcon" href="#bookmark" x="39" y="22" width="66" height="66" fill="var(--shade)" stroke-width=".8" visibility="hidden"/>
+    <use id="emptyIcon" href="#magnify" x="39" y="22" width="66" height="66" fill="var(--shade)" stroke-width=".8" visibility="hidden"/>
    </svg>
    <h2 id="status">Aún no hay exámenes</h2>
    <p id="detail">Los exámenes de esta modalidad aparecerán aquí.</p>
@@ -429,340 +428,766 @@ const escolares = [
   {id:'2026', anio:2026, titulo:'IEN 2026', total:60, url:'ien/2026/'},
   {id:'2027', anio:2027, titulo:'IEN 2027', total:60, url:'ien/2027/'}
 ];
+const convocatorias={
+ "2027-i": {
+  "areas": [
+   {
+    "code": "A",
+    "titulo": "Área A",
+    "desc": "Ciencias de la Salud",
+    "caption": "90 preguntas",
+    "url": "san-marcos/2027-i-a/?area=A"
+   },
+   {
+    "code": "B",
+    "titulo": "Área B",
+    "desc": "Ciencias Básicas",
+    "caption": "90 preguntas · Compartido con C",
+    "url": "san-marcos/2027-i-bc/?area=B"
+   },
+   {
+    "code": "C",
+    "titulo": "Área C",
+    "desc": "Ingenierías",
+    "caption": "90 preguntas · Compartido con B",
+    "url": "san-marcos/2027-i-bc/?area=C"
+   },
+   {
+    "code": "D",
+    "titulo": "Área D",
+    "desc": "Ciencias Económicas y de la Gestión",
+    "caption": "90 preguntas · Compartido con E",
+    "url": "san-marcos/2027-i-de/?area=D"
+   },
+   {
+    "code": "E",
+    "titulo": "Área E",
+    "desc": "Humanidades y Ciencias Jurídicas y Sociales",
+    "caption": "90 preguntas · Compartido con D",
+    "url": "san-marcos/2027-i-de/?area=E"
+   },
+   {
+    "code": "M",
+    "titulo": "Medicina Humana",
+    "desc": "Cuadernillo de Medicina",
+    "caption": "90 preguntas · Del 11 al 100",
+    "url": "san-marcos/2027-i-medicina/"
+   }
+  ],
+  "anio": 2027
+ },
+ "2026-ii": {
+  "areas": [
+   {
+    "code": "A",
+    "titulo": "Área A",
+    "desc": "Ciencias de la Salud",
+    "caption": "90 preguntas",
+    "url": "san-marcos/2026-ii-a/?area=A"
+   },
+   {
+    "code": "B",
+    "titulo": "Área B",
+    "desc": "Ciencias Básicas",
+    "caption": "90 preguntas",
+    "url": "san-marcos/2026-ii-b/?area=B"
+   },
+   {
+    "code": "C",
+    "titulo": "Área C",
+    "desc": "Ingenierías",
+    "caption": "90 preguntas",
+    "url": "san-marcos/2026-ii-c/?area=C"
+   },
+   {
+    "code": "D",
+    "titulo": "Área D",
+    "desc": "Ciencias Económicas y de la Gestión",
+    "caption": "90 preguntas",
+    "url": "san-marcos/2026-ii-d/?area=D"
+   },
+   {
+    "code": "E",
+    "titulo": "Área E",
+    "desc": "Humanidades y Ciencias Jurídicas y Sociales",
+    "caption": "90 preguntas · 2 versiones",
+    "url": "san-marcos/2026-ii-e/?area=E"
+   },
+   {
+    "code": "M",
+    "titulo": "Medicina Humana",
+    "desc": "Cuadernillo de Medicina",
+    "caption": "90 preguntas · Del 11 al 100",
+    "url": "san-marcos/2026-ii-medicina/"
+   }
+  ],
+  "anio": 2026
+ },
+ "2026-i": {
+  "areas": [
+   {
+    "code": "A",
+    "titulo": "Área A",
+    "desc": "Ciencias de la Salud",
+    "caption": "90 preguntas",
+    "url": "san-marcos/2026-i-a/?area=A"
+   },
+   {
+    "code": "B",
+    "titulo": "Área B",
+    "desc": "Ciencias Básicas",
+    "caption": "90 preguntas",
+    "url": "san-marcos/2026-i-b/?area=B"
+   },
+   {
+    "code": "C",
+    "titulo": "Área C",
+    "desc": "Ingenierías",
+    "caption": "90 preguntas",
+    "url": "san-marcos/2026-i-c/?area=C"
+   },
+   {
+    "code": "D",
+    "titulo": "Área D",
+    "desc": "Ciencias Económicas y de la Gestión",
+    "caption": "90 preguntas · Compartido con E",
+    "url": "san-marcos/2026-i-de/?area=D"
+   },
+   {
+    "code": "E",
+    "titulo": "Área E",
+    "desc": "Humanidades y Ciencias Jurídicas y Sociales",
+    "caption": "90 preguntas · Compartido con D",
+    "url": "san-marcos/2026-i-de/?area=E"
+   },
+   {
+    "code": "M",
+    "titulo": "Medicina Humana",
+    "desc": "Cuadernillo de Medicina",
+    "caption": "90 preguntas · Del 11 al 100",
+    "url": "san-marcos/2026-i-medicina/"
+   }
+  ],
+  "anio": 2026
+ },
+ "2025-ii": {
+  "areas": [
+   {
+    "code": "A",
+    "titulo": "Área A",
+    "desc": "Ciencias de la Salud",
+    "caption": "90 preguntas",
+    "url": "san-marcos/2025-ii-a/?area=A"
+   },
+   {
+    "code": "D",
+    "titulo": "Área D",
+    "desc": "Ciencias Económicas y de la Gestión",
+    "caption": "90 preguntas",
+    "url": "san-marcos/2025-ii-d/?area=D"
+   },
+   {
+    "code": "E",
+    "titulo": "Área E",
+    "desc": "Humanidades y Ciencias Jurídicas y Sociales",
+    "caption": "90 preguntas",
+    "url": "san-marcos/2025-ii-e/?area=E"
+   },
+   {
+    "code": "M",
+    "titulo": "Medicina Humana",
+    "desc": "Cuadernillo de Medicina",
+    "caption": "90 preguntas · Del 11 al 100",
+    "url": "san-marcos/2025-ii-medicina/"
+   }
+  ],
+  "anio": 2025
+ },
+ "2025-i": {
+  "areas": [
+   {
+    "code": "M",
+    "titulo": "Medicina Humana",
+    "desc": "Cuadernillo de Medicina",
+    "caption": "90 preguntas · Del 11 al 100",
+    "url": "san-marcos/2025-i-medicina/"
+   }
+  ],
+  "anio": 2025
+ },
+ "2024-ii": {
+  "areas": [
+   {
+    "code": "M",
+    "titulo": "Medicina Humana",
+    "desc": "Cuadernillo de Medicina",
+    "caption": "100 preguntas",
+    "url": "san-marcos/2024-ii-medicina/"
+   }
+  ],
+  "anio": 2024
+ },
+ "2024-i": {
+  "areas": [
+   {
+    "code": "M",
+    "titulo": "Medicina Humana",
+    "desc": "Cuadernillo de Medicina",
+    "caption": "100 preguntas",
+    "url": "san-marcos/2024-i-medicina/"
+   }
+  ],
+  "anio": 2024
+ },
+ "2023-ii": {
+  "areas": [
+   {
+    "code": "M",
+    "titulo": "Medicina Humana",
+    "desc": "Cuadernillo de Medicina",
+    "caption": "100 preguntas",
+    "url": "san-marcos/2023-ii-medicina/"
+   }
+  ],
+  "anio": 2023
+ },
+ "2023-i": {
+  "areas": [
+   {
+    "code": "A",
+    "titulo": "Área A",
+    "desc": "Ciencias de la Salud",
+    "caption": "100 preguntas",
+    "url": "san-marcos/2023-i-a/?area=A"
+   }
+  ],
+  "anio": 2023
+ },
+ "2022-ii": {
+  "areas": [
+   {
+    "code": "C",
+    "titulo": "Área C",
+    "desc": "Ingenierías",
+    "caption": "100 preguntas",
+    "url": "san-marcos/2022-ii-c/?area=C"
+   },
+   {
+    "code": "M",
+    "titulo": "Medicina Humana",
+    "desc": "Cuadernillo de Medicina",
+    "caption": "100 preguntas",
+    "url": "san-marcos/2022-ii-medicina/"
+   }
+  ],
+  "anio": 2022
+ },
+ "2016-i": {
+  "areas": [
+   {
+    "code": "A",
+    "titulo": "Área A",
+    "desc": "Cuadernillo A, D y F",
+    "caption": "100 preguntas comunes · 6 adicionales",
+    "url": "san-marcos/2016-i-adf/?area=A"
+   },
+   {
+    "code": "B",
+    "titulo": "Área B",
+    "desc": "Cuadernillo B, C y E",
+    "caption": "100 preguntas comunes · 10 adicionales",
+    "url": "san-marcos/2016-i-bce/?area=B"
+   },
+   {
+    "code": "C",
+    "titulo": "Área C",
+    "desc": "Cuadernillo B, C y E",
+    "caption": "100 preguntas comunes · 10 adicionales",
+    "url": "san-marcos/2016-i-bce/?area=C"
+   },
+   {
+    "code": "D",
+    "titulo": "Área D",
+    "desc": "Cuadernillo A, D y F",
+    "caption": "100 preguntas comunes · 8 adicionales",
+    "url": "san-marcos/2016-i-adf/?area=D"
+   },
+   {
+    "code": "E",
+    "titulo": "Área E",
+    "desc": "Cuadernillo B, C y E",
+    "caption": "100 preguntas comunes",
+    "url": "san-marcos/2016-i-bce/?area=E"
+   },
+   {
+    "code": "F",
+    "titulo": "Área F",
+    "desc": "Cuadernillo A, D y F",
+    "caption": "100 preguntas comunes",
+    "url": "san-marcos/2016-i-adf/?area=F"
+   }
+  ],
+  "anio": 2016
+ },
+ "1998": {
+  "areas": [
+   {
+    "code": "A",
+    "titulo": "Área A",
+    "desc": "Humanidades",
+    "caption": "25 preguntas",
+    "url": "san-marcos/1998/?area=A"
+   },
+   {
+    "code": "B",
+    "titulo": "Área B",
+    "desc": "Ciencias",
+    "caption": "25 preguntas",
+    "url": "san-marcos/1998/?area=B"
+   },
+   {
+    "code": "AP",
+    "titulo": "Aptitud Académica",
+    "desc": "Razonamiento verbal y matemático",
+    "caption": "70 preguntas",
+    "url": "san-marcos/1998/?area=AP"
+   },
+   {
+    "code": "∑",
+    "titulo": "Todas las secciones",
+    "desc": "Áreas A y B y Aptitud Académica",
+    "caption": "120 preguntas",
+    "url": "san-marcos/1998/"
+   }
+  ],
+  "anio": 1998
+ },
+ "1997": {
+  "areas": [
+   {
+    "code": "A",
+    "titulo": "Área A",
+    "desc": "Humanidades",
+    "caption": "25 preguntas",
+    "url": "san-marcos/1997/?area=A"
+   },
+   {
+    "code": "B",
+    "titulo": "Área B",
+    "desc": "Ciencias",
+    "caption": "25 preguntas",
+    "url": "san-marcos/1997/?area=B"
+   },
+   {
+    "code": "AP",
+    "titulo": "Aptitud Académica",
+    "desc": "Razonamiento verbal y matemático",
+    "caption": "70 preguntas",
+    "url": "san-marcos/1997/?area=AP"
+   },
+   {
+    "code": "∑",
+    "titulo": "Todas las secciones",
+    "desc": "Áreas A y B y Aptitud Académica",
+    "caption": "120 preguntas",
+    "url": "san-marcos/1997/"
+   }
+  ],
+  "anio": 1997
+ },
+ "1996": {
+  "areas": [
+   {
+    "code": "A",
+    "titulo": "Área A",
+    "desc": "Humanidades",
+    "caption": "22 preguntas",
+    "url": "san-marcos/1996/?area=A"
+   },
+   {
+    "code": "B",
+    "titulo": "Área B",
+    "desc": "Ciencias",
+    "caption": "30 preguntas",
+    "url": "san-marcos/1996/?area=B"
+   },
+   {
+    "code": "AP",
+    "titulo": "Aptitud Académica",
+    "desc": "Razonamiento verbal y matemático",
+    "caption": "60 preguntas",
+    "url": "san-marcos/1996/?area=AP"
+   },
+   {
+    "code": "∑",
+    "titulo": "Todas las secciones",
+    "desc": "Áreas A y B y Aptitud Académica",
+    "caption": "112 preguntas",
+    "url": "san-marcos/1996/"
+   }
+  ],
+  "anio": 1996
+ },
+ "1995": {
+  "areas": [
+   {
+    "code": "A",
+    "titulo": "Área A",
+    "desc": "Letras",
+    "caption": "30 preguntas",
+    "url": "san-marcos/1995/?area=A"
+   },
+   {
+    "code": "B",
+    "titulo": "Área B",
+    "desc": "Ciencias",
+    "caption": "26 preguntas",
+    "url": "san-marcos/1995/?area=B"
+   },
+   {
+    "code": "AP",
+    "titulo": "Aptitud Académica",
+    "desc": "Razonamiento verbal y matemático",
+    "caption": "59 preguntas",
+    "url": "san-marcos/1995/?area=AP"
+   },
+   {
+    "code": "∑",
+    "titulo": "Todas las secciones",
+    "desc": "Áreas A y B y Aptitud Académica",
+    "caption": "115 preguntas",
+    "url": "san-marcos/1995/"
+   }
+  ],
+  "anio": 1995
+ },
+ "1994": {
+  "areas": [
+   {
+    "code": "A",
+    "titulo": "Área A",
+    "desc": "Letras",
+    "caption": "30 preguntas",
+    "url": "san-marcos/1994/?area=A"
+   },
+   {
+    "code": "B",
+    "titulo": "Área B",
+    "desc": "Ciencias",
+    "caption": "30 preguntas",
+    "url": "san-marcos/1994/?area=B"
+   },
+   {
+    "code": "AP",
+    "titulo": "Aptitud Académica",
+    "desc": "Razonamiento verbal y matemático",
+    "caption": "60 preguntas",
+    "url": "san-marcos/1994/?area=AP"
+   },
+   {
+    "code": "∑",
+    "titulo": "Todas las secciones",
+    "desc": "Áreas A y B y Aptitud Académica",
+    "caption": "120 preguntas",
+    "url": "san-marcos/1994/"
+   }
+  ],
+  "anio": 1994
+ },
+ "1993": {
+  "areas": [
+   {
+    "code": "A",
+    "titulo": "Área A",
+    "desc": "Letras",
+    "caption": "32 preguntas",
+    "url": "san-marcos/1993/?area=A"
+   },
+   {
+    "code": "B",
+    "titulo": "Área B",
+    "desc": "Ciencias",
+    "caption": "32 preguntas",
+    "url": "san-marcos/1993/?area=B"
+   },
+   {
+    "code": "AP",
+    "titulo": "Aptitud Académica",
+    "desc": "Razonamiento verbal y matemático",
+    "caption": "75 preguntas",
+    "url": "san-marcos/1993/?area=AP"
+   },
+   {
+    "code": "∑",
+    "titulo": "Todas las secciones",
+    "desc": "Áreas A y B y Aptitud Académica",
+    "caption": "139 preguntas",
+    "url": "san-marcos/1993/"
+   }
+  ],
+  "anio": 1993
+ },
+ "1992": {
+  "areas": [
+   {
+    "code": "A",
+    "titulo": "Área A",
+    "desc": "Letras",
+    "caption": "32 preguntas",
+    "url": "san-marcos/1992/?area=A"
+   },
+   {
+    "code": "B",
+    "titulo": "Área B",
+    "desc": "Ciencias",
+    "caption": "32 preguntas",
+    "url": "san-marcos/1992/?area=B"
+   },
+   {
+    "code": "AP",
+    "titulo": "Aptitud Académica",
+    "desc": "Razonamiento verbal y matemático",
+    "caption": "76 preguntas",
+    "url": "san-marcos/1992/?area=AP"
+   },
+   {
+    "code": "∑",
+    "titulo": "Todas las secciones",
+    "desc": "Áreas A y B y Aptitud Académica",
+    "caption": "140 preguntas",
+    "url": "san-marcos/1992/"
+   }
+  ],
+  "anio": 1992
+ },
+ "1991": {
+  "areas": [
+   {
+    "code": "A",
+    "titulo": "Área A",
+    "desc": "Letras",
+    "caption": "35 preguntas",
+    "url": "san-marcos/1991/?area=A"
+   },
+   {
+    "code": "B",
+    "titulo": "Área B",
+    "desc": "Ciencias",
+    "caption": "35 preguntas",
+    "url": "san-marcos/1991/?area=B"
+   },
+   {
+    "code": "AP",
+    "titulo": "Aptitud Académica",
+    "desc": "Razonamiento verbal y matemático",
+    "caption": "70 preguntas",
+    "url": "san-marcos/1991/?area=AP"
+   },
+   {
+    "code": "∑",
+    "titulo": "Todas las secciones",
+    "desc": "Áreas A y B y Aptitud Académica",
+    "caption": "140 preguntas",
+    "url": "san-marcos/1991/"
+   }
+  ],
+  "anio": 1991
+ },
+ "1990": {
+  "areas": [
+   {
+    "code": "A",
+    "titulo": "Área A",
+    "desc": "Letras",
+    "caption": "35 preguntas",
+    "url": "san-marcos/1990/?area=A"
+   },
+   {
+    "code": "B",
+    "titulo": "Área B",
+    "desc": "Ciencias",
+    "caption": "35 preguntas",
+    "url": "san-marcos/1990/?area=B"
+   },
+   {
+    "code": "AP",
+    "titulo": "Aptitud Académica",
+    "desc": "Razonamiento verbal y matemático",
+    "caption": "70 preguntas",
+    "url": "san-marcos/1990/?area=AP"
+   },
+   {
+    "code": "∑",
+    "titulo": "Todas las secciones",
+    "desc": "Áreas A y B y Aptitud Académica",
+    "caption": "140 preguntas",
+    "url": "san-marcos/1990/"
+   }
+  ],
+  "anio": 1990
+ }
+};
 const examenes = [
   ...[
  {
-  "id": "unmsm-2027-i-medicina",
-  "modalidad": "unmsm",
   "anio": 2027,
-  "titulo": "San Marcos 2027-I · Medicina Humana",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2027-i-medicina/"
+  "titulo": "San Marcos 2027-I",
+  "desc": "Áreas A, B, C, D, E · Medicina Humana",
+  "rank": 1,
+  "url": "#san-marcos/2027-i",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-2027-i-a",
-  "modalidad": "unmsm",
-  "anio": 2027,
-  "titulo": "San Marcos 2027-I · Área A · Ciencias de la Salud",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2027-i-a/"
- },
- {
-  "id": "unmsm-2027-i-bc",
-  "modalidad": "unmsm",
-  "anio": 2027,
-  "titulo": "San Marcos 2027-I · Áreas B y C · Ciencias Básicas e Ingenierías",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2027-i-bc/"
- },
- {
-  "id": "unmsm-2027-i-de",
-  "modalidad": "unmsm",
-  "anio": 2027,
-  "titulo": "San Marcos 2027-I · Áreas D y E · Ciencias Económicas y de la Gestión, Humanidades y Ciencias Jurídicas y Sociales",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2027-i-de/"
- },
- {
-  "id": "unmsm-2026-ii-medicina",
-  "modalidad": "unmsm",
   "anio": 2026,
-  "titulo": "San Marcos 2026-II · Medicina Humana",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2026-ii-medicina/"
+  "titulo": "San Marcos 2026-II",
+  "desc": "Áreas A, B, C, D, E · Medicina Humana",
+  "rank": 2,
+  "url": "#san-marcos/2026-ii",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-2026-ii-a",
-  "modalidad": "unmsm",
   "anio": 2026,
-  "titulo": "San Marcos 2026-II · Área A · Ciencias de la Salud",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2026-ii-a/"
+  "titulo": "San Marcos 2026-I",
+  "desc": "Áreas A, B, C, D, E · Medicina Humana",
+  "rank": 1,
+  "url": "#san-marcos/2026-i",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-2026-ii-b",
-  "modalidad": "unmsm",
-  "anio": 2026,
-  "titulo": "San Marcos 2026-II · Área B · Ciencias Básicas",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2026-ii-b/"
- },
- {
-  "id": "unmsm-2026-ii-c",
-  "modalidad": "unmsm",
-  "anio": 2026,
-  "titulo": "San Marcos 2026-II · Área C · Ingenierías",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2026-ii-c/"
- },
- {
-  "id": "unmsm-2026-ii-d",
-  "modalidad": "unmsm",
-  "anio": 2026,
-  "titulo": "San Marcos 2026-II · Área D · Ciencias Económicas y de la Gestión",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2026-ii-d/"
- },
- {
-  "id": "unmsm-2026-ii-e",
-  "modalidad": "unmsm",
-  "anio": 2026,
-  "titulo": "San Marcos 2026-II · Área E · Humanidades y Ciencias Jurídicas y Sociales",
-  "desc": "Selección parcial · 90 preguntas · 2 versiones",
-  "total": 90,
-  "url": "san-marcos/2026-ii-e/"
- },
- {
-  "id": "unmsm-2026-i-medicina",
-  "modalidad": "unmsm",
-  "anio": 2026,
-  "titulo": "San Marcos 2026-I · Medicina Humana",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2026-i-medicina/"
- },
- {
-  "id": "unmsm-2026-i-a",
-  "modalidad": "unmsm",
-  "anio": 2026,
-  "titulo": "San Marcos 2026-I · Área A · Ciencias de la Salud",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2026-i-a/"
- },
- {
-  "id": "unmsm-2026-i-b",
-  "modalidad": "unmsm",
-  "anio": 2026,
-  "titulo": "San Marcos 2026-I · Área B · Ciencias Básicas",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2026-i-b/"
- },
- {
-  "id": "unmsm-2026-i-c",
-  "modalidad": "unmsm",
-  "anio": 2026,
-  "titulo": "San Marcos 2026-I · Área C · Ingenierías",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2026-i-c/"
- },
- {
-  "id": "unmsm-2026-i-de",
-  "modalidad": "unmsm",
-  "anio": 2026,
-  "titulo": "San Marcos 2026-I · Áreas D y E · Ciencias Económicas y de la Gestión, Humanidades y Ciencias Jurídicas y Sociales",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2026-i-de/"
- },
- {
-  "id": "unmsm-2025-ii-medicina",
-  "modalidad": "unmsm",
   "anio": 2025,
-  "titulo": "San Marcos 2025-II · Medicina Humana",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2025-ii-medicina/"
+  "titulo": "San Marcos 2025-II",
+  "desc": "Áreas A, D, E · Medicina Humana",
+  "rank": 2,
+  "url": "#san-marcos/2025-ii",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-2025-ii-a",
-  "modalidad": "unmsm",
   "anio": 2025,
-  "titulo": "San Marcos 2025-II · Área A · Ciencias de la Salud",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2025-ii-a/"
+  "titulo": "San Marcos 2025-I",
+  "desc": "Medicina Humana",
+  "rank": 1,
+  "url": "#san-marcos/2025-i",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-2025-ii-d",
-  "modalidad": "unmsm",
-  "anio": 2025,
-  "titulo": "San Marcos 2025-II · Área D · Ciencias Económicas y de la Gestión",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2025-ii-d/"
- },
- {
-  "id": "unmsm-2025-ii-e",
-  "modalidad": "unmsm",
-  "anio": 2025,
-  "titulo": "San Marcos 2025-II · Área E · Humanidades y Ciencias Jurídicas y Sociales",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2025-ii-e/"
- },
- {
-  "id": "unmsm-2025-i-medicina",
-  "modalidad": "unmsm",
-  "anio": 2025,
-  "titulo": "San Marcos 2025-I · Medicina Humana",
-  "desc": "Selección parcial · 90 preguntas",
-  "total": 90,
-  "url": "san-marcos/2025-i-medicina/"
- },
- {
-  "id": "unmsm-2024-ii-medicina",
-  "modalidad": "unmsm",
   "anio": 2024,
-  "titulo": "San Marcos 2024-II · Medicina Humana",
-  "desc": "100 preguntas",
-  "total": 100,
-  "url": "san-marcos/2024-ii-medicina/"
+  "titulo": "San Marcos 2024-II",
+  "desc": "Medicina Humana",
+  "rank": 2,
+  "url": "#san-marcos/2024-ii",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-2024-i-medicina",
-  "modalidad": "unmsm",
   "anio": 2024,
-  "titulo": "San Marcos 2024-I · Medicina Humana",
-  "desc": "100 preguntas",
-  "total": 100,
-  "url": "san-marcos/2024-i-medicina/"
+  "titulo": "San Marcos 2024-I",
+  "desc": "Medicina Humana",
+  "rank": 1,
+  "url": "#san-marcos/2024-i",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-2023-ii-medicina",
-  "modalidad": "unmsm",
   "anio": 2023,
-  "titulo": "San Marcos 2023-II · Medicina Humana",
-  "desc": "100 preguntas",
-  "total": 100,
-  "url": "san-marcos/2023-ii-medicina/"
+  "titulo": "San Marcos 2023-II",
+  "desc": "Medicina Humana",
+  "rank": 2,
+  "url": "#san-marcos/2023-ii",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-2023-i-a",
-  "modalidad": "unmsm",
   "anio": 2023,
-  "titulo": "San Marcos 2023-I · Área A · Ciencias de la Salud",
-  "desc": "100 preguntas",
-  "total": 100,
-  "url": "san-marcos/2023-i-a/"
+  "titulo": "San Marcos 2023-I",
+  "desc": "Área A",
+  "rank": 1,
+  "url": "#san-marcos/2023-i",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-2022-ii-medicina",
-  "modalidad": "unmsm",
   "anio": 2022,
-  "titulo": "San Marcos 2022-II · Medicina Humana",
-  "desc": "100 preguntas",
-  "total": 100,
-  "url": "san-marcos/2022-ii-medicina/"
+  "titulo": "San Marcos 2022-II",
+  "desc": "Área C · Medicina Humana",
+  "rank": 2,
+  "url": "#san-marcos/2022-ii",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-2022-ii-c",
-  "modalidad": "unmsm",
-  "anio": 2022,
-  "titulo": "San Marcos 2022-II · Área C · Ingenierías",
-  "desc": "100 preguntas",
-  "total": 100,
-  "url": "san-marcos/2022-ii-c/"
- },
- {
-  "id": "unmsm-2016-i-adf",
-  "modalidad": "unmsm",
   "anio": 2016,
-  "titulo": "San Marcos 2016-I · Áreas A, D y F",
-  "desc": "114 preguntas",
-  "total": 114,
-  "url": "san-marcos/2016-i-adf/"
+  "titulo": "San Marcos 2016-I",
+  "desc": "Áreas A, B, C, D, E, F",
+  "rank": 1,
+  "url": "#san-marcos/2016-i",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-2016-i-bce",
-  "modalidad": "unmsm",
-  "anio": 2016,
-  "titulo": "San Marcos 2016-I · Áreas B, C y E",
-  "desc": "110 preguntas",
-  "total": 110,
-  "url": "san-marcos/2016-i-bce/"
- },
- {
-  "id": "unmsm-1998",
-  "modalidad": "unmsm",
   "anio": 1998,
   "titulo": "San Marcos 1998",
-  "desc": "120 preguntas",
-  "total": 120,
-  "url": "san-marcos/1998/"
+  "desc": "Áreas A y B · Aptitud Académica",
+  "rank": 1,
+  "url": "#san-marcos/1998",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-1997",
-  "modalidad": "unmsm",
   "anio": 1997,
   "titulo": "San Marcos 1997",
-  "desc": "120 preguntas",
-  "total": 120,
-  "url": "san-marcos/1997/"
+  "desc": "Áreas A y B · Aptitud Académica",
+  "rank": 1,
+  "url": "#san-marcos/1997",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-1996",
-  "modalidad": "unmsm",
   "anio": 1996,
   "titulo": "San Marcos 1996",
-  "desc": "Selección parcial · 112 preguntas",
-  "total": 112,
-  "url": "san-marcos/1996/"
+  "desc": "Áreas A y B · Aptitud Académica",
+  "rank": 1,
+  "url": "#san-marcos/1996",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-1995",
-  "modalidad": "unmsm",
   "anio": 1995,
   "titulo": "San Marcos 1995",
-  "desc": "Selección parcial · 115 preguntas",
-  "total": 115,
-  "url": "san-marcos/1995/"
+  "desc": "Áreas A y B · Aptitud Académica",
+  "rank": 1,
+  "url": "#san-marcos/1995",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-1994",
-  "modalidad": "unmsm",
   "anio": 1994,
   "titulo": "San Marcos 1994",
-  "desc": "120 preguntas",
-  "total": 120,
-  "url": "san-marcos/1994/"
+  "desc": "Áreas A y B · Aptitud Académica",
+  "rank": 1,
+  "url": "#san-marcos/1994",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-1993",
-  "modalidad": "unmsm",
   "anio": 1993,
   "titulo": "San Marcos 1993",
-  "desc": "Selección parcial · 139 preguntas",
-  "total": 139,
-  "url": "san-marcos/1993/"
+  "desc": "Áreas A y B · Aptitud Académica",
+  "rank": 1,
+  "url": "#san-marcos/1993",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-1992",
-  "modalidad": "unmsm",
   "anio": 1992,
   "titulo": "San Marcos 1992",
-  "desc": "140 preguntas",
-  "total": 140,
-  "url": "san-marcos/1992/"
+  "desc": "Áreas A y B · Aptitud Académica",
+  "rank": 1,
+  "url": "#san-marcos/1992",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-1991",
-  "modalidad": "unmsm",
   "anio": 1991,
   "titulo": "San Marcos 1991",
-  "desc": "140 preguntas",
-  "total": 140,
-  "url": "san-marcos/1991/"
+  "desc": "Áreas A y B · Aptitud Académica",
+  "rank": 1,
+  "url": "#san-marcos/1991",
+  "modalidad": "unmsm"
  },
  {
-  "id": "unmsm-1990",
-  "modalidad": "unmsm",
   "anio": 1990,
   "titulo": "San Marcos 1990",
-  "desc": "140 preguntas",
-  "total": 140,
-  "url": "san-marcos/1990/"
+  "desc": "Áreas A y B · Aptitud Académica",
+  "rank": 1,
+  "url": "#san-marcos/1990",
+  "modalidad": "unmsm"
  }
 ],
   ...escolares.map(exam => ({...exam, modalidad:'ien'})),
@@ -789,109 +1214,73 @@ $('#theme').onclick = () => {
   labelTheme();
 };
 labelTheme();
-const saved = new Set(read('guardados', []));
-const query = $('#query');
-let savedOnly = false;
-let modalidad = '';
-function element(tag, label, className){
-  const node = document.createElement(tag);
-  if(label != null) node.textContent = label;
-  if(className) node.className = className;
-  return node;
+const query=$('#query');
+let modalidad='',periodo='';
+function element(tag,label,cn){
+ const node=document.createElement(tag);
+ if(label)node.textContent=label;
+ if(cn)node.className=cn;
+ return node;
 }
-function card(exam){
-  const row = element('div', null, 'exam flex');
-  const link = element('a', (savedOnly && exam.modalidad !== 'unmsm' ? 'UNI · ' : '') + exam.titulo);
-  link.href = exam.url + (savedOnly ? '?desde=guardados' : '');
-  link.append(element('small', exam.desc || exam.nota || (exam.modalidad === 'ordinario' ? '3 pruebas · ' : exam.anio === 2022 ? 'Reconstrucción del IEN · ' : exam.anio < 2017 ? 'Concurso Nacional Escolar · ' : 'Ingreso Escolar Nacional · ') + exam.total + ' preguntas'));
-  const save = element('button', null, 'square');
-  save.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>';
-  function label(){
-    const active = saved.has(exam.id);
-    save.setAttribute('aria-pressed', active);
-    save.title = (active ? 'Quitar de guardados' : exam.nota ? 'Guardar nota' : 'Guardar examen') + ' · ' + exam.titulo;
-    save.setAttribute('aria-label', save.title);
-  }
-  label();
-  save.onclick = () => {
-    if(saved.has(exam.id)) saved.delete(exam.id);
-    else saved.add(exam.id);
-    remember('guardados', JSON.stringify([...saved]));
-    if(savedOnly) render(); else label();
-  };
-  row.append(link, save);
-  return row;
+function card(e){
+ const row=element('div',null,'exam flex'),link=element('a');
+ link.href=e.url;
+ if(e.code){
+  const icon=element('span',e.code,'area-icon');
+  icon.setAttribute('aria-hidden','true');
+  const body=element('span',e.titulo);
+  if(e.desc)body.append(element('small',e.desc));
+  body.append(element('span',e.caption,'area-caption'));
+  link.append(icon,body);
+ }else{
+  link.textContent=e.titulo;
+  link.append(element('small',e.desc||e.nota||(e.modalidad==='ordinario'?'3 pruebas · ':e.anio===2022?'Reconstrucción del IEN · ':e.anio<2017?'Concurso Nacional Escolar · ':'Ingreso Escolar Nacional · ')+e.total+' preguntas'));
+ }
+ row.append(link);return row;
 }
 function render(){
-  if (!modalidad && !savedOnly) {
-    $('#results').replaceChildren();
-    $('#results').hidden = $('.empty').hidden = true;
-    return;
-  }
-  const term = query.value.trim();
-  const direction = $('#order').value === 'asc' ? 1 : -1;
-  const matching = examenes.filter(e => (savedOnly ? saved.has(e.id) : e.modalidad === modalidad) && String(e.anio).includes(term))
-    .sort((a,b) => direction * (a.anio-b.anio || (a.rank || 0)-(b.rank || 0)));
-  $('#results').replaceChildren(...matching.map(card));
-  $('#results').hidden = !matching.length;
-  $('.empty').hidden = matching.length > 0;
-  $('#clear').hidden = !query.value;
-  $('#reset').hidden = !term && !savedOnly;
-  $('#reset').textContent = term ? 'Limpiar búsqueda' : 'Ver exámenes';
-  $('#folder').setAttribute('visibility', term || savedOnly ? 'hidden' : 'visible');
-  $('#emptyIcon').setAttribute('visibility', term || savedOnly ? 'visible' : 'hidden');
-  $('#emptyIcon').setAttribute('href', term ? '#magnify' : '#bookmark');
-  $('#status').textContent = term ? 'Sin resultados' : savedOnly ? 'Aún no tienes exámenes guardados' : 'Aún no hay exámenes';
-  $('#detail').textContent = term ? 'Prueba con otro año o limpia la búsqueda.' : savedOnly ?
-    'Usa el marcador de un examen para guardarlo en este navegador.' :
-    'Los exámenes de esta modalidad aparecerán aquí.';
+ const results=$('#results');
+ results.classList.toggle('area-list',!!periodo);
+ results.classList.toggle('list',!periodo&&$('#list').getAttribute('aria-pressed')==='true');
+ if(!modalidad){results.replaceChildren();results.hidden=$('.empty').hidden=true;return}
+ const term=query.value.trim(),direction=$('#order').value==='asc'?1:-1;
+ const matching=periodo?convocatorias[periodo].areas:examenes.filter(e=>e.modalidad===modalidad&&String(e.anio).includes(term)).sort((a,b)=>direction*(a.anio-b.anio||(a.rank||0)-(b.rank||0)));
+ results.replaceChildren(...matching.map(card));
+ results.hidden=!matching.length;$('.empty').hidden=matching.length>0;
+ $('#clear').hidden=!query.value;$('#reset').hidden=!term;
+ $('#reset').textContent='Limpiar búsqueda';
+ $('#folder').setAttribute('visibility',term?'hidden':'visible');
+ $('#emptyIcon').setAttribute('visibility',term?'visible':'hidden');
+ $('#status').textContent=term?'Sin resultados':'Aún no hay exámenes';
+ $('#detail').textContent=term?'Prueba con otro año o limpia la búsqueda.':'Los exámenes de esta modalidad aparecerán aquí.';
 }
 function route(event){
-  const hash = location.hash;
-  const next = ({'#ien':'ien','#ordinario':'ordinario','#san-marcos':'unmsm'})[hash] || '';
-  const nextSaved = hash === '#guardados';
-  if (next !== modalidad || savedOnly !== nextSaved) query.value = '';
-  modalidad = next;
-  savedOnly = nextSaved;
-  const uni = hash === '#uni';
-  const sm = modalidad === 'unmsm';
-  const home = !uni && !modalidad && !savedOnly;
-  const university = home ? 'home' : savedOnly ? 'saved' : sm ? 'sm' : 'uni';
-  $('#catalog').dataset.university = university;
-  $('#universities').hidden = !home;
-  $('#modalities').hidden = !uni;
-  $('#change').hidden = home || savedOnly;
-  $('#change').href = uni || sm ? '#examenes' : '#uni';
-  $('#change').textContent = uni || sm ? '← Cambiar universidad' : '← Cambiar modalidad';
-  $('.tools').hidden = home || uni;
-  document.querySelectorAll('.tab').forEach(tab => {
-    if(tab.hash === (savedOnly ? '#guardados' : '#examenes')) tab.setAttribute('aria-current','page');
-    else tab.removeAttribute('aria-current');
-  });
-  const name = sm ? 'Universidad Nacional Mayor de San Marcos' : 'Universidad Nacional de Ingeniería';
-  const title = home || uni ? 'Exámenes de admisión' : savedOnly ? 'Exámenes guardados' :
-    sm ? 'Exámenes ordinarios' : modalidad === 'ordinario' ? 'Admisión ordinaria' : 'Exámenes IEN';
-  $('.overline').textContent = savedOnly ? 'Mi colección' : name;
-  $('#building').setAttribute('href',sm ? '#casona' : '#pabellon');
-  $('#title').textContent = title;
-  $('#subtitle').textContent = home ? 'Selecciona una universidad' : uni ? 'Selecciona una modalidad' :
-    savedOnly ? 'UNI y San Marcos' : modalidad === 'ien' ? 'Ingreso Escolar Nacional' :
-    sm ? 'San Marcos · Convocatorias por año' : 'Exámenes por año y convocatoria';
-  document.title = title + ' · ' + (home || savedOnly ? 'UNI y San Marcos' : sm ? 'San Marcos' : 'UNI');
-  render();
-  if (event) {
-    window.scrollTo(0,0);
-    $('#title').focus({preventScroll:true});
-  }
+ const [hash,id]=location.hash.split('/');
+ const next=({'#ien':'ien','#ordinario':'ordinario','#san-marcos':'unmsm'})[hash]||'';
+ if(next!==modalidad)query.value='';
+ modalidad=next;
+ const uni=hash==='#uni',sm=modalidad==='unmsm',home=!uni&&!modalidad;
+ periodo=sm&&Object.hasOwn(convocatorias,id)?id:'';
+ $('#catalog').dataset.university=home?'home':sm?'sm':'uni';
+ $('#universities').hidden=!home;$('#modalities').hidden=!uni;
+ $('#change').hidden=home;
+ $('#change').href=periodo?'#san-marcos':uni||sm?'#examenes':'#uni';
+ $('#change').textContent=periodo?'← Cambiar examen':uni||sm?'← Cambiar universidad':'← Cambiar modalidad';
+ $('.tools').hidden=home||uni||!!periodo;
+ const title=periodo?'San Marcos '+periodo.toUpperCase():home||uni?'Exámenes de admisión':sm?'Exámenes ordinarios':modalidad==='ordinario'?'Admisión ordinaria':'Exámenes IEN';
+ $('.overline').textContent=sm?'Universidad Nacional Mayor de San Marcos':'Universidad Nacional de Ingeniería';
+ $('#building').setAttribute('href',sm?'#casona':'#pabellon');
+ $('#title').textContent=title;
+ $('#subtitle').textContent=periodo?'Selecciona un área':home?'Selecciona una universidad':uni?'Selecciona una modalidad':modalidad==='ien'?'Ingreso Escolar Nacional':sm?'Selecciona una convocatoria':'Exámenes por año y convocatoria';
+ document.title=title+' · '+(home?'UNI y San Marcos':sm?'San Marcos':'UNI');
+ render();
+ if(event){window.scrollTo(0,0);$('#title').focus({preventScroll:true})}
 }
-window.addEventListener('pageshow', event => {
-  if (event.persisted) {
-    try {root.dataset.theme = localStorage.getItem('banco-tema') === 'oscuro' ? 'dark' : 'light'} catch {}
-    labelTheme();
-    saved.clear();
-    for (const id of read('guardados', [])) saved.add(id);
-    render();
-  }
+window.addEventListener('pageshow',e=>{
+ if(e.persisted){
+  try{root.dataset.theme=localStorage.getItem('banco-tema')==='oscuro'?'dark':'light'}catch{}
+  labelTheme();render();
+ }
 });
 function setLayout(list){
   $('#results').classList.toggle('list',list);

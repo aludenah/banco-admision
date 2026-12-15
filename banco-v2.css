@@ -1,0 +1,55 @@
+header .bar{height:70px;padding-block:0;flex-wrap:nowrap}
+header .bar nav{position:static;transform:none;margin:0 12px 0 auto;flex:0 1 auto;height:100%;order:0}
+header .tab[aria-current]:after{display:none}
+header .tab{color:var(--sub);font-size:14px}
+header #theme{flex-shrink:0}
+[data-institution="sm"],.practica{--ring:var(--blue)}
+.practica main,.practica .wrap,body[data-institution=sm] main{width:min(94%,960px);max-width:100%;margin-inline:auto}
+.practica article,body[data-institution=sm] article{padding:clamp(16px,3vw,30px);border:1px solid var(--line);border-radius:17px;margin:20px 0;font-size:18px;line-height:1.62;overflow-wrap:anywhere;min-width:0}
+.practica article:target,body[data-institution=sm] article:target{border-color:var(--blue)}
+.practica article h3,body[data-institution=sm] article h2{display:flex;gap:9px;align-items:center;justify-content:space-between;line-height:1.35;font-size:14px;margin:0 0 16px;font-weight:600;color:var(--sub);letter-spacing:normal}
+.practica article h3 a:first-child,body[data-institution=sm] article h2 a{color:var(--blue);background:var(--wash);padding:7px 11px;white-space:nowrap;border-radius:8px}
+.practica .tag,.practica .hint{text-align:right;font-size:14px;color:var(--sub)}
+.practica article .stem,body[data-institution=sm] article .stem{font-size:18px;line-height:1.62;max-width:100%;overflow-x:auto}
+.practica article>ol{display:grid;gap:8px;grid-template-columns:minmax(0,1fr);margin:18px 0 0;padding:0}
+.practica article>ol.short{grid-template-columns:repeat(auto-fit,minmax(min(100%,136px),1fr))}
+.practica article>ol.medium{grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr))}
+.practica article>ol.art{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+.practica article>ol>li{padding:0;margin:0;display:flex;align-items:stretch;min-width:0;gap:0}
+.practica article>ol>li:before{content:none}
+.practica article>ol>li>label,.choicesSM label{position:relative;display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;cursor:pointer;font-size:16.5px;line-height:1.48;min-width:0;width:100%}
+.practica article input[type=radio]{position:absolute;opacity:0;left:6px}
+.practica article label>b,.choicesSM label>b{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:var(--hover);font-size:14px;flex:none;color:var(--ink)}
+.practica article>ol>li>label:hover,.choicesSM label:hover{border-color:var(--blue)}
+.practica article>ol>li>label:has(input:checked),.choicesSM label:has(input:checked){background:var(--wash);border-color:var(--blue)}
+article label:has(input:checked)>b,.practica article label:has(input:checked)>b,.choicesSM label:has(input:checked)>b{color:var(--paper);background:var(--blue);border-color:var(--blue)}
+article label:has(input:focus-visible){outline:2px solid var(--blue);outline-offset:2px}
+.practica .val,.choicesSM .val{overflow-x:auto;overflow-y:hidden;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.practica .val svg{display:block;max-width:100%;height:auto}
+.practica .grafica label{justify-content:center}
+.practica .grafica .val{display:none}
+.practica .actions,.avance{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:14px;font-size:14px}
+.avance{margin:14px 0;color:var(--blue);flex-wrap:wrap}
+.practica .actions button,.avance button{border:none;background:none;font:inherit;font-weight:600;color:var(--sub);cursor:pointer;padding:2px 0}
+.practica .actions button:disabled,.avance button:disabled{opacity:.5;cursor:default}
+.actions details{min-width:0;max-width:100%}.actions details[open]{flex:1}.actions button{flex:none}
+.adaptada{font-size:12px;letter-spacing:.025em;color:var(--sub);margin-bottom:10px}
+#results .exam{padding:0;position:relative;min-width:0}
+#results .exam a{padding:20px 38px 20px 20px;display:block;line-height:1.4}
+#results .exam:after{content:"";width:8px;height:8px;border-right:2px solid var(--blue);border-top:2px solid var(--blue);transform:rotate(45deg);position:absolute;right:20px;pointer-events:none}
+#results.area-list .exam a{display:grid;grid-template-columns:50px minmax(0,1fr);align-items:center;gap:14px;min-height:112px;font-size:18px;line-height:1.3}
+.area-icon{display:grid;place-items:center;background:var(--wash);color:var(--blue);height:50px;border-radius:13px;font-size:21px;font-weight:700}
+#results.area-list small{font-size:14px;line-height:1.45}
+#results.area-list .area-caption{display:block;font-size:13px;color:var(--sub);margin-top:5px;font-weight:450;letter-spacing:0}
+@media(max-width:760px){
+ header .bar{height:60px}
+ header .bar nav{display:none}
+ .practica article .stem,body[data-institution=sm] article .stem{font-size:16.5px}
+ .practica article>ol.short{grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr))}
+ .practica article>ol>li>label,.choicesSM label{font-size:15.5px;gap:8px;padding:9px}
+ .practica .tag,.practica .hint{font-size:12px}
+ .practica .jump{gap:5px}
+ .practica .jump select,.practica .jump a{padding-inline:4px;font-size:13px}
+ #results.area-list .exam a{padding:16px 34px 16px 14px;gap:11px;min-height:94px;font-size:17px}
+}
+@media print{.actions,.avance,header,.practica input,.practica .jump{display:none!important}.practica article,body[data-institution=sm] article{border:0;padding:0;break-inside:avoid}.practica .val,.practica article .stem,body[data-institution=sm] article .stem{overflow:visible}}

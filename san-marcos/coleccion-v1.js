@@ -128,3 +128,11 @@ window.addEventListener('hashchange',()=>{
   }
  }).catch(()=>{ /* La lectura sigue disponible sin conexión. */ });
 })();
+
+// El pie pertenece a la página completa, fuera del visor de práctica.
+;(()=>{
+ if(window!==window.top)return;
+ const js=document.createElement("script");
+ js.src=new URL("../../autor.js",location.href);
+ document.head.append(js);
+})();

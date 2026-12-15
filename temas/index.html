@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Buscar por tema · UNI y San Marcos</title>
+<meta name="author" content="Alex Ludeña">
+<script defer src="../autor.js"></script>
 <meta name="description" content="Practica con preguntas de admisión por curso, tema, año y modalidad.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%232750dd'/%3E%3Cpath fill='white' d='M5 8q7 0 12 4v17q-5-4-12-4zm26 0q-7 0-12 4v17q5-4 12-4z'/%3E%3C/svg%3E">
 <script>try { if(localStorage.getItem('banco-tema')?.includes('oscuro')) document.documentElement.dataset.theme='dark' } catch {}</script>
@@ -48,6 +50,7 @@ nav{position:absolute;inset:0 auto 0 50%;transform:translateX(-50%);gap:32px}
 #theme .icon{width:19px}
 [data-theme=dark] .moon,:root:not([data-theme=dark]) .sun{display:none}
 </style>
+<link rel="stylesheet" href="../banco-v2.css">
 <link rel="stylesheet" href="buscador.css">
 <script defer src="buscador.js"></script>
 </head>
@@ -96,6 +99,7 @@ nav{position:absolute;inset:0 auto 0 50%;transform:translateX(-50%);gap:32px}
   <button id="more" hidden>Ver más preguntas</button>
  </section>
 </main>
+<footer></footer>
 <dialog id="practice" aria-labelledby="origin">
  <div class="session">
   <div class="session-head"><div><p id="position"></p><h2 id="origin"></h2></div><button id="exit" aria-label="Cerrar práctica">×</button></div>

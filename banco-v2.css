@@ -101,3 +101,27 @@ header .bar .ir-temas{display:flex;align-items:center;gap:7px;font:600 14px/1.2 
 @media(max-width:760px){header .bar .ir-temas{margin:0 12px 0 auto;font-size:13px;gap:5px}header .bar .ir-temas span{display:none}}
 @media(max-width:390px){header .bar .ir-temas svg{display:none}header .bar:has(.ir-temas) .brand{font-size:16px;gap:5px}header .bar:has(.ir-temas) .mark{width:26px}}
 .ir-temas .breve{display:none}@media(max-width:760px){.ir-temas .breve{display:inline}}
+
+/* Autoría de la web y sugerencias */
+footer .firma-web{display:flex;align-items:center;justify-content:space-between;gap:20px 36px;padding-block:24px;border-top:1px solid var(--line);font:14px/1.5 "Segoe UI",Arial,sans-serif;color:var(--sub)}
+.firma-web .firma-autor{display:grid;gap:3px}
+.firma-autor strong{font-size:22px;letter-spacing:-.55px;color:var(--ink);line-height:1.25}
+.firma-web .firma-contacto p{margin:0 0 7px;text-align:right;color:var(--sub);font:inherit}
+.firma-enlaces{display:flex;gap:8px 12px;justify-content:flex-end;flex-wrap:wrap}
+.firma-web .firma-enlaces a{display:inline-flex;align-items:center;justify-content:center;gap:8px;color:var(--blue);font-size:14px;font-weight:600;background:var(--wash);padding:9px 14px;min-height:42px;border-radius:10px;text-decoration:none;overflow-wrap:anywhere}
+.firma-enlaces svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8}
+.firma-web .firma-enlaces a:first-child{background:#e5f8ef;color:#096948}
+[data-theme=dark] .firma-web .firma-enlaces a:first-child{background:#12382e;color:#88eac0}
+.firma-web .firma-enlaces a:hover,.firma-web .firma-enlaces a:focus-visible{box-shadow:inset 0 0 0 1px currentColor}
+footer .firma-web+.foot{min-height:54px}
+@media(max-width:810px){
+ footer .firma-web{flex-direction:column;gap:14px;text-align:center;padding-block:20px}
+ .firma-web .firma-contacto p{text-align:center;margin-bottom:12px}
+ .firma-enlaces{justify-content:center}
+}
+@media(max-width:540px){
+ .firma-web .firma-contacto{width:100%;max-width:340px}
+ .firma-enlaces{flex-direction:column}
+ .firma-web .firma-enlaces a{min-height:44px}
+}
+@media print{footer .firma-web{display:none}}

@@ -4,35 +4,6 @@ header .tab[aria-current]:after{display:none}
 header .tab{color:var(--sub);font-size:14px}
 header #theme{flex-shrink:0}
 [data-institution="sm"],.practica{--ring:var(--blue)}
-.practica main,.practica .wrap,body[data-institution=sm] main{width:min(94%,960px);max-width:100%;margin-inline:auto}
-.practica article,body[data-institution=sm] article{padding:clamp(16px,3vw,30px);border:1px solid var(--line);border-radius:17px;margin:20px 0;font-size:18px;line-height:1.62;overflow-wrap:anywhere;min-width:0}
-.practica article:target,body[data-institution=sm] article:target{border-color:var(--blue)}
-.practica article h3,body[data-institution=sm] article h2{display:flex;gap:9px;align-items:center;justify-content:space-between;line-height:1.35;font-size:14px;margin:0 0 16px;font-weight:600;color:var(--sub);letter-spacing:normal}
-.practica article h3 a:first-child,body[data-institution=sm] article h2 a{color:var(--blue);background:var(--wash);padding:7px 11px;white-space:nowrap;border-radius:8px}
-.practica .tag,.practica .hint{text-align:right;font-size:14px;color:var(--sub)}
-.practica article .stem,body[data-institution=sm] article .stem{font-size:18px;line-height:1.62;max-width:100%;overflow-x:auto}
-.practica article>ol{display:grid;gap:8px;grid-template-columns:minmax(0,1fr);margin:18px 0 0;padding:0}
-.practica article>ol.short{grid-template-columns:repeat(auto-fit,minmax(min(100%,136px),1fr))}
-.practica article>ol.medium{grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr))}
-.practica article>ol.art{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
-.practica article>ol>li{padding:0;margin:0;display:flex;align-items:stretch;min-width:0;gap:0}
-.practica article>ol>li:before{content:none}
-.practica article>ol>li>label,.choicesSM label{position:relative;display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;cursor:pointer;font-size:16.5px;line-height:1.48;min-width:0;width:100%}
-.practica article input[type=radio]{position:absolute;opacity:0;left:6px}
-.practica article label>b,.choicesSM label>b{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:var(--hover);font-size:14px;flex:none;color:var(--ink)}
-.practica article>ol>li>label:hover,.choicesSM label:hover{border-color:var(--blue)}
-.practica article>ol>li>label:has(input:checked),.choicesSM label:has(input:checked){background:var(--wash);border-color:var(--blue)}
-article label:has(input:checked)>b,.practica article label:has(input:checked)>b,.choicesSM label:has(input:checked)>b{color:var(--paper);background:var(--blue);border-color:var(--blue)}
-article label:has(input:focus-visible){outline:2px solid var(--blue);outline-offset:2px}
-.practica .val,.choicesSM .val{overflow-x:auto;overflow-y:hidden;min-width:0;max-width:100%;overflow-wrap:anywhere}
-.practica .val svg{display:block;max-width:100%;height:auto}
-.practica .grafica label{justify-content:center}
-.practica .grafica .val{display:none}
-.practica .actions,.avance{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:14px;font-size:14px}
-.avance{margin:14px 0;color:var(--blue);flex-wrap:wrap}
-.practica .actions button,.avance button{border:none;background:none;font:inherit;font-weight:600;color:var(--sub);cursor:pointer;padding:2px 0}
-.practica .actions button:disabled,.avance button:disabled{opacity:.5;cursor:default}
-.actions details{min-width:0;max-width:100%}.actions details[open]{flex:1}.actions button{flex:none}
 .adaptada{font-size:12px;letter-spacing:.025em;color:var(--sub);margin-bottom:10px}
 #results .exam{padding:0;position:relative;min-width:0}
 #results .exam a{padding:20px 38px 20px 20px;display:block;line-height:1.4}
@@ -41,15 +12,85 @@ article label:has(input:focus-visible){outline:2px solid var(--blue);outline-off
 .area-icon{display:grid;place-items:center;background:var(--wash);color:var(--blue);height:50px;border-radius:13px;font-size:21px;font-weight:700}
 #results.area-list small{font-size:14px;line-height:1.45}
 #results.area-list .area-caption{display:block;font-size:13px;color:var(--sub);margin-top:5px;font-weight:450;letter-spacing:0}
+
 @media(max-width:760px){
  header .bar{height:60px}
  header .bar nav{display:none}
- .practica article .stem,body[data-institution=sm] article .stem{font-size:16.5px}
- .practica article>ol.short{grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr))}
- .practica article>ol>li>label,.choicesSM label{font-size:15.5px;gap:8px;padding:9px}
- .practica .tag,.practica .hint{font-size:12px}
- .practica .jump{gap:5px}
- .practica .jump select,.practica .jump a{padding-inline:4px;font-size:13px}
  #results.area-list .exam a{padding:16px 34px 16px 14px;gap:11px;min-height:94px;font-size:17px}
 }
-@media print{.actions,.avance,header,.practica input,.practica .jump{display:none!important}.practica article,body[data-institution=sm] article{border:0;padding:0;break-inside:avoid}.practica .val,.practica article .stem,body[data-institution=sm] article .stem{overflow:visible}}
+/* Lectura continua para UNI y UNMSM */
+:is(.practica,[data-institution="sm"]) main{width:min(91%,850px);margin-inline:auto;max-width:100%;display:block}
+:is(.practica,[data-institution="sm"]) article{background:none;border:0;border-radius:0;border-bottom:1px solid var(--line);margin:0;padding:26px 0;min-width:0;overflow-wrap:anywhere;font:18.5px/1.58 Georgia,"Times New Roman",serif}
+:is(.practica,[data-institution="sm"]) article :is(.stem,.val),[data-institution="sm"] .lectura{font:inherit;max-width:100%;min-width:0;overflow-x:auto}
+:is(.practica,[data-institution="sm"]) article :is(.stem,.val){padding-block:2px}
+:is(.practica,[data-institution="sm"]) article :is(.stem,.val) svg{max-width:100%;height:auto}
+:is(.practica,[data-institution="sm"]) article>:is(h2,h3){display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 10px;font:600 14px/1.35 "Segoe UI",Arial,sans-serif;letter-spacing:0;color:var(--sub)}
+:is(.practica,[data-institution="sm"]) article>:is(h2,h3)>a:first-child{display:block;background:none;color:var(--blue);white-space:nowrap;padding:0;border-radius:0}
+:is(.practica,[data-institution="sm"]) article:target>:is(h2,h3)>a:first-child{box-shadow:0 2px var(--blue)}
+:is(.practica,[data-institution="sm"]) aside{border:0;border-left:3px solid var(--blue);padding:8px 18px;margin:28px 0 0;background:var(--hover);border-radius:0;line-height:1.58}
+[data-institution="sm"] .lectura{font:18px/1.62 Georgia,"Times New Roman",serif}
+.practica article>ol,.choicesSM{display:grid;gap:5px 18px;padding:0;margin:12px 0 0;grid-template-columns:minmax(0,1fr)}
+.practica article>ol.short,.choicesSM.compact{grid-template-columns:repeat(auto-fit,minmax(min(126px,100%),1fr))}
+.practica article>ol.medium{grid-template-columns:repeat(auto-fit,minmax(min(206px,100%),1fr))}
+.practica article>ol.art,.choicesSM:has(figure){grid-template-columns:repeat(auto-fit,minmax(min(224px,100%),1fr))}
+.practica article>ol>li,.choicesSM .opcion{display:flex;gap:8px;align-items:baseline;padding:0;margin:0;min-width:0;max-width:100%;border:0;background:none;font:inherit;position:relative}
+.practica article>ol>li:has(>b):before{content:none}
+.practica article>ol>li>b,.choicesSM .opcion>b{color:var(--blue);font:600 15px/1.4 "Segoe UI",Arial,sans-serif;min-width:1.4em}
+.choicesSM .opcion:has(figure){display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start}
+.choicesSM .opcion .enlarge{grid-column:2;justify-self:start}
+.enlarge{font:600 13px/1.4 Arial,sans-serif}
+#panel .filters{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr) auto auto}
+#goKeys,.practica .jump .gotokeys{color:var(--blue);font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;padding:0 14px;background:var(--wash);border-radius:9px}
+#panel .filters button{background:var(--paper);border-color:var(--line);color:var(--sub)}
+#panel{border-bottom:1px solid var(--line)}
+[data-institution="sm"] .introduction{background:none;border:0;padding:0;margin:25px 0 10px}
+[data-institution="sm"] .caption:empty{display:none}
+[data-institution="sm"] article,[data-institution="sm"] aside,[data-institution="sm"] #claves{scroll-margin-top:102px}
+#claves{margin:42px auto 20px;max-width:100%}
+#claves h2{font-size:clamp(24px,4vw,32px);margin:8px 0;letter-spacing:-.035em}
+#claves>p{font:15px/1.6 "Segoe UI",Arial,sans-serif;color:var(--sub);margin:6px 0 16px}
+.hoja{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:1px;border:1px solid var(--line);background:var(--line);border-radius:10px;overflow:hidden;font-variant-numeric:tabular-nums}
+.hoja a{display:flex;align-items:center;justify-content:space-evenly;gap:3px;padding:10px 2px;background:var(--paper);font-size:14px;color:var(--sub)}
+.hoja a:hover,.hoja a:focus-visible{background:var(--wash);box-shadow:inset 0 0 0 1px var(--blue)}
+.hoja b{font-size:16px;color:var(--blue)}
+.hoja .duda b{color:var(--ink)}
+.notas{margin:20px 0 10px;font:15px/1.55 "Segoe UI",Arial,sans-serif}
+.notas h3{font-size:16px;margin:12px 0}
+.notas a{color:var(--blue);font-weight:600}
+.notas p,.notas details{margin:6px 0}
+.notas summary{font:600 15px/1.6 "Segoe UI",Arial,sans-serif}
+@media(max-width:780px){
+ #panel .filters{grid-template-columns:minmax(0,1fr) 38px 86px;gap:6px}
+ #panel .filters #area{grid-column:1}
+ #panel .filters #course{grid-column:2/4}
+ #panel .filters #find{grid-column:1}
+ #panel .filters button{font-size:0}
+ #panel .filters button:before{content:"↺";font-size:18px}
+ #panel .filters select,#panel .filters input{padding-inline:5px;font-size:13px}
+ [data-institution="sm"] article,[data-institution="sm"] aside,[data-institution="sm"] #claves{scroll-margin-top:144px}
+ .hoja{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .practica .jump select,.practica .jump .gotokeys{padding-inline:5px;font-size:13px}
+ :is(.practica,[data-institution="sm"]) article,[data-institution="sm"] .lectura{font-size:17.5px}
+ :is(.practica,[data-institution="sm"]) article>:is(h2,h3){font-size:13px}
+ .practica article>ol.short,.choicesSM.compact{grid-template-columns:repeat(auto-fit,minmax(min(118px,100%),1fr))}
+}
+@media print{
+ :root,:root[data-theme=dark]{color-scheme:light;--paper:white;--ink:#111;--sub:#333;--blue:#143477;--wash:#f1f3f9;--hover:white;--line:#bbb}
+ :is(.practica,[data-institution="sm"]) main{display:block;width:100%;max-width:none}
+ :is(.practica,[data-institution="sm"]) article{break-inside:avoid;font:12pt/1.4 Georgia,serif;padding:12px 0}
+ :is(.practica,[data-institution="sm"]) article :is(.stem,.val,.katex),[data-institution="sm"] .lectura{overflow:visible}
+ .practica .jump,header,footer,#panel,#last,.enlarge,.versions,#return{display:none!important}
+ #claves{break-before:page;margin:0}
+ #claves .hoja{grid-template-columns:repeat(10,minmax(0,1fr));border-radius:0;gap:0}
+ .hoja a{padding:6px 0;font-size:10pt;border:.4pt solid #bbb;break-inside:avoid}
+ .hoja b{font-size:11pt}
+ .notas details:not([open]){display:none}
+}
+.choicesSM .opcion>b{background:none;border:0;border-radius:0;display:block;width:auto;height:auto}
+.practica article>ol>li>.val:has(svg){flex:1;overflow:visible}
+.practica article>ol>li:has(svg){align-items:flex-start}
+.practica article>ol>li .val svg{margin:0 auto}
+[data-institution="sm"] .opcion .val:has(figure){width:100%}
+[data-institution="sm"] .opcion figure{margin:3px auto}
+[data-institution="sm"] article .adaptada{font:500 12px/1.4 "Segoe UI",Arial,sans-serif;color:var(--sub)}
+[data-institution="sm"] #claves .overline{line-height:1.55;letter-spacing:1px}

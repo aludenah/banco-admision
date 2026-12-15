@@ -26,7 +26,7 @@ const cohort=document.body.dataset.period;
 const allowed=(document.body.dataset.codes||'').split(',');
 const activeArea=allowed.includes(chosen)?chosen:'';
 if(cohort==='2016-i'&&activeArea){
- for(const q of document.querySelectorAll('article[data-area^="Adicionales"]'))if(!q.dataset.area.split(' · ')[1].split(' y ').includes(activeArea))q.remove();
+ for(const q of document.querySelectorAll('article[data-area^="Adicionales"]'))if(!q.dataset.area.split(' · ')[1].split(' y ').includes(activeArea)){document.querySelectorAll('#claves [data-for="'+q.dataset.n+'"]').forEach(el=>el.remove());q.remove()}
  const intro=document.querySelector('.introduction p');
  const n=document.querySelectorAll('article').length-100;
  intro.textContent='Área '+activeArea+' · 100 preguntas comunes'+(n?' y '+n+' adicionales':'');
@@ -38,26 +38,18 @@ const qs=[...document.querySelectorAll('article')],reads=[...document.querySelec
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
 const idx=qs.map(a=>norm([a.dataset.area,a.dataset.subject,a.querySelector('.topic')?.textContent||'',a.querySelector('.stem').textContent,...Array.from(a.querySelectorAll('.val'),v=>v.textContent)].join(' ')));
 const passages=reads.map(a=>({el:a,start:+a.dataset.first,end:+a.dataset.last,txt:norm(a.textContent)}));
-const storageName='marcas:'+location.pathname.replace(/index\.html$/,'');
-let marks=read(storageName,{});
-function scope(){return cohort.startsWith('19')&&area.value?qs.filter(q=>q.dataset.area===area.value):qs}
-function progress(){
- const items=scope(),m=items.filter(q=>marks[q.id]).length;
- $('#count').textContent=m+' / '+items.length;
- $('#bar').style.width=(100*m/(items.length||1))+'%';
- if(cohort.startsWith('19')){
-  document.querySelector('.introduction p').textContent=(area.value||'Aptitud Académica y Conocimientos')+' · '+items.length+' preguntas';
-  $('#resetSM').textContent=area.value?'Borrar marcas de la sección':'Borrar marcas';
- }
-}
-function counter(){
- for(const a of qs){
-  const checked=a.querySelector('input:checked');
-  a.querySelector('.actions button').disabled=!checked;
-
- }
- progress();
- remember(storageName,JSON.stringify(marks));
+const cells=Array.from(document.querySelectorAll('#claves [data-for]'));
+const heading=document.querySelector('#claves .overline');
+const initialHeading=heading.textContent;
+function syncSheet(found){
+  for(const c of cells)c.hidden=!found.has(+c.dataset.for);
+  for(const group of document.querySelectorAll('#claves .notas'))group.hidden=!group.querySelector('[data-for]:not([hidden])');
+  $('#claves').hidden=$('#goKeys').hidden=!found.size;
+  heading.textContent=initialHeading+(subject.value?' · '+subject.value:area.value?' · '+area.value:'');
+  if(cohort.startsWith('19')){
+    const total=qs.filter(q=>!area.value||q.dataset.area===area.value).length;
+    document.querySelector('.introduction p').textContent=(area.value||'Aptitud Académica y Conocimientos')+' · '+total+' preguntas';
+  }
 }
 function options(){
  const current=subject.value;
@@ -66,7 +58,7 @@ function options(){
  subject.value=names.includes(current)?current:'';
 }
 function filter(){
- progress();
+
  const word=norm(search.value), isNum=/^\d+$/.test(word);
  const found=new Set;
  for(let i=0;i<qs.length;i++){
@@ -76,31 +68,22 @@ function filter(){
  }
  for(const p of passages)p.el.hidden=![...found].some(n=>n>=p.start&&n<=p.end);
  $('#status').textContent=found.size+' de '+qs.length+' preguntas visibles';
- $('#empty').hidden=found.size>0;
+ $('#empty').hidden=found.size>0;syncSheet(found);
 }
 function start(){
  filter();
  if($('#panel').getBoundingClientRect().top<=1)window.scrollTo(0,$('#panel').offsetTop);
 }
-for(const a of qs){
- const key=a.id;
- for(const input of a.querySelectorAll('input')){
-  input.checked=marks[key]===input.value;
-  input.onchange=()=>{marks[key]=input.value;counter()}
- }
- a.querySelector('.actions button').onclick=()=>{for(const i of a.querySelectorAll('input'))i.checked=false;delete marks[key];counter()};
-}
 area.onchange=()=>{subject.value=search.value='';options();start()};
 subject.onchange=()=>{search.value='';start()};
 search.oninput=()=>{if(/^\d+$/.test(search.value.trim())){area.value=subject.value='';options()} start()};
 $('#all').onclick=()=>{area.value=subject.value=search.value='';options();start()};
-$('#resetSM').onclick=()=>{if(confirm(scope().length<qs.length?'¿Borrar las marcas de esta sección?':'¿Borrar las marcas de este examen en este navegador?')){for(const a of scope()){delete marks[a.id];for(const i of a.querySelectorAll('input'))i.checked=false}counter()}};
 const viewer=$('#viewer'),canvas=$('#canvas');
 let width=100;
 function resize(v){width=Math.max(50,Math.min(500,v));canvas.firstElementChild.style.width=width+'%'}
 function fit(){const b=canvas.firstElementChild.viewBox.baseVal;resize(Math.min(100,innerHeight*.68*b.width/Math.max(b.height,1)/Math.max(canvas.clientWidth-18,1)*100));canvas.scrollTo(0,0)}
 for(const pic of document.querySelectorAll('figure svg')){
- const btn=document.createElement('button'),lab=pic.closest('label');
+ const btn=document.createElement('button'),lab=pic.closest('.opcion');
  btn.className='enlarge';btn.type='button';btn.textContent='⤢ Ampliar gráfico'+(lab?' '+lab.querySelector('b').textContent:'');
  btn.onclick=()=>{
   const copy=pic.cloneNode(true);
@@ -109,7 +92,7 @@ for(const pic of document.querySelectorAll('figure svg')){
   for(const e of elements)if(e.id)e.id='zoom-'+e.id;
   canvas.replaceChildren(copy);viewer.showModal();fit();
  };
- if(lab)lab.after(btn);else pic.after(btn);
+ if(lab)lab.append(btn);else pic.after(btn);
 }
 $('#minus').onclick=()=>resize(width-30);$('#plus').onclick=()=>resize(width+50);$('#fit').onclick=fit;
 $('#closeViewer').onclick=()=>viewer.close();viewer.onclose=()=>canvas.replaceChildren();
@@ -117,4 +100,10 @@ viewer.onclick=e=>{if(e.target===viewer)viewer.close()};
 if(cohort.startsWith('19')&&activeArea&&(!/^#p\d+$/.test(location.hash)||document.querySelector(location.hash)?.dataset.area.startsWith(activeArea==='AP'?'Aptitud':'Área '+activeArea+' ·'))){
  area.value=Array.from(area.options).find(o=>o.value.startsWith(activeArea==='AP'?'Aptitud':'Área '+activeArea+' ·'))?.value||'';
 }
-options();counter();filter();
+options();filter();
+
+window.addEventListener('hashchange',()=>{
+ if(!/^#p[0-9]+$/.test(location.hash))return;
+ const q=document.getElementById(location.hash.slice(1));
+ if(q?.hidden){area.value=subject.value=search.value='';options();filter();q.scrollIntoView()}
+});

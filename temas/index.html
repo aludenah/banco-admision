@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buscar por tema · UNI y San Marcos</title>
+<meta name="description" content="Practica con preguntas de admisión por curso, tema, año y modalidad.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%232750dd'/%3E%3Cpath fill='white' d='M5 8q7 0 12 4v17q-5-4-12-4zm26 0q-7 0-12 4v17q5-4 12-4z'/%3E%3C/svg%3E">
+<script>try { if(localStorage.getItem('banco-tema')?.includes('oscuro')) document.documentElement.dataset.theme='dark' } catch {}</script>
+<style>
+*{box-sizing:border-box}
+:root{
+ --blue:#2458dc;--ink:#121f3d;--sub:#64718a;--line:#dee4ed;--paper:#fff;--hover:#f5f8fd;
+ --wash:#edf3ff;--sky:#e2edff;--outline:#4876cc;--light:#fafcff;--shade:#c8dcff;
+ --glass:#9dbef9;--shadow:#769fe7;--ghost:#e7efff;--focus:#5688f4;--brand:#2458dc;
+ font:16px/1.5 Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper)
+}
+:root[data-theme=dark]{
+ color-scheme:dark;--paper:#101727;--ink:#eff4ff;--sub:#adbbd4;--line:#303d55;--blue:#8cb1ff;
+ --wash:#1b2a45;--sky:#20355b;--outline:#87a9ee;--light:#233e6b;--shade:#284b80;
+ --glass:#3c609c;--shadow:#577ab2;--ghost:#203356;--hover:#1a2943;--brand:#7ba6ff
+}
+body,h1,h2,p{margin:0}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+a,button,select,input{font:inherit;color:inherit}
+button,a,select{cursor:pointer;-webkit-tap-highlight-color:transparent}
+button{background:none;border:0;padding:0}
+button,a{touch-action:manipulation}
+a{text-decoration:none}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+[hidden]{display:none!important}
+svg{display:block;flex-shrink:0}
+.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(1136px,90%);margin-inline:auto}
+.flex,.brand,.tab,.square,.tools,.search,.sort,.views,.link,.footnote{display:flex;align-items:center}
+header{border-bottom:1px solid var(--line)}
+.bar{height:76px;justify-content:space-between;position:relative}
+.brand{font-size:24px;letter-spacing:-1.05px;font-weight:750;gap:10px;line-height:1}
+.brand b{color:var(--blue);font-weight:inherit}
+.mark{color:var(--brand);width:39px;height:39px}
+nav{position:absolute;inset:0 auto 0 50%;transform:translateX(-50%);gap:32px}
+.tab{position:relative;height:100%;color:var(--sub);gap:9px;font-size:15px;font-weight:550;padding:0 5px}
+.tab[aria-current],.tab:hover,.link,.square:hover{color:var(--blue)}
+.tab[aria-current]:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:3px;border-radius:3px 3px 0 0;background:currentColor}
+.square{height:40px;width:40px;border-radius:9px;justify-content:center;color:var(--sub)}
+.square:hover{background:var(--hover)}
+#theme{color:var(--ink);border:1px solid var(--line);border-radius:50%}
+#theme .icon{width:19px}
+[data-theme=dark] .moon,:root:not([data-theme=dark]) .sun{display:none}
+</style>
+<link rel="stylesheet" href="buscador.css">
+<script defer src="buscador.js"></script>
+</head>
+<body>
+<header>
+ <div class="bar flex wrap">
+  <a class="brand" href="../" aria-label="Banco de exámenes, inicio">
+   <svg class="mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M5 5q8 0 14 5v22Q13 27 5 27zM35 5q-8 0-14 5v22q6-5 14-5z"/><path d="M1 10h2v20q10 0 16 5v2Q11 33 1 33zM39 10h-2v20q-10 0-16 5v2q8-4 18-4z"/><path d="M25 4v13l3-2 3 1V3z" fill="var(--paper)"/></svg>
+   <span>Banco de <b>exámenes</b></span>
+  </a>
+  <nav class="flex" aria-label="Secciones">
+   <a class="tab" href="../">Exámenes</a>
+   <a href="./" aria-current="page" class="tab">Buscar por tema</a>
+  </nav>
+  <button class="square" id="theme" aria-label="Activar modo oscuro">
+   <svg viewBox="0 0 24 24" class="icon moon" aria-hidden="true"><path d="M20.8 14a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg>
+   <svg viewBox="0 0 24 24" class="icon sun" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+  </button>
+ </div>
+</header>
+<main class="wrap">
+ <a class="back" href="../">← Volver a los exámenes</a>
+ <h1>Buscar por tema</h1>
+ <p class="lead">Elige un curso y un tema, o escribe lo que quieres practicar.</p>
+ <form id="filters">
+  <div class="query">
+   <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+   <input id="q" type="search" aria-label="Buscar un tema" placeholder="Ej. MRU, vectores o sinónimos" autocomplete="off" maxlength="100">
+   <button type="reset" class="reset">Limpiar</button>
+  </div>
+  <div class="selectors">
+   <label>Curso<select id="curso"><option value="">Todos los cursos</option></select></label>
+   <label>Tema<select id="tema"><option value="">Todos los temas</option></select></label>
+   <label>Examen<select id="examen"><option value="">Todos los exámenes</option><option value="ordinario">UNI Ordinario</option><option value="ien">UNI IEN</option><option value="san-marcos">San Marcos</option></select></label>
+   <label>Año<select id="anio"><option value="">Todos</option></select></label>
+  </div>
+ </form>
+ <div id="quick"><span>Prueba con</span><button>MRU</button><button>Vectores</button><button>Triángulos</button><button>Sinónimos</button></div>
+ <section aria-labelledby="total">
+  <div class="results-head"><div aria-live="polite"><h2 id="total">Cargando preguntas…</h2><p id="summary"></p></div>
+   <button id="start" class="primary" hidden>Practicar <span aria-hidden="true">→</span></button>
+  </div>
+  <button id="related" hidden></button>
+  <div id="list"></div>
+  <p id="empty" hidden>Prueba con otro tema o amplía los filtros de examen y año.</p>
+  <button id="more" hidden>Ver más preguntas</button>
+ </section>
+</main>
+<dialog id="practice" aria-labelledby="origin">
+ <div class="session">
+  <div class="session-head"><div><p id="position"></p><h2 id="origin"></h2></div><button id="exit" aria-label="Cerrar práctica">×</button></div>
+  <div class="stage"><p id="loading" role="status">Cargando pregunta…</p><iframe id="sheet" title="Enunciado y alternativas"></iframe></div>
+  <div class="actions">
+   <a id="original" target="_blank" rel="noopener">Ver en el examen ↗</a>
+   <button id="key" disabled>Ver clave</button>
+   <div><button id="prev" aria-label="Pregunta anterior">←</button><button id="next" class="primary" aria-label="Pregunta siguiente">Siguiente →</button></div>
+  </div>
+ </div>
+</dialog>
+</body></html>

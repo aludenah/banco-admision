@@ -94,3 +94,10 @@ header #theme{flex-shrink:0}
 [data-institution="sm"] .opcion figure{margin:3px auto}
 [data-institution="sm"] article .adaptada{font:500 12px/1.4 "Segoe UI",Arial,sans-serif;color:var(--sub)}
 [data-institution="sm"] #claves .overline{line-height:1.55;letter-spacing:1px}
+
+header .bar .ir-temas{display:flex;align-items:center;gap:7px;font:600 14px/1.2 "Segoe UI",Arial,sans-serif;color:var(--blue);margin:0 20px 0 0;white-space:nowrap}
+.ir-temas svg{width:18px;height:18px;stroke:currentColor;stroke-width:2;fill:none}
+.ir-temas:hover{text-decoration:underline}
+@media(max-width:760px){header .bar .ir-temas{margin:0 12px 0 auto;font-size:13px;gap:5px}header .bar .ir-temas span{display:none}}
+@media(max-width:390px){header .bar .ir-temas svg{display:none}header .bar:has(.ir-temas) .brand{font-size:16px;gap:5px}header .bar:has(.ir-temas) .mark{width:26px}}
+.ir-temas .breve{display:none}@media(max-width:760px){.ir-temas .breve{display:inline}}

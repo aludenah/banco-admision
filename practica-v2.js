@@ -13,3 +13,24 @@
   });
  }
 })();
+
+// El índice se comparte con el buscador. El curso y el tema solo se guardan como metadatos.
+;(()=>{
+ const url=new URL('../../temas/',location.href);
+ const exam=location.pathname.split('/').filter(x=>x&&x!=='index.html').slice(-2).join('/');
+ const control=document.querySelector('header #theme');
+ if(control&&window===window.top){
+  const link=document.createElement('a');
+  link.className='ir-temas';
+  link.href=url;
+  link.setAttribute('aria-label','Buscar por tema');
+  link.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>Buscar por tema</span><b class="breve">Temas</b>';
+  control.before(link);
+ }
+ fetch(new URL('indice.json',url)).then(r=>r.json()).then(({temas,examenes})=>{
+  for(const [id,i] of examenes[exam]?.[1]||[]){
+   const article=document.getElementById(id);
+   if(article)[article.dataset.curso,article.dataset.tema]=temas[i];
+  }
+ }).catch(()=>{ /* La lectura sigue disponible sin conexión. */ });
+})();

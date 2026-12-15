@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>San Marcos 2026-II · Área B · Ciencias Básicas</title>
+<meta name="description" content="San Marcos 2026-II · Área B · Ciencias Básicas. Selección parcial · 21 preguntas. Practica por curso y marca tus respuestas.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%232750dd'/%3E%3Cpath fill='white' d='M5 8q7 0 12 4v17q-5-4-12-4zm26 0q-7 0-12 4v17q5-4 12-4z'/%3E%3C/svg%3E">
+<script>try { if(localStorage.getItem('banco-tema')==='oscuro') document.documentElement.dataset.theme='dark' } catch {}</script>
+<style>
+*{box-sizing:border-box}
+:root{
+ --blue:#2458dc;--ink:#121f3d;--sub:#64718a;--line:#dee4ed;--paper:#fff;--hover:#f5f8fd;
+ --wash:#edf3ff;--sky:#e2edff;--outline:#4876cc;--light:#fafcff;--shade:#c8dcff;
+ --glass:#9dbef9;--shadow:#769fe7;--ghost:#e7efff;--focus:#5688f4;--brand:#2458dc;
+ font:16px/1.5 Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper)
+}
+:root[data-theme=dark]{
+ color-scheme:dark;--paper:#101727;--ink:#eff4ff;--sub:#adbbd4;--line:#303d55;--blue:#8cb1ff;
+ --wash:#1b2a45;--sky:#20355b;--outline:#87a9ee;--light:#233e6b;--shade:#284b80;
+ --glass:#3c609c;--shadow:#577ab2;--ghost:#203356;--hover:#1a2943;--brand:#7ba6ff
+}
+body,h1,h2,p{margin:0}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+a,button,select,input{font:inherit;color:inherit}
+button,a,select{cursor:pointer;-webkit-tap-highlight-color:transparent}
+button{background:none;border:0;padding:0}
+button,a{touch-action:manipulation}
+a{text-decoration:none}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+[hidden]{display:none!important}
+svg{display:block;flex-shrink:0}
+.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(1136px,90%);margin-inline:auto}
+.flex,.brand,.tab,.square,.tools,.search,.sort,.views,.link,.footnote{display:flex;align-items:center}
+header{border-bottom:1px solid var(--line)}
+.bar{height:76px;justify-content:space-between;position:relative}
+.brand{font-size:24px;letter-spacing:-1.05px;font-weight:750;gap:10px;line-height:1}
+.brand b{color:var(--blue);font-weight:inherit}
+.mark{color:var(--brand);width:39px;height:39px}
+nav{position:absolute;inset:0 auto 0 50%;transform:translateX(-50%);gap:32px}
+.tab{position:relative;height:100%;color:var(--sub);gap:9px;font-size:15px;font-weight:550;padding:0 5px}
+.tab[aria-current],.tab:hover,.link,.square:hover{color:var(--blue)}
+.tab[aria-current]:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:3px;border-radius:3px 3px 0 0;background:currentColor}
+.square{height:40px;width:40px;border-radius:9px;justify-content:center;color:var(--sub)}
+.square:hover{background:var(--hover)}
+#theme{color:var(--ink);border:1px solid var(--line);border-radius:50%}
+#theme .icon{width:19px}
+[data-theme=dark] .moon,:root:not([data-theme=dark]) .sun{display:none}
+main{flex:1;display:flex;flex-direction:column}
+.hero{margin:36px 0 32px;min-height:230px;position:relative;isolation:isolate;overflow:hidden;border-radius:21px;background:linear-gradient(108deg,var(--wash) 30%,var(--sky));display:flex;align-items:center;padding:40px 4%}
+.hero-copy{z-index:1}
+.overline{display:flex;align-items:center;gap:10px;letter-spacing:1.55px;color:var(--blue);font-size:11.5px;font-weight:700;text-transform:uppercase}
+.overline:before{content:"";width:24px;height:2px;background:currentColor}
+h1{font-size:clamp(30px,3.72vw,49px);letter-spacing:-.052em;line-height:1.14;margin:14px 0 11px;font-weight:730}
+.hero p{font-size:clamp(16px,1.55vw,20px);letter-spacing:-.025em;color:var(--sub)}
+.hero strong{color:var(--blue);font-weight:650}
+.campus{width:49%;position:absolute;bottom:-1px;right:0;z-index:-1;color:var(--outline)}
+.tools{gap:14px}
+.search,.sort,.views{height:48px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.search{width:min(42%,418px);gap:11px;padding:0 10px 0 16px;color:var(--sub);margin-right:auto}
+.search:focus-within,.sort:focus-within{border-color:var(--focus);box-shadow:0 0 0 3px var(--ghost)}
+.search input{min-width:0;flex:1;height:100%;padding:0;background:transparent;border:none;outline:none;color:var(--ink);font-size:15px}
+input::placeholder{color:var(--sub);opacity:1}
+input::-webkit-search-cancel-button{display:none}
+#clear{width:29px;height:29px}
+.sort{position:relative;font-weight:500;font-size:14px;color:var(--ink)}
+.sort select{border:0;background:transparent;appearance:none;height:100%;padding:0 38px 0 43px;outline:none}
+.sort .icon{position:absolute;left:15px;pointer-events:none;width:19px}
+.sort .down{left:auto;right:13px;width:16px}
+.views{padding:4px;gap:2px}
+.views .square{height:38px;width:40px;border-radius:8px}
+.views .square[aria-pressed=true]{background:var(--ghost);color:var(--blue)}
+#catalog{display:flex;flex-direction:column;flex:1}
+.empty{flex:1;text-align:center;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:58px 10px 84px}
+.art{width:144px;height:112px;color:var(--outline);margin-bottom:16px}
+.empty h2{font-size:21px;letter-spacing:-.035em;font-weight:650}
+.empty p{font-size:15px;color:var(--sub);margin-top:7px;text-wrap:balance}
+.link{color:var(--blue);gap:6px;font-weight:550;font-size:14px;margin-top:15px}
+.link:hover{text-decoration:underline}
+footer{color:var(--sub);font-size:13px}
+.foot{border-top:1px solid var(--line);min-height:78px;justify-content:space-between;gap:15px}
+.footnote{gap:8px}
+.footnote .icon{width:16px;height:16px}
+#results{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,345px),1fr));gap:18px;margin:32px 0}
+#results.list{grid-template-columns:1fr;gap:10px}
+.exam{transition:border-color .15s,background .15s;border:1px solid var(--line);border-radius:15px;padding:16px;justify-content:space-between;gap:12px}
+.exam:hover{border-color:var(--outline);background:var(--hover)}
+.exam a{flex:1;font-size:21px;font-weight:650;letter-spacing:-.02em}
+.exam a:hover{color:var(--blue)}
+.exam small{display:block;margin-top:4px;font-size:14px;font-weight:400;color:var(--sub)}
+.exam button[aria-pressed=true]{color:var(--blue)}
+.exam button[aria-pressed=true] svg{fill:currentColor}
+@media(max-width:980px){
+ .hero{min-height:200px;margin:28px 0}.overline{font-size:10px;letter-spacing:1px}.campus{width:47%}
+}
+@media(max-width:760px){
+ .bar{height:auto;flex-wrap:wrap;padding-top:16px}.brand{font-size:21px}.mark{width:34px}
+ nav{order:3;position:static;transform:none;flex-basis:100%;height:52px;margin-top:7px;justify-content:space-evenly;gap:0}
+ .tab{font-size:14px;justify-content:center;flex:1}
+ #theme{width:36px;height:36px}
+ .hero{min-height:0;padding:26px 0 0;flex-direction:column;text-align:center;gap:6px;border-radius:16px;margin:22px 0}
+ .overline{justify-content:center;font-size:clamp(8px,2.24vw,11px);letter-spacing:1px}.overline:before{display:none}
+ .hero h1{font-size:clamp(22px,6.95vw,36px);margin:9px 0 6px}
+ .hero p{font-size:clamp(14px,3.6vw,17px)}
+ .campus{width:min(103%,430px);position:relative;margin-bottom:-1px;margin-top:-4px}
+ .tools{flex-wrap:wrap;gap:12px}
+ .search{width:100%}.search input{font-size:16px}
+ .sort,.views{height:43px;border-radius:10px}.views .square{height:33px}.sort{margin-right:auto;font-size:13px}
+ .empty{padding:40px 0 55px}.empty h2{font-size:19px}.empty p{font-size:14px;max-width:330px}
+ .art{width:121px;height:94px;margin-bottom:12px}
+ .foot{font-size:12px;min-height:64px}
+}
+@media(max-width:355px){.tools{gap:8px}.views .square{width:32px}.sort select{padding-left:32px;padding-right:30px}.sort .icon{left:7px}.sort .down{left:auto;right:8px}.foot{font-size:11px}}
+
+.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:0 0 40px}
+.choice{display:flex;align-items:center;gap:20px;padding:32px 28px;border-radius:18px;border:1px solid var(--line);transition:border-color .15s,background .15s}
+.choice:hover,.choice:focus-visible{border-color:var(--outline);background:var(--hover)}
+.choice .symbol{display:grid;place-items:center;width:68px;height:68px;flex:none;border-radius:18px;color:var(--blue);background:var(--wash)}
+.symbol svg{width:39px;height:39px;stroke-width:1.45}
+.choice strong{display:block;letter-spacing:-.04em;font-size:clamp(24px,2.3vw,30px);line-height:1.2}
+.choice small{display:block;font-size:16px;color:var(--sub);margin-top:5px}
+.choice .arrow{color:var(--blue);margin-left:auto;width:24px;height:24px}
+#change{margin:0 0 20px;align-self:flex-start;min-height:30px}
+#title:focus{outline:none}
+@media(max-width:950px){
+ .choice{padding:24px 18px;gap:14px}.choice small{font-size:14px}
+ .choice .symbol{height:56px;width:56px;border-radius:15px}.symbol svg{width:33px;height:33px}
+}
+@media(max-width:760px){
+ .choices{grid-template-columns:1fr;gap:14px;margin-bottom:28px}.choice{padding:21px 18px}
+ .choice small{margin-top:3px}#change{margin-bottom:14px}.choice .arrow{width:20px}
+}
+@media(max-width:375px){
+ .choice{padding:17px 12px;gap:11px}.choice small{font-size:13px}
+ .choice .symbol{width:45px;height:45px;border-radius:12px}.symbol svg{width:28px;height:28px}
+}
+
+/* Portada y navegación de universidades */
+.brand{font-size:22px;letter-spacing:-.9px}
+#catalog[data-university="sm"],.school.sm,body[data-institution="sm"]{
+ --blue:#992744;--wash:#fff2ee;--sky:#ffe2cc;--outline:#ae4655;--light:#fffaf3;--shade:#ffd3b8;--glass:#ea9c83;--shadow:#d47869;--ghost:#ffebe2;--hover:#fffbf9;--focus:#c94766
+}
+[data-theme=dark] #catalog[data-university="sm"],[data-theme=dark] .school.sm,[data-theme=dark] body[data-institution="sm"]{
+ --blue:#ffa49e;--wash:#382230;--sky:#532933;--outline:#f49e9b;--light:#43293a;--shade:#753748;--glass:#b55d64;--shadow:#d88480;--hover:#362531;--ghost:#532b38;--focus:#ffaaa6
+}
+#catalog[data-university="home"] .hero,#catalog[data-university="saved"] .hero{min-height:0;background:none;margin:clamp(38px,7vh,80px) 0 32px;padding:0}
+#catalog[data-university="home"] .overline,#catalog[data-university="home"] .campus,#catalog[data-university="saved"] .campus{display:none}
+#catalog[data-university="home"] .hero-copy{margin:auto;text-align:center}
+#catalog[data-university="home"] h1{margin-top:0;font-size:clamp(29px,3.6vw,46px)}
+#catalog[data-university="home"] .hero p{font-size:clamp(16px,1.55vw,19px)}
+#universities{gap:26px;max-width:1020px;margin:0 auto 52px;width:100%}
+.school{position:relative;display:flex;flex-direction:column;isolation:isolate;border:1px solid var(--line);border-radius:23px;overflow:hidden;background:var(--paper);transition:transform .18s,border-color .18s,box-shadow .18s}
+.school:hover,.school:focus-visible{transform:translateY(-3px);border-color:var(--outline);box-shadow:0 14px 34px #15305110}
+.school-sky{padding:14px 8px 0;display:flex;align-items:flex-end;justify-content:center;background:linear-gradient(145deg,var(--wash),var(--sky));color:var(--outline);border-bottom:1px solid var(--line)}
+.school-sky svg{width:98%}
+.school.uni .school-sky svg{transform:translateX(-4.5%)}
+.school-copy{position:relative;padding:25px 28px 27px}
+.school h2{font-size:clamp(26px,2.5vw,32px);letter-spacing:-.045em;line-height:1.18}
+.school-copy p{margin-top:5px;font-size:15px;color:var(--sub);line-height:1.35}
+.school .forward{position:absolute;right:24px;top:21px;display:grid;place-items:center;border-radius:50%;width:40px;height:40px;color:var(--blue);background:var(--wash)}
+.school:hover .forward,.school:focus-visible .forward{background:var(--blue);color:var(--paper)}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:19px;color:var(--blue);font-size:13px;font-weight:650}
+.tags span{border-radius:7px;background:var(--wash);padding:5px 11px}
+#catalog[data-university=sm] #results:not(.list){grid-template-columns:repeat(auto-fill,minmax(min(100%,385px),1fr))}
+#catalog[data-university=sm] .overline{line-height:1.5}
+#change{order:-1;margin:23px 0 -14px;z-index:1}
+#change + .tools{margin-top:0}
+#catalog[data-university="sm"] h1{font-size:clamp(27px,3.35vw,43px)}
+@media (min-width:761px) and (max-width:920px){
+ .school-copy{padding:20px}.school .forward{width:32px;height:32px;right:18px;top:15px}.school-copy p{font-size:13px}
+ .brand{font-size:19px}
+ #catalog[data-university="sm"] .hero-copy{width:55%}
+}
+@media(max-width:760px){
+ .brand{font-size:20px}
+ #universities{gap:15px;margin-bottom:29px;max-width:460px}
+ #catalog[data-university="home"] .hero,#catalog[data-university="saved"] .hero{margin:28px 0 23px}
+ #catalog[data-university="home"] h1{font-size:clamp(24px,6.4vw,31px)}
+ .school{border-radius:17px}
+ .school-sky{padding:6px 0 0}.school-sky svg{max-height:119px;width:min(100%,312px)}
+ .school-copy{padding:15px 18px 16px}
+ .school h2{font-size:24px}.school-copy p{font-size:13.25px;margin-top:5px}
+ .school .forward{width:29px;height:29px;right:15px;top:13px}
+ .school .arrow{width:17px;height:17px}
+ .tags{margin-top:10px;font-size:12px}.tags span{padding:3px 9px}
+ #change{margin:13px 0 -7px}
+ #catalog[data-university="sm"] h1{font-size:clamp(23px,6.5vw,33px)}
+ #catalog[data-university="sm"] .overline{padding-inline:10px}
+ .hero-copy{padding-inline:8px}
+}
+@media(max-width:400px){
+ .school .school-copy p{font-size:12.2px}
+ .foot{flex-wrap:wrap;gap:6px 10px;padding-block:14px;font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.school{transition:none}.school:hover,.school:focus-visible{transform:none}}
+
+#return{align-self:flex-start;margin:20px 0;min-height:28px}
+.introduction{background:linear-gradient(113deg,var(--wash),var(--sky));border-radius:20px;padding:35px 38px;display:flex;gap:20px;align-items:center;justify-content:space-between}
+.introduction h1{font-size:clamp(30px,3vw,40px);margin:9px 0 6px}
+.introduction p{font-size:16px}
+
+
+.caption{color:var(--sub);font-size:14px;line-height:1.55;margin:15px 2px 25px}
+.finder,.options{display:flex;gap:12px;align-items:center}
+.options{gap:6px;flex-wrap:wrap}.options button{padding:10px 15px;min-height:42px;border-radius:10px;color:var(--sub);font-size:14px;font-weight:600}
+.options button:hover{color:var(--blue);background:var(--hover)}.options button[aria-pressed=true]{color:var(--blue);background:var(--wash)}
+#message{margin-top:20px;color:var(--blue);font-weight:650;font-size:16px}
+.directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:25px 0}
+.block{border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.head{padding:19px 23px;background:var(--wash)}
+.head h2{font-size:23px;letter-spacing:-.04em;margin-top:2px}
+.kicker{color:var(--blue);font-size:12.5px;font-weight:600}.kicker span{padding:0 3px}
+.block ul{list-style:none;margin:0;padding:0 22px}
+.block li{min-height:76px;padding:15px 1px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.block li:not([hidden]) ~ li:not([hidden]){border-top:1px solid var(--line)}
+.block strong{font-size:16px;font-weight:650;letter-spacing:-.02em}
+.block small{display:block;font-size:13px;color:var(--sub);margin-top:2px;line-height:1.4}
+.numbers{text-align:right;flex:none;font-variant-numeric:tabular-nums}
+.numbers b{font-size:16px;color:var(--blue)}
+#toplink{align-self:flex-start;margin:0 0 25px}
+@media(max-width:980px){
+ .finder{flex-direction:column;align-items:flex-start}.search{width:100%}
+ .introduction{padding:25px}
+}
+@media(max-width:760px){
+ #return{margin:13px 0;font-size:13px}
+ .introduction{flex-direction:column;padding:21px 18px;align-items:stretch;gap:15px;border-radius:16px}
+ .introduction h1{font-size:29px}.introduction p{font-size:14px}.introduction .overline{justify-content:flex-start;font-size:10px}
+ .caption{font-size:13px;margin:12px 1px 18px}
+ .options{display:flex;justify-content:space-between;width:100%;gap:1px}
+ .options button{font-size:clamp(11px,3.25vw,14px);padding:8px 2vw;min-height:40px}
+ .directory{grid-template-columns:minmax(0,1fr);gap:16px;margin-top:16px}.head{padding:14px 16px}.head h2{font-size:21px}
+ .block ul{padding:0 15px}.block li{padding:12px 0;min-height:69px}
+ .block strong,.numbers b{font-size:15px}.block small{font-size:12.5px}.block .numbers small{font-size:12px}
+}
+@media(max-width:350px){.options button{font-size:11px;padding:7px 4px}}
+@media print{header,footer,.finder,.link,.directory{display:block}.block{margin:12px 0;break-inside:avoid}.block li{min-height:0;padding:4px}}
+main.wrap{max-width:910px;--accent:var(--blue);display:block;padding-bottom:36px}
+.introduction{position:relative;overflow:hidden}.introduction h1{letter-spacing:-.045em;line-height:1.1}.introduction p{font-weight:600}
+.progressbox{border-left:1px solid var(--outline);padding:6px 0 6px 24px;min-width:180px;line-height:1.2;font-size:14px;color:var(--blue)}
+.progressbox b{font-size:28px;display:block;margin-bottom:5px}
+#panel{position:sticky;top:0;z-index:4;background:var(--paper);padding:12px 0;border-bottom:1px solid var(--line)}
+.filters{display:grid;grid-template-columns:1fr 1fr auto;gap:10px}
+.filters select,.filters input,.filters button{width:100%;min-width:0;border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:10px 14px;font-size:15px}
+.filters button{background:var(--wash);font-weight:600;color:var(--blue);border-color:transparent}
+#panel small{display:block;margin:8px 2px 0;color:var(--sub)}
+#bar{height:3px;background:var(--blue);transition:width .2s;position:absolute;bottom:-2px}
+article,aside{border:1px solid var(--line);border-radius:18px;margin:20px 0;padding:clamp(16px,3.8vw,34px);scroll-margin-top:145px;overflow-wrap:anywhere;line-height:1.63;font-size:17px}
+article:target{border-color:var(--blue)}aside{background:var(--hover)}aside h2{margin-bottom:16px;letter-spacing:-.03em;font-size:20px;color:var(--blue)}
+article h2{font-size:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 17px;color:var(--sub);font-weight:600;text-align:right;line-height:1.3}
+article h2 a{color:var(--blue);border-radius:8px;padding:7px 12px;background:var(--wash);white-space:nowrap}
+.stem{font-size:18px;line-height:1.6}.over{text-decoration:overline}br+br{line-height:.5}
+.plot{display:block;max-width:100%;height:auto;margin:22px auto;color:var(--ink);font-family:Arial,sans-serif}
+figure{margin:22px auto;max-width:610px;text-align:center}
+.bars{margin:14px auto;font-size:14px;text-align:right;font-variant-numeric:tabular-nums}
+.bars div{display:grid;grid-template-columns:108px 1fr 35px;align-items:center;gap:10px}
+figure i{display:inline-block;height:10px;border-radius:2px}figcaption span{display:inline-block;font-size:13px;margin-inline:8px}figcaption i{width:10px;margin-right:4px}
+.gridtab,.eq{max-width:100%;overflow:auto;margin:18px auto;text-align:center}.gridtab table{border-collapse:collapse;margin:auto;font-size:16px}.gridtab td,.gridtab th{padding:8px 13px;border:1px solid var(--line)}th{background:var(--wash)}
+math{font-size:1.18em}.eq math{font-size:1.33em}
+.choicesSM{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 4px}
+.choicesSM label{position:relative;min-width:0;display:flex;align-items:center;gap:12px;padding:10px 13px;border:1px solid var(--line);border-radius:12px;cursor:pointer;flex:1 0 100%;font-size:16.5px;line-height:1.48}
+.compact label{flex:1 1 130px}.choicesSM label:hover{border-color:var(--outline)}.choicesSM input{opacity:0;position:absolute;left:0}
+.choicesSM label:has(:focus-visible){outline:3px solid var(--focus)}
+.choicesSM label:has(:checked){background:var(--wash);border-color:var(--blue)}
+.choicesSM b{width:28px;height:28px;display:grid;place-items:center;flex:none;border-radius:50%;background:var(--hover);border:1px solid var(--line);font-size:14px}
+input:checked+b{color:var(--paper);background:var(--blue);border-color:var(--blue)}
+.actions{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-top:15px;font-size:14px}
+summary,.actions button,#toplink,#resetSM{color:var(--blue);font-weight:600;cursor:pointer}
+.actions button{color:var(--sub)}.actions button:disabled{opacity:.55;cursor:default}
+details p{padding-top:6px}#last{justify-content:space-between}#toplink{margin:0}.caption{margin-bottom:8px}#empty{padding:32px;text-align:center}
+@media(max-width:760px){.progressbox{display:flex;gap:6px;align-items:center;padding:0;border:0}.progressbox b{font-size:17px;margin:0}.filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 40px;gap:5px}.filters input,.filters button,.filters select{font-size:14px;padding:10px 6px}.filters button{font-size:0}.filters button:before{content:"↺";font-size:18px}article,aside{margin:14px 0;font-size:16px}article h2{font-size:13px}.stem{font-size:16.5px}.choicesSM label{padding:9px;font-size:15.5px;gap:9px}.compact label{flex-basis:110px}.gridtab td,.gridtab th{font-size:14px;padding:5px}.bars{font-size:12px}.bars div{grid-template-columns:93px 1fr 28px;gap:4px}.caption{font-size:13px}}
+@media print{#panel,.actions,header,footer,#last,#return,.progressbox{display:none}article{break-inside:avoid;border:none;padding:6px;font-size:12pt}main.wrap{width:100%}}
+@media(max-width:560px){.filters{grid-template-columns:1.25fr 1fr 38px}.filters input,.filters select{font-size:13px;padding-inline:4px}}
+#p23 .choicesSM:has(svg) label{flex:1 0 42%}#p23 .choicesSM:has(svg) span{width:88px;max-width:65%}
+@media(max-width:650px){.stem math{font-size:1em}.stem math:has(mfrac){display:inline-block;max-width:100%;overflow-x:auto;vertical-align:middle}.gridtab{font-size:13px}.gridtab table{min-width:100%}}
+
+</style>
+</head>
+<body data-institution="sm">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="docs" viewBox="0 0 24 24"><path d="M14 2.8H6a2 2 0 0 0-2 2V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h6M8 9h2"/></symbol>
+ <symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.8L5 21z"/></symbol>
+ <symbol id="magnify" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+</svg>
+<header>
+ <div class="bar flex wrap">
+  <a class="brand" href="../../#examenes" aria-label="Banco de exámenes, inicio">
+   <svg class="mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M5 5q8 0 14 5v22Q13 27 5 27zM35 5q-8 0-14 5v22q6-5 14-5z"/><path d="M1 10h2v20q10 0 16 5v2Q11 33 1 33zM39 10h-2v20q-10 0-16 5v2q8-4 18-4z"/><path d="M25 4v13l3-2 3 1V3z" fill="var(--paper)"/></svg>
+   <span>Banco de <b>exámenes</b></span>
+  </a>
+  <nav class="flex" aria-label="Secciones">
+   <a class="tab" href="../../#examenes" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#docs"/></svg>Exámenes</a>
+   <a class="tab" href="../../#guardados"><svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>Guardados</a>
+  </nav>
+  <button class="square" id="theme" aria-label="Activar modo oscuro">
+   <svg viewBox="0 0 24 24" class="icon moon" aria-hidden="true"><path d="M20.8 14a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg>
+   <svg viewBox="0 0 24 24" class="icon sun" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+  </button>
+ </div>
+</header>
+<main class="wrap">
+ <a id="return" class="link" href="../../#san-marcos">← Volver a ordinarios de San Marcos</a>
+ <section class="introduction"><div><div class="overline">Admisión ordinaria</div><h1>San Marcos 2026-II</h1><p>Área B · Ciencias Básicas · Selección parcial · 21 preguntas</p></div><div class="progressbox"><b id="count">0 / 21</b> respuestas marcadas</div></section>
+<p class="caption">8 de marzo de 2026 · Preguntas 80 a 100. Se conserva la numeración del cuadernillo. El ejemplar disponible comienza en la pregunta 11. Se han omitido las anotaciones manuscritas. Tus marcas se guardan en este navegador.</p>
+<div id="panel"><div class="filters"><select aria-label="Curso" id="course"><option value="">Todos los cursos</option><option value="Física">Física</option><option value="Química">Química</option><option value="Biología">Biología</option></select>
+<input type="search" id="find" aria-label="Buscar por número o palabra" placeholder="N.º o palabra"><button id="all" aria-label="Quitar filtros" title="Quitar filtros">Quitar filtros</button></div><small role="status" id="status"></small><div id="bar"></div></div>
+<p id="empty" hidden>Sin resultados. Prueba con otro número o curso.</p><article id="p80" data-n="80" data-subject="Física"><h2><a href="#p80">Pregunta 80</a><span>Física</span></h2><div class="stem">Desde la posición del punto A, una esfera de metal se libera sobre un carril, como se muestra en la figura. Si la altura sobre el suelo es h = 20 m, determine el tiempo que tarda la esfera en recorrer del punto B al punto C. <br> Dato: g = 10 m/s²<svg class="plot" role="img" aria-label="Rampa hasta B y caída desde una altura h hasta C" style="width:320px" viewBox="0 0 320 192" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" fill="none"><title>Rampa hasta B y caída desde una altura h hasta C</title><path d="M26 28Q45 108 105 108H140V170M10 170H310" /><path d="M140 100Q235 100 271 162" stroke-dasharray="4 4"/><circle cx="32" cy="20" r="9" fill="#419fd3" fill-opacity=".26"/><circle cx="140" cy="100" r="8" fill="#419fd3" fill-opacity=".26"/><circle cx="271" cy="162" r="8" fill="#419fd3" fill-opacity=".26"/><path d="M110 108v62m-4-7 4 7 4-7M106 115l4-7 4 7" /><text x="13" y="22" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >A</text><text x="142" y="84" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >B</text><text x="294" y="160" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >C</text><text x="97" y="143" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >h</text></svg></div><div role="radiogroup" aria-label="Alternativas de la pregunta 80" class="choicesSM compact"><label><input type="radio" name="p80" value="A"><b>A</b><span>2,5 s</span></label><label><input type="radio" name="p80" value="B"><b>B</b><span>1,5 s</span></label><label><input type="radio" name="p80" value="C"><b>C</b><span>2,0 s</span></label><label><input type="radio" name="p80" value="D"><b>D</b><span>1,8 s</span></label><label><input type="radio" name="p80" value="E"><b>E</b><span>1,0 s</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p81" data-n="81" data-subject="Física"><h2><a href="#p81">Pregunta 81</a><span>Física</span></h2><div class="stem">Aislado térmicamente, un bloque metálico se encuentra inicialmente a una temperatura de 25 °C. Al recibir una cantidad de calor ΔQ = 350 cal, su temperatura se eleva a 50 °C. Determine la cantidad de calor que debe suministrarse para que su temperatura se eleve de 25 °C a 100 °C.</div><div role="radiogroup" aria-label="Alternativas de la pregunta 81" class="choicesSM compact"><label><input type="radio" name="p81" value="A"><b>A</b><span>1400 cal</span></label><label><input type="radio" name="p81" value="B"><b>B</b><span>600 cal</span></label><label><input type="radio" name="p81" value="C"><b>C</b><span>1000 cal</span></label><label><input type="radio" name="p81" value="D"><b>D</b><span>1050 cal</span></label><label><input type="radio" name="p81" value="E"><b>E</b><span>800 cal</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p82" data-n="82" data-subject="Física"><h2><a href="#p82">Pregunta 82</a><span>Física</span></h2><div class="stem">Una tabla de plástico con densidad de 400 kg/m³ tiene un espesor de 15 cm. Cuando un nadador de 72 kg de masa está sobre ella, la tabla flota sumergida totalmente en un lago a nivel de la superficie, como muestra la figura. Determine el área de la tabla. <br> Dato: <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mrow><mi>a</mi><mi>g</mi><mi>u</mi><mi>a</mi></mrow></msub><mo>=</mo><mn>1000</mn></mrow><annotation encoding="application/x-tex">\rho_{agua}=1000</annotation></semantics></math></span> kg/m³<svg class="plot" role="img" aria-label="Nadador sobre una tabla sumergida de 15 cm de espesor" style="width:318px" viewBox="0 0 318 144" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" fill="none"><title>Nadador sobre una tabla sumergida de 15 cm de espesor</title><path d="M5 93H312V138H5Z" fill="#419fd3" fill-opacity=".26"/><rect x="54" y="93" width="180" height="25" fill="var(--card)"/><path d="M246 94v23m-4-5 4 5 4-5M242 99l4-5 4 5" /><text x="281" y="111" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >15 cm</text><circle cx="112" cy="20" r="12" fill="#419fd3" fill-opacity=".26"/><path d="M111 32L100 66Q96 90 112 90L201 91L205 80H158L147 66L124 68L126 43Z" fill="#419fd3" fill-opacity=".26"/><path d="M116 43L131 62L156 72M107 43L90 86H80" stroke-width="5"/></svg></div><div role="radiogroup" aria-label="Alternativas de la pregunta 82" class="choicesSM compact"><label><input type="radio" name="p82" value="A"><b>A</b><span>1,09 m²</span></label><label><input type="radio" name="p82" value="B"><b>B</b><span>0,90 m²</span></label><label><input type="radio" name="p82" value="C"><b>C</b><span>0,80 m²</span></label><label><input type="radio" name="p82" value="D"><b>D</b><span>1,80 m²</span></label><label><input type="radio" name="p82" value="E"><b>E</b><span>1,0 m²</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p83" data-n="83" data-subject="Física"><h2><a href="#p83">Pregunta 83</a><span>Física</span></h2><div class="stem">Un bloque de masa m = 3 kg se encuentra en reposo sobre una superficie horizontal rugosa. La fuerza F aplicada forma un ángulo de 37° con la horizontal, como muestra la figura. Si el coeficiente de fricción estático es <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>μ</mi><mi>s</mi></msub><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">\mu_s=\frac13</annotation></semantics></math></span>, determine la fuerza F mínima necesaria para mover el bloque. <br> Dato: g = 10 m/s²<svg class="plot" role="img" aria-label="Fuerza a 37 grados sobre el bloque" style="width:290px" viewBox="0 0 290 146" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" fill="none"><title>Fuerza a 37 grados sobre el bloque</title><path d="M12 117H280M24 117l-9 9 M34 117l-9 9 M44 117l-9 9 M54 117l-9 9 M64 117l-9 9 M74 117l-9 9 M84 117l-9 9 M94 117l-9 9 M104 117l-9 9 M114 117l-9 9 M124 117l-9 9 M134 117l-9 9 M144 117l-9 9 M154 117l-9 9 M164 117l-9 9 M174 117l-9 9 M184 117l-9 9 M194 117l-9 9 M204 117l-9 9 M214 117l-9 9 M224 117l-9 9 M234 117l-9 9 M244 117l-9 9 M254 117l-9 9 M264 117l-9 9 M274 117l-9 9" /><rect x="53" y="65" width="92" height="52" fill="#419fd3" fill-opacity=".26"/><path d="M145 91H272" stroke-dasharray="4 4"/><path d="M145 91L241 19l-11 2M241 19l-5 10" stroke="var(--accent)" stroke-width="2.6"/><path d="M181 91A36 36 0 0 0 174 69" /><text x="99" y="97" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >m</text><text x="255" y="23" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >F</text><text x="204" y="78" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >37°</text></svg></div><div role="radiogroup" aria-label="Alternativas de la pregunta 83" class="choicesSM compact"><label><input type="radio" name="p83" value="A"><b>A</b><span>7 N</span></label><label><input type="radio" name="p83" value="B"><b>B</b><span>8 N</span></label><label><input type="radio" name="p83" value="C"><b>C</b><span>12 N</span></label><label><input type="radio" name="p83" value="D"><b>D</b><span>10 N</span></label><label><input type="radio" name="p83" value="E"><b>E</b><span>9 N</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p84" data-n="84" data-subject="Física"><h2><a href="#p84">Pregunta 84</a><span>Física</span></h2><div class="stem">Un equipo de música actúa como una fuente puntual de sonido. A una distancia de 10 m, se registró un nivel de intensidad de 80 dB. Determine la potencia de la fuente del sonido. <br> Dato: I₀ = 10⁻¹² W/m²</div><div role="radiogroup" aria-label="Alternativas de la pregunta 84" class="choicesSM compact"><label><input type="radio" name="p84" value="A"><b>A</b><span>5π × 10⁻² W</span></label><label><input type="radio" name="p84" value="B"><b>B</b><span>2π × 10⁻² W</span></label><label><input type="radio" name="p84" value="C"><b>C</b><span>π × 10⁻² W</span></label><label><input type="radio" name="p84" value="D"><b>D</b><span>3π × 10⁻² W</span></label><label><input type="radio" name="p84" value="E"><b>E</b><span>4π × 10⁻² W</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p85" data-n="85" data-subject="Física"><h2><a href="#p85">Pregunta 85</a><span>Física</span></h2><div class="stem">La figura muestra un circuito eléctrico donde los valores de las resistencias se encuentran indicadas y las intensidades de corriente eléctrica son I₁ = 0,5 A, I₂ = 2 A. Si la fuente electromotriz es ε₁ = 14 V, determine el valor de la fuente electromotriz ε₂.<svg class="plot" role="img" aria-label="Circuito de tres ramas con dos fuentes" style="width:300px" viewBox="0 0 300 216" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" fill="none"><title>Circuito de tres ramas con dos fuentes</title><path d="M48 35V181H83M260 35V181M198 108H260M198 35v-17 34M206 26v18M206 35H260M198 181v-17 34M206 172v18M206 181H260" /><path d="M48 35h35l4-9 8 18 8-18 8 18 8-18 8 18 4-9H198" /><path d="M48 108h35l4-9 8 18 8-18 8 18 8-18 8 18 4-9H198" /><path d="M48 181h35l4-9 8 18 8-18 8 18 8-18 8 18 4-9H198" /><path d="M48 49Q24 64 40 88l-8-3M40 88v-9M165 94h35l-7-4M200 94l-7 4" stroke="var(--accent)" stroke-width="2.6"/><text x="108" y="19" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >4 Ω</text><text x="108" y="90" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >6 Ω</text><text x="108" y="208" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >2 Ω</text><text x="222" y="21" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >ε₁</text><text x="222" y="205" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >ε₂</text><text x="18" y="75" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >I₁</text><text x="178" y="80" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >I₂</text></svg></div><div role="radiogroup" aria-label="Alternativas de la pregunta 85" class="choicesSM compact"><label><input type="radio" name="p85" value="A"><b>A</b><span>15 V</span></label><label><input type="radio" name="p85" value="B"><b>B</b><span>16 V</span></label><label><input type="radio" name="p85" value="C"><b>C</b><span>14 V</span></label><label><input type="radio" name="p85" value="D"><b>D</b><span>18 V</span></label><label><input type="radio" name="p85" value="E"><b>E</b><span>10 V</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p86" data-n="86" data-subject="Física"><h2><a href="#p86">Pregunta 86</a><span>Física</span></h2><div class="stem">Desde la azotea de un edificio de 55 m de altura, se lanza verticalmente hacia arriba una esfera de metal de 0,2 kg de masa con velocidad v₀ = 30 m/s. Considerando que no experimenta fricción por el aire, determine la altura en que se encuentra la esfera respecto del suelo cuando su energía cinética es de 40 J. <br> Dato: g = 10 m/s²</div><div role="radiogroup" aria-label="Alternativas de la pregunta 86" class="choicesSM compact"><label><input type="radio" name="p86" value="A"><b>A</b><span>80 m</span></label><label><input type="radio" name="p86" value="B"><b>B</b><span>70 m</span></label><label><input type="radio" name="p86" value="C"><b>C</b><span>60 m</span></label><label><input type="radio" name="p86" value="D"><b>D</b><span>90 m</span></label><label><input type="radio" name="p86" value="E"><b>E</b><span>85 m</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p87" data-n="87" data-subject="Química"><h2><a href="#p87">Pregunta 87</a><span>Química</span></h2><div class="stem">Químicamente, la bilirrubina está compuesta por un ácido carboxílico tetrapirrólico. Una de sus funciones es ser un vehículo para la evacuación del producto de la degradación del grupo hemo de la hemoglobina, a través de heces y orina. Su fórmula molecular es C₃₃H₃₆N₄O₆. <svg class="plot" role="img" aria-label="Estructura de la bilirrubina" style="width:420px" viewBox="0 0 420 348" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" fill="none"><title>Estructura de la bilirrubina</title><path d="M61 83 70 48 108 48 118 83 101 95M81 95L61 83M74 53H104M70 48L45 30M108 48L128 32M111 52L131 36M60 80L37 94M64 85L41 99M118 83L143 101V138M114 88L138 104M143 138L110 159 119 196 157 196 167 170M118 161L143 145M125 190H152M110 159L88 151M119 196L100 221 118 250 101 272M99 269L117 284M102 265L120 280M101 272H72M157 196L185 215 213 196 246 211 271 181 250 151H226M210 171L213 196M219 193L245 205M265 181L248 157M246 211L241 243 215 257 220 285M220 282L241 295M217 287L238 300M220 285L196 297M271 181L293 192M250 151L277 116H309M279 121H310M309 116L319 81H357L367 116 349 128M327 128L309 116M319 81L302 60M357 81L373 62M361 84L378 66M366 113H390M366 119H390M315 110L322 88" /><text x="34" y="27" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >H₃C</text><text x="146" y="33" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >CH₂</text><text x="26" y="104" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >O</text><text x="91" y="104" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >N</text><text x="91" y="120" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >H</text><text x="166" y="155" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >NH</text><text x="69" y="155" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >H₃C</text><text x="130" y="294" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >O</text><text x="58" y="278" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >HO</text><text x="211" y="162" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >N</text><text x="211" y="146" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >H</text><text x="255" y="306" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >O</text><text x="181" y="304" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >HO</text><text x="311" y="202" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >CH₃</text><text x="339" y="135" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >N</text><text x="339" y="152" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >H</text><text x="291" y="56" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >H₃C</text><text x="393" y="62" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >CH₂</text><text x="401" y="121" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >O</text><text x="210" y="338" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >Bilirrubina</text></svg> En relación con las características químicas de la bilirrubina, ¿qué afirmación o afirmaciones son correctas? <br> I. En la estructura, se observan dos grupos carboxilos. <br> II. Es un compuesto químico que presenta un carbono quiral. <br> III. Cada uno de sus anillos pirrólicos tiene un par de electrones libres.</div><div role="radiogroup" aria-label="Alternativas de la pregunta 87" class="choicesSM compact"><label><input type="radio" name="p87" value="A"><b>A</b><span>Solo I</span></label><label><input type="radio" name="p87" value="B"><b>B</b><span>Solo III</span></label><label><input type="radio" name="p87" value="C"><b>C</b><span>I y II</span></label><label><input type="radio" name="p87" value="D"><b>D</b><span>I y III</span></label><label><input type="radio" name="p87" value="E"><b>E</b><span>II y III</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p88" data-n="88" data-subject="Química"><h2><a href="#p88">Pregunta 88</a><span>Química</span></h2><div class="stem">Los dispositivos electrónicos portátiles, como los teléfonos celulares o las tabletas, demandan mayor energía que los convencionales; por ello, se utiliza una batería de ion Li⁺ que produce mayores voltajes que una pila típica alcalina. De manera similar, los marcapasos cardiacos funcionan con baterías de «botón» de litio-cromato de plata. Según la reacción en la celda: <br> 2 Li⁰₍ₛ₎ + Ag₂CrO₄₍ₛ₎ → Li₂CrO₄₍ₛ₎ + 2 Ag⁰₍ₛ₎, <br> determine el valor de verdad (V o F) de las siguientes proposiciones: <br> I. El ánodo está formado por el litio metálico. <br> II. Se genera un potencial de celda equivalente a 3,5 V. <br> III. La reacción es espontánea y el flujo de electrones va del cátodo hacia el ánodo. <br> Datos: <br> <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mrow><mi mathvariant="normal">L</mi><mi mathvariant="normal">i</mi></mrow><mrow><mo stretchy="false">(</mo><mi>a</mi><mi>c</mi><mo stretchy="false">)</mo></mrow><mo>+</mo></msubsup><mo>+</mo><mn>1</mn><msup><mi>e</mi><mo>−</mo></msup><mo>→</mo><msubsup><mrow><mi mathvariant="normal">L</mi><mi mathvariant="normal">i</mi></mrow><mrow><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo></mrow><mn>0</mn></msubsup></mrow><annotation encoding="application/x-tex">\mathrm{Li}^+_{(ac)} + 1e^- \to \mathrm{Li}^0_{(s)}</annotation></semantics></math></span> E° = −3,05 V <br> <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">A</mi><msub><mi mathvariant="normal">g</mi><mn>2</mn></msub><mi mathvariant="normal">C</mi><mi mathvariant="normal">r</mi><msub><mi mathvariant="normal">O</mi><mn>4</mn></msub></mrow><mrow><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo></mrow></msub><mo>+</mo><mn>2</mn><msup><mi>e</mi><mo>−</mo></msup><mo>→</mo><mn>2</mn><msubsup><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">g</mi></mrow><mrow><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo></mrow><mn>0</mn></msubsup><mo>+</mo><msup><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">r</mi><msub><mi mathvariant="normal">O</mi><mn>4</mn></msub></mrow><mrow><mn>2</mn><mo>−</mo></mrow></msup></mrow><annotation encoding="application/x-tex">\mathrm{Ag_2CrO_4}_{(s)} + 2e^- \to 2\mathrm{Ag}^0_{(s)} + \mathrm{CrO_4}^{2-}</annotation></semantics></math></span> E° = +0,45 V</div><div role="radiogroup" aria-label="Alternativas de la pregunta 88" class="choicesSM compact"><label><input type="radio" name="p88" value="A"><b>A</b><span>VFV</span></label><label><input type="radio" name="p88" value="B"><b>B</b><span>VVV</span></label><label><input type="radio" name="p88" value="C"><b>C</b><span>VVF</span></label><label><input type="radio" name="p88" value="D"><b>D</b><span>VFF</span></label><label><input type="radio" name="p88" value="E"><b>E</b><span>FFV</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p89" data-n="89" data-subject="Química"><h2><a href="#p89">Pregunta 89</a><span>Química</span></h2><div class="stem">El ácido salicílico ha sido utilizado desde la antigüedad para el control del dolor artrítico. Posteriormente, el ácido acetil salicílico, conocido como aspirina, fue sintetizado a partir del ácido salicílico y el anhídrido acético, y tiene un efecto más potente que el primer compuesto. <svg class="plot" role="img" aria-label="Reacción del ácido salicílico con anhídrido acético" style="width:550px" viewBox="0 0 550 113" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" fill="none"><title>Reacción del ácido salicílico con anhídrido acético</title><path d="M55 40l22 13v26l-22 13-22-13V53Z M55 40V24" /><circle cx="55" cy="66" r="15" /><path d="M312 40l22 13v26l-22 13-22-13V53Z M312 40V24" /><circle cx="312" cy="66" r="15" /><path d="M33 53L21 39M165 73H182M189 62V48M193 62V48M199 73H221M246 57H275l-7-4M275 64H246l7 4M334 53H350M322 14H337M461 55H482M490 46V32M494 46V32M492 65V80" /><text x="55" y="18" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >COOH</text><text x="16" y="35" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >HO</text><text x="110" y="66" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >+</text><text x="151" y="78" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >CH₃</text><text x="191" y="78" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >C</text><text x="191" y="44" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >O</text><text x="218" y="92" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >2</text><text x="230" y="78" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >O</text><text x="312" y="19" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >O</text><text x="366" y="19" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >COOCH₃</text><text x="375" y="58" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >COOH</text><text x="414" y="65" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >+</text><text x="445" y="60" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >CH₃</text><text x="492" y="60" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >C</text><text x="492" y="27" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >O</text><text x="494" y="96" text-anchor="middle" fill="currentColor" stroke="none" font-size="15" >OH</text><path d="M135 31Q119 61 135 91M207 31Q223 61 207 91" /></svg> Según la ecuación química, seleccione la afirmación correcta.</div><div role="radiogroup" aria-label="Alternativas de la pregunta 89" class="choicesSM"><label><input type="radio" name="p89" value="A"><b>A</b><span>El ácido salicílico es un ácido débil, aromático y diprótico.</span></label><label><input type="radio" name="p89" value="B"><b>B</b><span>El ácido salicílico tiene un grupo hidroxilo en el carbono 1.</span></label><label><input type="radio" name="p89" value="C"><b>C</b><span>Para formar aspirina, se rompe el enlace –OH del carboxilo del ácido salicílico.</span></label><label><input type="radio" name="p89" value="D"><b>D</b><span>La fórmula molecular del anhídrido acético es C₄H₆O₃.</span></label><label><input type="radio" name="p89" value="E"><b>E</b><span>La aspirina presenta 6 carbonos de geometría planar con ángulos de 120°.</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p90" data-n="90" data-subject="Química"><h2><a href="#p90">Pregunta 90</a><span>Química</span></h2><div class="stem">En el laboratorio, se prepara 1 L de una solución con 4 g de hidróxido de sodio. Si trasvasamos 1 mL de esta solución a una fiola (recipiente graduado) y adicionamos agua hasta completar los 500 mL, ¿cuál será el pH de esta nueva solución? Datos: Masa atómica: Na = 23, O = 16, H = 1</div><div role="radiogroup" aria-label="Alternativas de la pregunta 90" class="choicesSM compact"><label><input type="radio" name="p90" value="A"><b>A</b><span>10,3</span></label><label><input type="radio" name="p90" value="B"><b>B</b><span>3,7</span></label><label><input type="radio" name="p90" value="C"><b>C</b><span>11,0</span></label><label><input type="radio" name="p90" value="D"><b>D</b><span>13,0</span></label><label><input type="radio" name="p90" value="E"><b>E</b><span>3,0</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p91" data-n="91" data-subject="Química"><h2><a href="#p91">Pregunta 91</a><span>Química</span></h2><div class="stem">La fotosíntesis es un proceso realizado en las partes verdes de las plantas, que, en la fase oscura de la reacción, genera glucosa. Dicho proceso se representa mediante la ecuación química: _ <br> CO₂(g) + H₂O₍ₗ₎ ⇌ C₆H₁₂O₆₍ₛ₎ + O₂₍g₎; ΔH° = +2800 kJ/mol <br> Respecto del sistema en equilibrio mostrado, señale la alternativa correcta.</div><div role="radiogroup" aria-label="Alternativas de la pregunta 91" class="choicesSM"><label><input type="radio" name="p91" value="A"><b>A</b><span>Un aumento de la temperatura incrementa el valor de la constante de equilibrio.</span></label><label><input type="radio" name="p91" value="B"><b>B</b><span>La disminución de la temperatura y adición de agua favorecen la síntesis de glucosa.</span></label><label><input type="radio" name="p91" value="C"><b>C</b><span>La formación de glucosa es una reacción redox y exotérmica.</span></label><label><input type="radio" name="p91" value="D"><b>D</b><span>Una mol de glucosa implica que, en condiciones normales, se produzca 22,4 L de oxígeno.</span></label><label><input type="radio" name="p91" value="E"><b>E</b><span>Al disminuir la concentración de oxígeno, aumenta la formación de reactantes.</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p92" data-n="92" data-subject="Química"><h2><a href="#p92">Pregunta 92</a><span>Química</span></h2><div class="stem">Un hidróxido es una función oxigenada formada a partir de un óxido básico más agua. Cierto óxido básico de estructura [MO₂], al reaccionar con el agua, forma su respectivo hidróxido [M(OH)₄]. Al respecto, para 420 gramos de hidróxido formado, determine el valor de verdad (V o F) de las siguientes proposiciones: <br> I. Se forman 3,6 mol de producto. <br> II. Se necesitan 130 gramos de agua. <br> III. Su disociación forma 18 moles de iones totales. <br> Dato: Masa molar del hidróxido (g/mol) = 116 <br> Log 2 = 0,30</div><div role="radiogroup" aria-label="Alternativas de la pregunta 92" class="choicesSM compact"><label><input type="radio" name="p92" value="A"><b>A</b><span>VVV</span></label><label><input type="radio" name="p92" value="B"><b>B</b><span>VVF</span></label><label><input type="radio" name="p92" value="C"><b>C</b><span>VFV</span></label><label><input type="radio" name="p92" value="D"><b>D</b><span>FFV</span></label><label><input type="radio" name="p92" value="E"><b>E</b><span>VFF</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p93" data-n="93" data-subject="Química"><h2><a href="#p93">Pregunta 93</a><span>Química</span></h2><div class="stem">El dosaje etílico se basa en una reacción redox. En ella se hace reaccionar dicromato de potasio con el aliento de una persona. Si se produce el cambio de color de naranja a verde, la prueba es positiva. Según la siguiente reacción: <br> 2 K₂Cr₂O₇ + 3 C₂H₅OH + 8 H₂SO₄ → 2 Cr₂(SO₄)₃ + 3 CH₃COOH + 2 K₂SO₄ + ¿? H₂O <br> Si en una prueba se utilizó 0,588 g de la sal reactante, marque la alternativa correcta. <br> Datos: Masa molar (g/mol): K₂Cr₂O₇ = 294; C₂H₅OH = 46 <br> <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mtext>Avogadro</mtext></msub><mo>=</mo><mn>6</mn><mo>×</mo><msup><mn>10</mn><mn>23</mn></msup></mrow><annotation encoding="application/x-tex">N_{\text{Avogadro}}=6\times10^{23}</annotation></semantics></math></span></div><div role="radiogroup" aria-label="Alternativas de la pregunta 93" class="choicesSM"><label><input type="radio" name="p93" value="A"><b>A</b><span>La reacción química del dosaje etílico ocurre en un medio básico.</span></label><label><input type="radio" name="p93" value="B"><b>B</b><span>Cuando el etanol se oxida, los átomos de carbono pasan de sp² a sp³.</span></label><label><input type="radio" name="p93" value="C"><b>C</b><span>La ecuación balanceada determina que el coeficiente del agua es 12.</span></label><label><input type="radio" name="p93" value="D"><b>D</b><span>El viraje de color en la reacción se debe al paso de Cr⁺³ a Cr⁺⁶.</span></label><label><input type="radio" name="p93" value="E"><b>E</b><span>Se determinaron 1,8 × 10²¹ moléculas de etanol en el dosaje etílico.</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p94" data-n="94" data-subject="Biología"><h2><a href="#p94">Pregunta 94</a><span>Biología</span></h2><div class="stem">Las hembras de algunos insectos como las abejas no realizan fecundación, pero pueden reproducirse mediante un proceso denominado ________, en el cual los óvulos haploides se dividen por mitosis y se desarrollan sin ser fecundados para constituir ________ adultos.</div><div role="radiogroup" aria-label="Alternativas de la pregunta 94" class="choicesSM"><label><input type="radio" name="p94" value="A"><b>A</b><span>partenogénesis – zánganos</span></label><label><input type="radio" name="p94" value="B"><b>B</b><span>ovogénesis – obreras</span></label><label><input type="radio" name="p94" value="C"><b>C</b><span>metamorfosis – soldados</span></label><label><input type="radio" name="p94" value="D"><b>D</b><span>singamia – reproductores</span></label><label><input type="radio" name="p94" value="E"><b>E</b><span>hermafroditas – machos</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p95" data-n="95" data-subject="Biología"><h2><a href="#p95">Pregunta 95</a><span>Biología</span></h2><div class="stem">Existen enfermedades que se transmiten por diferentes agentes patógenos, pero con una forma común de transmisión, por ejemplo:</div><div role="radiogroup" aria-label="Alternativas de la pregunta 95" class="choicesSM"><label><input type="radio" name="p95" value="A"><b>A</b><span>amibiosis, tifoidea, hidatidosis y poliomielitis.</span></label><label><input type="radio" name="p95" value="B"><b>B</b><span>teniasis, tuberculosis, sarampión y malaria.</span></label><label><input type="radio" name="p95" value="C"><b>C</b><span>cisticercosis, dengue, pie de atleta y cólera.</span></label><label><input type="radio" name="p95" value="D"><b>D</b><span>uta, peste bubónica, tifus epidémico y rabia.</span></label><label><input type="radio" name="p95" value="E"><b>E</b><span>gripe, coqueluche, sífilis y mal de Chagas.</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p96" data-n="96" data-subject="Biología"><h2><a href="#p96">Pregunta 96</a><span>Biología</span></h2><div class="stem">Los seres vivos necesitan cerca de 40 elementos químicos para la síntesis de su protoplasma, los que recorren circuitos complejos llamados ciclos biogeoquímicos. En relación con el ciclo del nitrógeno, determine el valor de verdad (V o F) de las siguientes proposiciones: <br> I. El nitrógeno es el más abundante en la atmósfera, en una proporción del 78 %. <br> II. Las bacterias actúan degradando los aminoácidos y los transforman en amoniaco. <br> III. El nitrógeno es un nutriente limitante de los organismos que viven en el agua.</div><div role="radiogroup" aria-label="Alternativas de la pregunta 96" class="choicesSM compact"><label><input type="radio" name="p96" value="A"><b>A</b><span>VVF</span></label><label><input type="radio" name="p96" value="B"><b>B</b><span>VFV</span></label><label><input type="radio" name="p96" value="C"><b>C</b><span>FFV</span></label><label><input type="radio" name="p96" value="D"><b>D</b><span>VFF</span></label><label><input type="radio" name="p96" value="E"><b>E</b><span>FVF</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p97" data-n="97" data-subject="Biología"><h2><a href="#p97">Pregunta 97</a><span>Biología</span></h2><div class="stem">En un ecosistema, se establecen relaciones entre las diferentes especies que lo habitan. Considerando ello, marque la alternativa en la que se ha establecido correctamente cada una de las relaciones interespecíficas.<div class="gridtab"><table><tr><th>Columna I</th><th>Columna II</th></tr><tr><td>I. Competencia</td><td>a. Una especie se beneficia y la otra no obtiene ventaja.</td></tr><tr><td>II. Predación</td><td>b. Cada especie actúa de modo desfavorable sobre la otra.</td></tr><tr><td>III. Comensalismo</td><td>c. Una especie obtiene su alimento matando a otra.</td></tr></table></div></div><div role="radiogroup" aria-label="Alternativas de la pregunta 97" class="choicesSM compact"><label><input type="radio" name="p97" value="A"><b>A</b><span>Ib, IIa, IIIc</span></label><label><input type="radio" name="p97" value="B"><b>B</b><span>Ia, IIb, IIIc</span></label><label><input type="radio" name="p97" value="C"><b>C</b><span>Ic, IIb, IIIa</span></label><label><input type="radio" name="p97" value="D"><b>D</b><span>Ib, IIc, IIIa</span></label><label><input type="radio" name="p97" value="E"><b>E</b><span>Ia, IIc, IIIb</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p98" data-n="98" data-subject="Biología"><h2><a href="#p98">Pregunta 98</a><span>Biología</span></h2><div class="stem">Los peces tienen diferentes estrategias para administrar el agua y los iones del medio acuático. En la figura, se muestra a un pez óseo marino. <svg class="plot" role="img" aria-label="Intercambio de agua y sales en un pez óseo marino" style="width:470px" viewBox="0 0 470 202" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" fill="none"><title>Intercambio de agua y sales en un pez óseo marino</title><path d="M160 151Q182 125 219 118L256 93 275 110Q324 106 398 135L448 109 428 141 450 169 398 146Q337 170 292 167L258 186 241 166 161 162 189 155Z" fill="#419fd3" fill-opacity=".26"/><circle cx="198" cy="143" r="5" /><path d="M214 121C246 120 240 163 215 162M115 154H151l-8-6M151 154l-8 6M221 115V48l-5 7M221 48l5 7M240 120L287 59l-9 3M287 59l-1 10" stroke="var(--accent)" stroke-width="2.6"/><text x="218" y="18" text-anchor="middle" fill="currentColor" stroke="none" font-size="13" >Pierde agua a través de</text><text x="218" y="36" text-anchor="middle" fill="currentColor" stroke="none" font-size="13" >las branquias</text><text x="373" y="52" text-anchor="middle" fill="currentColor" stroke="none" font-size="13" >Sodio y cloruros se</text><text x="373" y="70" text-anchor="middle" fill="currentColor" stroke="none" font-size="13" >excretan por branquias</text><text x="67" y="131" text-anchor="middle" fill="currentColor" stroke="none" font-size="13" >Agua y solutos</text><text x="68" y="148" text-anchor="middle" fill="currentColor" stroke="none" font-size="13" >ingresan por la boca</text></svg> A partir de las indicaciones incluidas en la imagen, se establece que el pez</div><div role="radiogroup" aria-label="Alternativas de la pregunta 98" class="choicesSM"><label><input type="radio" name="p98" value="A"><b>A</b><span>absorbe solutos del medio hipotónico que lo rodea.</span></label><label><input type="radio" name="p98" value="B"><b>B</b><span>forma gran cantidad de orina y excreta úrea en ella.</span></label><label><input type="radio" name="p98" value="C"><b>C</b><span>produce poca cantidad de orina, que libera al mar. -</span></label><label><input type="radio" name="p98" value="D"><b>D</b><span>secreta solutos al medio hipotónico que lo rodea. ,</span></label><label><input type="radio" name="p98" value="E"><b>E</b><span>suele eliminar orina a través de las branquias.</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p99" data-n="99" data-subject="Biología"><h2><a href="#p99">Pregunta 99</a><span>Biología</span></h2><div class="stem">Un gorila albino se cruza con una gorila portadora del alelo del albinismo. Ambos tuvieron una primera cría macho saludable y de pigmentación normal. ¿Cuál habría sido la probabilidad de que la cría hembra presentara albinismo?</div><div role="radiogroup" aria-label="Alternativas de la pregunta 99" class="choicesSM compact"><label><input type="radio" name="p99" value="A"><b>A</b><span>50 %</span></label><label><input type="radio" name="p99" value="B"><b>B</b><span>100 %</span></label><label><input type="radio" name="p99" value="C"><b>C</b><span>0 %</span></label><label><input type="radio" name="p99" value="D"><b>D</b><span>25 %</span></label><label><input type="radio" name="p99" value="E"><b>E</b><span>10 %</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<article id="p100" data-n="100" data-subject="Biología"><h2><a href="#p100">Pregunta 100</a><span>Biología</span></h2><div class="stem">El camino hacia la comprensión del proceso de evolución de los seres vivos ha sido largo y, a veces, complicado. Muchas teorías se han propuesto como explicaciones a este proceso; relacione cada autor con la teoría correspondiente.<div class="gridtab"><table><tr><th>Columna I</th><th>Columna II</th></tr><tr><td>I. Lamarck</td><td>a. Teoría de la mutación</td></tr><tr><td>II. De Vries</td><td>b. Teoría sintética</td></tr><tr><td>III. Dobzhansky</td><td>c. Herencia de los caracteres adquiridos</td></tr></table></div></div><div role="radiogroup" aria-label="Alternativas de la pregunta 100" class="choicesSM compact"><label><input type="radio" name="p100" value="A"><b>A</b><span>Ic, IIa, IIIb</span></label><label><input type="radio" name="p100" value="B"><b>B</b><span>Ic, IIb, IIIa</span></label><label><input type="radio" name="p100" value="C"><b>C</b><span>Ia, IIc, IIIb</span></label><label><input type="radio" name="p100" value="D"><b>D</b><span>Ib, IIa, IIIc</span></label><label><input type="radio" name="p100" value="E"><b>E</b><span>Ib, IIc, IIIa</span></label></div><div class="actions"><button type="button">Quitar marca</button></div></article>
+<div class="flex" id="last"><a class="link" href="#return" id="toplink">↑ Volver al inicio</a><button id="resetSM">Borrar marcas</button></div></main><footer><div class="wrap flex foot">
+ <span>Banco de exámenes · Proyecto independiente</span>
+ <span class="footnote"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8-1M12 15v2"/></svg>Acceso libre</span>
+</div></footer>
+<script>
+'use strict';
+const $ = selector => document.querySelector(selector);
+const root = document.documentElement;
+function read(key, fallback) {
+  try {return JSON.parse(localStorage.getItem('banco-'+key)) ?? fallback}
+  catch {return fallback}
+}
+function remember(key, value) {
+  try {localStorage.setItem('banco-'+key, value)} catch {}
+}
+function labelTheme(){
+  const label = root.dataset.theme === 'dark' ? 'Activar modo claro' : 'Activar modo oscuro';
+  $('#theme').setAttribute('aria-label', label);
+  $('#theme').title = label;
+}
+$('#theme').onclick = () => {
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  remember('tema', root.dataset.theme === 'dark' ? 'oscuro' : 'claro');
+  labelTheme();
+};
+labelTheme();
+if (new URLSearchParams(location.search).get('desde')==='guardados') {
+  $('#return').href='../../#guardados';
+  $('#return').textContent='← Volver a guardados';
+}
+const qs=[...document.querySelectorAll('article')], reads=[...document.querySelectorAll('aside')], search=$('#find'), subject=$('#course');
+const normal=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const idx=qs.map(a=>normal(a.querySelector('h2 span').textContent+' '+a.querySelector('.stem').textContent+' '+a.querySelector('.choicesSM').textContent));
+const storageName='marcas:'+location.pathname;
+let marks=read(storageName,{});
+function counter(){
+ let m=0;
+ for (const a of qs) {
+  const checked=a.querySelector('input:checked');
+  a.querySelector('button').disabled=!checked;
+  if(checked)m++;
+ }
+ $('#count').textContent=m+' / '+qs.length;
+ $('#bar').style.width=(100*m/qs.length)+'%';
+ remember(storageName,JSON.stringify(marks));
+}
+function filter(){
+ const word=normal(search.value.trim()), isNum=/^\d+$/.test(word);
+ const found=new Set;
+ for(let i=0;i<qs.length;i++){
+  const a=qs[i];const n=Number(a.dataset.n);
+  const visible=(!subject.value||subject.value===a.dataset.subject)&&(isNum?n===+word:idx[i].includes(word));
+  a.hidden=!visible;if(visible)found.add(n)
+ }
+ for(const a of reads)a.hidden=![...found].some(n=>n>=+a.dataset.first&&n<=+a.dataset.last);
+ $('#status').textContent=found.size+' de '+qs.length+' preguntas visibles';
+ $('#empty').hidden=found.size>0;
+}
+function start(){
+ filter();
+ if(scrollY>$('#panel').offsetTop||$('#panel').getBoundingClientRect().top<=1)window.scrollTo(0,$('#panel').offsetTop);
+}
+for (const a of qs){
+ const key=a.id;
+ for (const input of a.querySelectorAll('input')){
+  input.checked=marks[key]===input.value;
+  input.onchange=()=>{marks[key]=input.value;counter()}
+ }
+ a.querySelector('button').onclick=()=>{for(const i of a.querySelectorAll('input'))i.checked=false;delete marks[key];counter()};
+}
+subject.onchange=()=>{search.value='';start()};
+search.oninput=()=>{if(/^\d+$/.test(search.value.trim()))subject.value=''; start()};
+$('#all').onclick=()=>{subject.value=search.value='';start()};
+$('#resetSM').onclick=()=>{if(confirm('¿Borrar las marcas de este examen en este navegador?')){marks={};for(const i of document.querySelectorAll('article input'))i.checked=false;counter()}};
+counter();filter();
+
+</script></body></html>

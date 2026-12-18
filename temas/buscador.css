@@ -90,3 +90,6 @@ button:disabled{opacity:.48;cursor:default}
 }
 #related{color:var(--blue);font-size:14px;text-align:left;padding:12px 0 0;font-weight:600}
 #related:hover{text-decoration:underline}
+
+.area-links{display:flex;flex-direction:column;gap:9px;white-space:nowrap}
+@media(max-width:620px){.area-links{grid-column:2;flex-direction:row;gap:20px;flex-wrap:wrap}}

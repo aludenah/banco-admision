@@ -93,21 +93,35 @@ function more(){
   row.dataset.exam=item.type;
   const main=make('button','','result');
   const preview=make('small','Ver enunciado y alternativas');
+  if(item.preview)preview.textContent=item.preview;
+  else {
   const chunk=Math.floor(item.pos/2000);
   if(!sheets.has(chunk))sheets.set(chunk,getJSON('textos-'+chunk+'.json'));
   sheets.get(chunk).then(data=>{preview.textContent=data[item.pos%2000]}).catch(()=>sheets.delete(chunk));
+  }
   main.append(make('strong',item.label),preview);
   main.onclick=()=>practice(idx);
   main.setAttribute('aria-label','Practicar · '+item.label);
   const open=make('a','Ver en el examen ↗');
   open.href=item.href;open.target='_blank';open.rel='noopener';open.setAttribute('aria-label','Abrir en el examen · '+item.label);
   row.append(make('div',({ien:'IEN',ordinario:'UNI','san-marcos':'SM'})[item.type],'stamp'),main,open);
+  if(item.alternate){
+   const links=make('div','','area-links');
+   open.textContent='Área '+item.path.slice(-1).toUpperCase()+' · '+item.num+' ↗';
+   const alt=make('a','Área '+item.alternate.area+' · '+item.alternate.num+' ↗');
+   alt.href=item.alternate.href;alt.target='_blank';alt.rel='noopener';
+   links.append(open,alt);row.append(links);
+  }
   list.append(row);
  }
  byId('more').hidden=shown>=filtered.length;
 }
 async function init(){
- const {temas,secciones,examenes}=await getJSON('indice.json');
+ const {temas,secciones,examenes,variantes2027={}}=await getJSON('indice.json?v=sm27a');
+ // Las vistas previas existentes tienen posiciones fijas en textos-N.json.
+ // Las áreas pueden compartir un enunciado con distinta numeración.
+ const shared=new Map();
+ let cursor=0;
  catalog=temas.map(([c,t],i)=>({c,t,i,words:searchWords([c,t])})).sort((a,b)=>compare(a.c,b.c)||compare(a.t,b.t));
  for(const item of catalog)if(item.c==='Razonamiento Matemático'&&item.words.includes('mru'))otherMRU.add(item.i);
  for(const [path,[title,rows]] of Object.entries(examenes)){
@@ -115,7 +129,22 @@ async function init(){
   for(const [id,tag,s] of rows){
    const num=id.split('-').pop().replace(/^p/,'');
    const label=[title,secciones[s],'Pregunta '+num].filter(Boolean).join(' · ');
-   all.push({path,id,tag,type,year:folder.slice(0,4),num:+num,label,pos:all.length,href:'../'+path+'/#'+id});
+   const ref=variantes2027[path]?.[id];
+   const pos=ref?ref.pos:cursor++;
+   const href='../'+path+'/#'+id;
+   const item={path,id,tag,type,year:folder.slice(0,4),num:+num,label,pos,href,preview:ref?.preview};
+   if(ref&&pos!=null){
+    cursor=Math.max(cursor,pos+1);
+    const previous=shared.get(pos);
+    if(previous){
+     const other=folder.slice(-1).toUpperCase();
+     previous.label+=' · Área '+other+' · Pregunta '+num;
+     previous.alternate={href,area:other,num};
+     continue;
+    }
+    shared.set(pos,item);
+   }
+   all.push(item);
   }
  }
  for(const c of new Set(catalog.map(it=>it.c)))course.append(new Option(c,c));

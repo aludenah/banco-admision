@@ -102,6 +102,13 @@ if(cohort.startsWith('19')&&activeArea&&(!/^#p\d+$/.test(location.hash)||documen
 }
 options();filter();
 
+// Conserva la pregunta al cambiar entre los dos órdenes de alternativas.
+if(cohort==='2026-ii'){
+ const links=document.querySelectorAll('.versions a');
+ const syncVersion=()=>{for(const link of links)link.hash=/^#p\d+$/.test(location.hash)?location.hash:''};
+ syncVersion();window.addEventListener('hashchange',syncVersion);
+}
+
 window.addEventListener('hashchange',()=>{
  if(!/^#p[0-9]+$/.test(location.hash))return;
  const q=document.getElementById(location.hash.slice(1));
@@ -121,7 +128,7 @@ window.addEventListener('hashchange',()=>{
   link.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>Buscar por tema</span><b class="breve">Temas</b>';
   control.before(link);
  }
- fetch(new URL('indice.json?v=sm27a',url)).then(r=>r.json()).then(({temas,examenes})=>{
+ fetch(new URL('indice.json?v=sm26b',url)).then(r=>r.json()).then(({temas,examenes})=>{
   for(const [id,i] of examenes[exam]?.[1]||[]){
    const article=document.getElementById(id);
    if(article)[article.dataset.curso,article.dataset.tema]=temas[i];

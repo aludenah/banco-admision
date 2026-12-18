@@ -16,6 +16,7 @@ const fmt=n=>n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ');
 const normalize=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('.','').replace(/[^a-z0-9]+/g,' ').trim();
 const compare=(a,b)=>a.localeCompare(b,'es');
 const aliases=[
+ [/modelos atomicos/,'rutherford thomson bohr schrodinger nucleo atomico'],
  [/\bmru\b/,'movimiento rectilineo uniforme cinematica encuentro alcance moviles'],
  [/\bmruv\b/,'mrua movimiento rectilineo uniformemente acelerado cinematica'],
  [/\bmcuv\b/,'mcua movimiento circular uniformemente acelerado'],
@@ -105,7 +106,17 @@ function more(){
   const open=make('a','Ver en el examen ↗');
   open.href=item.href;open.target='_blank';open.rel='noopener';open.setAttribute('aria-label','Abrir en el examen · '+item.label);
   row.append(make('div',({ien:'IEN',ordinario:'UNI','san-marcos':'SM'})[item.type],'stamp'),main,open);
-  if(item.alternate){
+  if(item.links?.length>1){
+   const links=make('div','','area-links');
+   open.remove();
+   for(const v of item.links){
+    const a=make('a','Área '+v.area+' · '+v.num+' ↗');
+    a.href=v.href;a.target='_blank';a.rel='noopener';
+    a.setAttribute('aria-label','Abrir en el examen · '+v.label);
+    links.append(a);
+   }
+   row.append(links);
+  }else if(item.alternate){
    const links=make('div','','area-links');
    open.textContent='Área '+item.path.slice(-1).toUpperCase()+' · '+item.num+' ↗';
    const alt=make('a','Área '+item.alternate.area+' · '+item.alternate.num+' ↗');
@@ -117,10 +128,10 @@ function more(){
  byId('more').hidden=shown>=filtered.length;
 }
 async function init(){
- const {temas,secciones,examenes,variantes2027={}}=await getJSON('indice.json?v=sm27a');
+ const {temas,secciones,examenes,variantes2027={},grupos2026II={}}=await getJSON('indice.json?v=sm26b');
  // Las vistas previas existentes tienen posiciones fijas en textos-N.json.
  // Las áreas pueden compartir un enunciado con distinta numeración.
- const shared=new Map();
+ const shared=new Map(), groups=new Map();
  let cursor=0;
  catalog=temas.map(([c,t],i)=>({c,t,i,words:searchWords([c,t])})).sort((a,b)=>compare(a.c,b.c)||compare(a.t,b.t));
  for(const item of catalog)if(item.c==='Razonamiento Matemático'&&item.words.includes('mru'))otherMRU.add(item.i);
@@ -143,6 +154,22 @@ async function init(){
      continue;
     }
     shared.set(pos,item);
+   }
+   // Conservar la posición propia de cada vista previa antes de agrupar.
+   const group=grupos2026II[path]?.[id];
+   if(group){
+    const code=folder.slice('2026-ii-'.length);
+    const area=code==='e-2'?'E (v. 2)':code==='e'?'E (v. 1)':code.toUpperCase();
+    const entry={area,num,href,label};
+    const first=groups.get(group);
+    if(first){
+     first.links.push(entry);
+     first.label+=' · Área '+area+' · '+num;
+     continue;
+    }
+    item.practiceLabel=label;
+    item.links=[entry];
+    groups.set(group,item);
    }
    all.push(item);
   }
@@ -167,7 +194,7 @@ function practice(index){
  if(!filtered[index])return;
  current=index;
  const item=filtered[index];
- byId('origin').textContent=item.label;
+ byId('origin').textContent=item.practiceLabel||item.label;
  byId('position').textContent='Pregunta '+(index+1)+' de '+fmt(filtered.length);
  byId('original').href=item.href;
  prev.disabled=index===0;next.disabled=index===filtered.length-1;

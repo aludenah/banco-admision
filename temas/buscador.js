@@ -128,7 +128,7 @@ function more(){
  byId('more').hidden=shown>=filtered.length;
 }
 async function init(){
- const {temas,secciones,examenes,variantes2027={},grupos2026II={},variantes2026I={}}=await getJSON('indice.json?v=sm26i1');
+ const {temas,secciones,examenes,variantes2027={},grupos2026II={},variantes2026I={},variantes2025II={}}=await getJSON('indice.json?v=sm25ii1');
  // Las vistas previas existentes tienen posiciones fijas en textos-N.json.
  // Las áreas pueden compartir un enunciado con distinta numeración.
  const shared=new Map(), groups=new Map();
@@ -140,7 +140,7 @@ async function init(){
   for(const [id,tag,s] of rows){
    const num=id.split('-').pop().replace(/^p/,'');
    const label=[title,secciones[s],'Pregunta '+num].filter(Boolean).join(' · ');
-   const ref=variantes2027[path]?.[id]||variantes2026I[path]?.[id];
+   const ref=variantes2027[path]?.[id]||variantes2026I[path]?.[id]||variantes2025II[path]?.[id];
    const pos=ref?ref.pos:cursor++;
    const href='../'+path+'/#'+id;
    const item={path,id,tag,type,year:folder.slice(0,4),num:+num,label,pos,href,preview:ref?.preview};
@@ -156,9 +156,9 @@ async function init(){
     shared.set(pos,item);
    }
    // Conservar la posición propia de cada vista previa antes de agrupar.
-   const group=grupos2026II[path]?.[id];
+   const group=ref?.grupo ? '2025-ii-'+ref.grupo : grupos2026II[path]?.[id];
    if(group){
-    const code=folder.slice('2026-ii-'.length);
+    const code=folder.replace(/^202[56]-ii-/,'');
     const area=code==='e-2'?'E (v. 2)':code==='e'?'E (v. 1)':code.toUpperCase();
     const entry={area,num,href,label};
     const first=groups.get(group);

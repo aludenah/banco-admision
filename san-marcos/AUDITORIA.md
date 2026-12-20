@@ -17,6 +17,29 @@ Base revisada en ambas ramas [976c96f](https://github.com/aludenah/banco-admisio
 
 En ambas áreas, la 19 sigue el desarrollo de inglés (B, succeed) y la 30 el recuento del solucionario (D, 45). La hoja breve discrepa en las dos. En la 25 se restituyó la quinta diagonal del extremo derecho según el desarrollo, página 9. La ruta mínima entre M y N se comprobó con 33 lados, cinco diagonales y repeticiones de seis lados y dos diagonales. Se explicitó la aproximación térmica en B81/C83 y se corrigió la unidad de variación de área en B85/C87. B86/C88 quedan sin clave porque la distancia focal supuesta en el desarrollo no se deduce de los datos.
 
+### 2025-I · Ciencias de la Salud · 20 de diciembre de 2026
+
+Se revisó [451378e](https://github.com/aludenah/banco-admision/commit/451378e54f5456799472929e0a7e10e5e24ccf40) en ambas ramas. La convocatoria solo ofrecía Medicina Humana. Se incorporó [Área A](2025-i-a/index.html) como cuadernillo distinto, con las preguntas 11–100, cuatro lecturas compartidas, una tabla y 19 figuras SVG. El material consultado no desarrolla las diez preguntas actitudinales.
+
+Se comprobaron los 90 números, sus anclas, las cinco opciones por pregunta, los cursos, los temas y las 90 vistas previas. El buscador conserva los 16 003 resultados anteriores y suma 90. Las 89 claves propuestas se contrastaron con los materiales de la academia. La 100 queda sin clave única porque A, D y E se simplifican a N + I − M − E.
+
+- Se repusieron los números 41 y 73 según su posición, el curso y la hoja de respuestas. En 34, 41 y 42 se explicitaron supuestos del desarrollo.
+- En 35 se restituyó D en el vértice inferior derecho según la resolución de la página 16. En 44 se corrigió «temibles» y se conservaron los tres subrayados.
+- En 52 se siguió el desarrollo sobre la Odisea, páginas 24–25. I, III y IV corresponden a D. La hoja breve indica VFFF, que no corresponde a las opciones.
+- En 76 se corrigió el rango meta de inflación a 1 %–3 % conforme al [reporte del BCRP de setiembre de 2024, p. 7](https://www.bcrp.gob.pe/docs/Publicaciones/Reporte-Inflacion/2024/setiembre/reporte-de-inflacion-setiembre-2024.pdf#page=7).
+
+#### Fuentes de 2025-I
+
+Se abrieron los materiales por área de [Lumbreras y ADUNI](https://www.elumbreras.com.pe/admision-unmsm-2025-i/). Los cuatro exámenes de B a E incluyen los números 11–100. Su transcripción y contraste por variante siguen pendientes.
+
+| Área | Cuadernillo | Desarrollo | Hoja breve |
+| --- | --- | --- | --- |
+| A | [Examen](https://drive.google.com/file/d/1wEqRu_3pxSTPKF3LLuIQYyslBFazJAcq/view) | [Solucionario](https://drive.google.com/file/d/1D9Q5Hq-QAW32m3yIRNLXQWCLcsBvoSHs/view) | [Respuestas](https://drive.google.com/file/d/1IMiuHsiVvna_iN7vdZBMZy8DviFnrvYY/view) |
+| B | [Examen](https://drive.google.com/file/d/18FS2Ckp47a-wSuj_hakkLrmklXv-qaFN/view) | [Solucionario](https://drive.google.com/file/d/17Yl4XRqey9P2uQRpsrthyGUNrmSFlM4L/view) | [Respuestas](https://drive.google.com/file/d/1FWCzRsbJ-5xi3KZ8Jrma-KRA6wqmqT9q/view) |
+| C | [Examen](https://drive.google.com/file/d/1HL_lRdnzxH49CNRknj2-rwbMgKNYI5FG/view) | [Solucionario](https://drive.google.com/file/d/15uwxa77Tf1Ava2JDMA7K4-25f18PVvg3/view) | [Respuestas](https://drive.google.com/file/d/1NvG1whxhhZMHNMVQjokOJpLtbL0Lp2vL/view) |
+| D | [Examen](https://drive.google.com/file/d/1QlYFVuz9dTHIsFtYOH0vFHqMZ_mTftF8/view) | [Solucionario](https://drive.google.com/file/d/1RcNyoZPNudfiHCg-yxj6SkjbJtElre2W/view) | [Respuestas](https://drive.google.com/file/d/1rEuM_Pntrsc27Qu5TKjTPCbRsi1SRxiB/view) |
+| E | [Examen](https://drive.google.com/file/d/1WylgAbopXO9Pu_CqFw9tEvVASzUcQVjg/view) | [Solucionario](https://drive.google.com/file/d/1wE3BZnygT2xXjf1mJBJSqzlM18tWmfsc/view) | [Respuestas](https://drive.google.com/file/d/1NLEiOvImrP2HVKq5DzBm9mJMm1t-jvO8/view) |
+
 ### Siguiente revisión
 
-Continuar con [2025-I](https://www.elumbreras.com.pe/admision-unmsm-2025-i/) por A y luego B/C y D/E. El índice ya ofrece Medicina. Después verificar las áreas de 2024-II a 2022 y seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. El índice por sí solo no acredita qué convocatorias se realizaron. Queda pendiente buscar fuentes de las preguntas actitudinales no transcritas y contrastar los casos sin clave si aparecen nuevos originales.
+Continuar con [2025-I](https://www.elumbreras.com.pe/admision-unmsm-2025-i/) por B/C y luego D/E. El índice ya ofrece A y Medicina. Después verificar las áreas de 2024-II a 2022 y seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. El índice por sí solo no acredita qué convocatorias se realizaron. Queda pendiente buscar fuentes de las preguntas actitudinales no transcritas y contrastar los casos sin clave si aparecen nuevos originales.

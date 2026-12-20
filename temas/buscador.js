@@ -128,7 +128,7 @@ function more(){
  byId('more').hidden=shown>=filtered.length;
 }
 async function init(){
- const {temas,secciones,examenes,variantes2027={},grupos2026II={},variantes2026I={},variantes2025II={},variantesSM={}}=await getJSON('indice.json?v=sm25i2');
+ const {temas,secciones,examenes,variantes2027={},grupos2026II={},variantes2026I={},variantes2025II={},variantesSM={}}=await getJSON('indice.json?v=sm25i3');
  // Las vistas previas existentes tienen posiciones fijas en textos-N.json.
  // Las áreas pueden compartir un enunciado con distinta numeración.
  const shared=new Map(), groups=new Map();
@@ -159,7 +159,7 @@ async function init(){
    const group=ref?.grupo ? folder.slice(0,folder.lastIndexOf('-')+1)+ref.grupo : grupos2026II[path]?.[id];
    if(group){
     const code=folder.replace(/^\d{4}-ii?-/,"");
-    const area=code==='e-2'?'E (v. 2)':code==='e'?'E (v. 1)':code.toUpperCase();
+    const area=code==='e-2'?'E (v. 2)':code==='e'&&examenes[path+'-2']?'E (v. 1)':code.toUpperCase();
     const entry={area,num,href,label};
     const first=groups.get(group);
     if(first){

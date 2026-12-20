@@ -30,7 +30,7 @@ Se comprobaron los 90 números, sus anclas, las cinco opciones por pregunta, los
 
 #### Fuentes de 2025-I
 
-Se abrieron los materiales por área de [Lumbreras y ADUNI](https://www.elumbreras.com.pe/admision-unmsm-2025-i/). Los cuatro exámenes de B a E incluyen los números 11–100. Quedan por transcribir y contrastar D y E.
+Se abrieron los materiales por área de [Lumbreras y ADUNI](https://www.elumbreras.com.pe/admision-unmsm-2025-i/). Los cuatro exámenes de B a E incluyen los números 11–100. El contraste por variante se detalla a continuación.
 
 | Área | Cuadernillo | Desarrollo | Hoja breve |
 | --- | --- | --- | --- |
@@ -50,11 +50,20 @@ Base [447b363](https://github.com/aludenah/banco-admision/commit/447b363cb3289ff
 - B89/C91 se deja sin clave. La propuesta VFFV no justifica la solubilidad declarada en IV y contradice la [especificación FAO/JECFA](https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/monograph17/additive-040-m17.pdf#page=1). Buscar original o fe de erratas. En B93/C94 se advierte la limitación de los potenciales dados.
 - Se precisaron 41, B81/C83, B84/C86 y B90/C92. En B95/C96 se corrigió la función atribuida a los músculos papilares siguiendo [StatPearls](https://www.ncbi.nlm.nih.gov/books/NBK549884/). Los cambios se explican junto a las claves.
 
-#### Contraste preliminar de D/E
+#### 2025-I · [Ciencias Económicas y de la Gestión](2025-i-d/index.html) y [Humanidades y Ciencias Jurídicas y Sociales](2025-i-e/index.html)
 
-- D/E. Coinciden los inicios de 81 enunciados. Revisar D33–34, 37–38, 41–42, 82–84 y E51–52, 66–67, 71–72, 77, 87–88. Hay discrepancias entre las hojas breves y los desarrollos en D20/E20, D63/E59 y D65/E61. Revisar visualmente también D39/E35, D72/E70 y la secuencia E50–52.
-- Para agrupar en el buscador, contrastar el texto completo, los gráficos y las alternativas. Los recuentos de inicios coincidentes son provisionales.
+Base [efa063d](https://github.com/aludenah/banco-admision/commit/efa063d1f4d1b96772d09ff67d338585b5470181). Se verificaron el despliegue de B/C, el acceso a ambas áreas desde el menú, el filtro de Física de C, la ampliación de C87 y la práctica de B80 vinculada a C82.
+
+- Se cotejaron los dos cuadernillos de la tabla, las hojas breves y los desarrollos. D y E incluyen 11–100, tres lecturas, 88 claves propuestas por área y 20 y 17 gráficos SVG, respectivamente. La fuente identifica 1–10 como actitudinales sin transcribirlas.
+- Hay 81 preguntas comunes con las mismas opciones y nueve propias por área. D aporta 33–34, 37–38, 41–42 y 82–84. E aporta 51–52, 66–67, 71–72, 77 y 87–88. El solucionario de E confirma por columna 50 E, 51 A y 52 B.
+- Las pruebas cubrieron números, anclas, cinco alternativas distintas, lecturas, claves, cursos y temas. Se conservaron los 16 185 resultados previos y se sumaron 99 resultados con 180 destinos y sus vistas previas. La etiqueta de versión de E se activa si existe una segunda versión, como en 2026-II.
+- Se siguió el desarrollo en D20/E20 (A), D39/E35 (B, ab para cada gemelo) y D63/E59 (D). D72/E70 es D aunque las alianzas se enumeren en orden inverso en la respuesta desarrollada. D65/E61 conserva B, VFFV, según la hoja breve, el [artículo 32 de la Constitución](https://www3.congreso.gob.pe/Docs/biblioteca/Constitucion/CP-ED-Nov2022/files/basic-html/page31.html) y la [Ley 26300](https://www.leyes.congreso.gob.pe/Documentos/Leyes/Textos/26300.pdf). Se restituyeron B en el gráfico 26 y el signo negativo del desarrollo de 90.
+- Sin clave en D50/E44 por la preposición adicional que cuenta el solucionario, y en D100/E100 por la falta de distinción entre los trastornos de visión del color. Buscar original o fe de erratas. Las precisiones y las fuentes complementarias figuran al pie de cada hoja.
+
+#### Control de pendientes anteriores
+
+Se comprobó en la base la estructura de 29 cuadernillos de 2027-I a 2025-I y de Medicina 2024-II. Las casillas sin letra anteriores a este bloque son Medicina 2027-I (23 y 36), Medicina 2025-II (41 y 89), 2025-II A99, B86 y C88, y 2025-I A100, B89 y C91. Se conservan las explicaciones de las hojas. En 2026-II y 2026-I no hay casillas vacías. Se confirmó 2026-I A90 B y las nueve exclusivas de E. Este control no implica una nueva resolución de cada pregunta.
 
 ### Siguiente revisión
 
-Continuar con [2025-I](https://www.elumbreras.com.pe/admision-unmsm-2025-i/) por D/E. El índice ya ofrece A, B, C y Medicina. Después verificar las áreas de 2024-II a 2022 y seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. El índice por sí solo no acredita qué convocatorias se realizaron. Queda pendiente buscar fuentes de las preguntas actitudinales no transcritas y contrastar los casos sin clave si aparecen nuevos originales.
+Continuar por 2024-II. El índice solo ofrece Medicina Humana de esa convocatoria, con 100 preguntas. Buscar y cotejar A, B, C, D y E en [Lumbreras](https://www.elumbreras.com.pe/admision-unmsm-2024-ii/) y [Saco Oliveros](https://www.sacooliveros.edu.pe/colegios/solucionarios/san-marcos). Después verificar 2024-I, 2023 y 2022 y seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. El índice por sí solo no acredita qué convocatorias se realizaron. Queda pendiente buscar fuentes de las preguntas actitudinales no transcritas y contrastar los casos sin clave si aparecen nuevos originales.

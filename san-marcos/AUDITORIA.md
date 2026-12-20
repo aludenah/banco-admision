@@ -40,6 +40,14 @@ Se abrieron los materiales por área de [Lumbreras y ADUNI](https://www.elumbrer
 | D | [Examen](https://drive.google.com/file/d/1QlYFVuz9dTHIsFtYOH0vFHqMZ_mTftF8/view) | [Solucionario](https://drive.google.com/file/d/1RcNyoZPNudfiHCg-yxj6SkjbJtElre2W/view) | [Respuestas](https://drive.google.com/file/d/1rEuM_Pntrsc27Qu5TKjTPCbRsi1SRxiB/view) |
 | E | [Examen](https://drive.google.com/file/d/1WylgAbopXO9Pu_CqFw9tEvVASzUcQVjg/view) | [Solucionario](https://drive.google.com/file/d/1wE3BZnygT2xXjf1mJBJSqzlM18tWmfsc/view) | [Respuestas](https://drive.google.com/file/d/1NLEiOvImrP2HVKq5DzBm9mJMm1t-jvO8/view) |
 
+#### Contraste preliminar de B/C y D/E
+
+Los encabezados de las 90 preguntas de cada cuadernillo corresponden por número al inicio de los enunciados de su solucionario. Los siguientes son controles para la digitación. No asignar letras a partir de la hoja breve sin comprobar cada enunciado y el orden de las opciones.
+
+- B/C. Coinciden los inicios de 88 enunciados. Verificar por separado B91 (quercetina), B98 (reproducción), C52 (modo verbal) y C67 (Potosí). La hoja breve de C atribuye a C93 y C99 respuestas de B91 y B98. El examen y los desarrollos de C tratan el etino en 93, la transformación del acetato en 94, los cornetes nasales en 99 y los nenúfares en 100. Comprobar también la disposición en columnas de C74–77.
+- D/E. Coinciden los inicios de 81 enunciados. Revisar D33–34, 37–38, 41–42, 82–84 y E51–52, 66–67, 71–72, 77, 87–88. Hay discrepancias entre las hojas breves y los desarrollos en D20/E20, D63/E59 y D65/E61. Revisar visualmente también D39/E35, D72/E70 y la secuencia E50–52.
+- Para agrupar en el buscador, contrastar el texto completo, los gráficos y las alternativas. Los recuentos de inicios coincidentes son provisionales.
+
 ### Siguiente revisión
 
 Continuar con [2025-I](https://www.elumbreras.com.pe/admision-unmsm-2025-i/) por B/C y luego D/E. El índice ya ofrece A y Medicina. Después verificar las áreas de 2024-II a 2022 y seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. El índice por sí solo no acredita qué convocatorias se realizaron. Queda pendiente buscar fuentes de las preguntas actitudinales no transcritas y contrastar los casos sin clave si aparecen nuevos originales.

@@ -88,8 +88,21 @@ Se verificó la [publicación de D y E](https://github.com/aludenah/banco-admisi
 | 9 de marzo | D | [respuestas](https://drive.google.com/file/d/1JSe7nXGgwF4nvsG5O-3Ejd8AJ7-nqkXE/view) · [cuadernillo](https://drive.google.com/file/d/1Lax_ghKfC691QZQCLnAIBBC-_CUrj4Ln/view) · [solucionario](https://drive.google.com/file/d/1Oh3dJBlQLLNasVoZLvqYzhYESwZNj9Qj/view) | [claves](https://drive.google.com/file/d/1RyB1fIhXX9J_9Tw6vWfFvrnIDIrkgGQ5/view) · [solucionario](https://drive.google.com/file/d/1h0h7G_XJlQ1Ta1ni2eVKD1I7Ha8r8sE1/view) |
 | 9 de marzo | E | [respuestas](https://drive.google.com/file/d/1jvtzd5WrbuNLMz87X-qioI25vBX7B47s/view) · [cuadernillo](https://drive.google.com/file/d/1oOG7QGlxz8AVkT_OBI_pNpnYko27rY1k/view) · [solucionario](https://drive.google.com/file/d/1tN2LYOCtMcDsJGTdh8Hbtf8AFQywuRcd/view) | Misma fecha que D |
 
+#### Publicación de Salud
+
+Se verificó el [despliegue de 2404a28](https://github.com/aludenah/banco-admision/actions/runs/50672718222). En el sitio se comprobó que el menú separa Salud y Medicina. Salud mostró 100 preguntas, 500 alternativas, 21 botones de ampliación y las cinco casillas pendientes previstas. Se comprobó el filtro de Física A79–83, incluida la vista previa del ventilador y el enlace A82 en el buscador.
+
+### 2024-II · Áreas B y C
+
+- Se tomaron el orden del examen de B de Lumbreras y el solucionario de C de Saco Oliveros del 10 de marzo. Los dos archivos que ofrece Lumbreras para C contienen desarrollos. Las opciones comunes se ordenaron de acuerdo con B y se cotejaron las claves por el contenido de las respuestas.
+- Para **C93 y C94** se sigue a Saco Oliveros, que coincide en la secuencia con la hoja breve de C de Lumbreras. Son esterificación e hidrogenación. Los dos desarrollos de C de Lumbreras, en cambio, ubican allí hidrogenación y sulfato de cobre. Se dejó constancia en C93 con acceso a B93. Buscar cuadernillo original antes de afirmar que se trate de otra versión.
+- Con esa secuencia hay 98 compartidas. Las propias son B93 (sulfato de cobre), B100 (proteínas), C52 (mayúsculas) y C67 (guano). En C67 se sigue el desarrollo de Saco Oliveros y el antecedente prehispánico documentado por el [Ministerio del Ambiente](https://www.minam.gob.pe/wp-content/uploads/2016/07/Historia-ambiental-del-Per%C3%BA.-Siglos-XVIII-y-XIX.pdf#page=89).
+- Se contrastaron 1 y 14 con los textos, 50 con la columna de Saco Oliveros, B84/C86 en microfaradios, B90/C92 y B91/C93 con las reacciones desarrolladas, B92/C94 con el producto saturado C₈H₁₆ y el coeficiente de hidrógeno. Se separó la lectura de Newton para B78–79 y C80–81.
+- Sin clave B58/C59 por la distinción entre control y evaluación, B65/C66 por el papel de los caciques, B95/C96 porque midriasis y sudoración son compatibles con la [activación simpática](https://www.ncbi.nlm.nih.gov/books/NBK430888/table/article-18030.table1/).
+- Validación local de dos series de 1 a 100 con 500 alternativas, cuatro lecturas, 21 SVG y 97 letras por serie. Se comprobaron temas, anclas, filtros de curso y sección, coincidencia de enunciados y alternativas agrupados y los 200 enlaces del índice. El buscador agregó 102 resultados a los 16 384 previos sin cambiar los anteriores.
+
 ### Siguiente revisión
 
-Continuar por 2024-II B/C. Ambos enlaces de C contienen desarrollos. Revisar B91, B100, C52 y C67 primero. Los otros 98 inicios coinciden entre los solucionarios. Confirmar textos completos, figuras y orden antes de agrupar. En D/E coinciden 89 inicios de los cuadernillos. Contrastar D33–34, 37, 40–42, 80–84 y E49–50, 64–65, 69–70, 75, 85–88. Los cotejos preliminares no son una identificación definitiva de exclusivas.
+Continuar por 2024-II D/E del 9 de marzo. En D/E coinciden 89 inicios de los cuadernillos. Contrastar D33–34, 37, 40–42, 80–84 y E49–50, 64–65, 69–70, 75, 85–88. Los cotejos preliminares no son una identificación definitiva de exclusivas.
 
 Después verificar 2024-I, 2023 y 2022 y seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. El índice por sí solo no acredita qué convocatorias se realizaron. Queda pendiente buscar fuentes de las preguntas actitudinales no transcritas y contrastar los casos sin clave si aparecen nuevos originales.

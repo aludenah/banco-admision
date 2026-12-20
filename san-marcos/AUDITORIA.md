@@ -101,8 +101,17 @@ Se verificó el [despliegue de 2404a28](https://github.com/aludenah/banco-admisi
 - Sin clave B58/C59 por la distinción entre control y evaluación, B65/C66 por el papel de los caciques, B95/C96 porque midriasis y sudoración son compatibles con la [activación simpática](https://www.ncbi.nlm.nih.gov/books/NBK430888/table/article-18030.table1/).
 - Validación local de dos series de 1 a 100 con 500 alternativas, cuatro lecturas, 21 SVG y 97 letras por serie. Se comprobaron temas, anclas, filtros de curso y sección, coincidencia de enunciados y alternativas agrupados y los 200 enlaces del índice. El buscador agregó 102 resultados a los 16 384 previos sin cambiar los anteriores.
 
+#### Publicación de B/C
+
+Tras el [despliegue de 907940d](https://github.com/aludenah/banco-admision/actions/runs/50673492057), la portada con la versión del commit mostró A, B, C y Medicina. La portada anterior seguía temporalmente en caché. En ambos cuadernillos se verificaron 100 preguntas, 500 opciones, 21 controles de ampliación y las tres casillas previstas sin letra. Se probaron Química B87–93 y C89–94, la referencia de C93 a B93 y las vistas previas compartida B92/C94 y propia B93.
+
+### 2024-II · Áreas D y E
+
+- Se usaron los dos exámenes y ambas hojas y desarrollos de Lumbreras, con contraste del solucionario de Saco Oliveros del 9 de marzo. Los enlaces están en la tabla anterior. Se confirmó el orden de 89 enunciados comunes. Las 11 exclusivas de D son 33–34, 37, 40–42 y 80–84. Las de E son 49–50, 64–65, 69–70, 75 y 85–88.
+- En 4 se precisó que la relación es creciente. En 11 se siguió a Saco Oliveros por el alcance de la lectura. Se verificaron las marcas y la rotación en 26, la quinta opción de 28 y D45/E39, los vértices de D35/E33 y la comparación de los productos medio y marginal en D81. D61/E57 recoge I y III según las hojas breves, Saco Oliveros y [UNICEF](https://www.unicef.org/es/convencion-derechos-nino/preguntas-frecuentes).
+- Se enlazó el pasaje de Popper a E86–87. En Física se conservaron mΩ y μΩ·m del impreso en 91 y se explicitó en 92 el supuesto de velocidad constante hasta 6 s. Se balanceó la ecuación de 96. Las precisiones se muestran al filtrar las preguntas afectadas.
+- Se validaron ambas series de 1 a 100, 500 opciones por serie, 200 claves propuestas, 16 figuras ampliables en D y 12 en E, además de cinco opciones gráficas por área en 26. Se verificaron lecturas, anclas, cursos, temas, orden, concordancia de los pares, las 200 rutas y las vistas previas. El buscador mantuvo sus 16 486 resultados anteriores y sumó 111.
+
 ### Siguiente revisión
 
-Continuar por 2024-II D/E del 9 de marzo. En D/E coinciden 89 inicios de los cuadernillos. Contrastar D33–34, 37, 40–42, 80–84 y E49–50, 64–65, 69–70, 75, 85–88. Los cotejos preliminares no son una identificación definitiva de exclusivas.
-
-Después verificar 2024-I, 2023 y 2022 y seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. El índice por sí solo no acredita qué convocatorias se realizaron. Queda pendiente buscar fuentes de las preguntas actitudinales no transcritas y contrastar los casos sin clave si aparecen nuevos originales.
+Continuar por 2024-I. Verificar el cuadernillo publicado de Medicina y localizar las cinco áreas por fecha y versión. Seguir por 2023, 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. El índice por sí solo no acredita qué convocatorias se realizaron. Buscar además originales para las preguntas actitudinales no transcritas, las casillas sin clave y la discrepancia de C93–94 de 2024-II.

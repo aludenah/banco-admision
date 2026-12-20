@@ -64,6 +64,32 @@ Base [efa063d](https://github.com/aludenah/banco-admision/commit/efa063d1f4d1b96
 
 Se comprobó en la base la estructura de 29 cuadernillos de 2027-I a 2025-I y de Medicina 2024-II. Las casillas sin letra anteriores a este bloque son Medicina 2027-I (23 y 36), Medicina 2025-II (41 y 89), 2025-II A99, B86 y C88, y 2025-I A100, B89 y C91. Se conservan las explicaciones de las hojas. En 2026-II y 2026-I no hay casillas vacías. Se confirmó 2026-I A90 B y las nueve exclusivas de E. Este control no implica una nueva resolución de cada pregunta.
 
+#### Control en el sitio de 2025-I
+
+Se verificó la [publicación de D y E](https://github.com/aludenah/banco-admision/actions/runs/50671644094) sobre 6017061. El selector ofrece seis destinos. Se comprobaron 90 preguntas y 450 alternativas por cuadernillo, los filtros Economía en D y Literatura en E, la ampliación de D82 y la práctica compartida D81/E82 con enlaces a ambas numeraciones.
+
+### 2024-II · Área A
+
+- [Ciencias de la Salud](https://aludenah.github.io/banco-admision/san-marcos/2024-ii-a/?area=A) corresponde al 16 de marzo, separada de Medicina Humana del 17. No se hallaron coincidencias por inicio normalizado de 74 caracteres entre los dos cuadernillos de Lumbreras. Se mantuvo la edición existente de Medicina.
+- Se usó el orden de Lumbreras y se contrastaron las respuestas por contenido, porque Saco Oliveros cambia el orden de las opciones. Se repuso el segundo grifo de A33, la referencia a la base inferior de A35, la condición entera de A38, la medida impresa de A68, el estado del bicarbonato en A86 y el grupo CH₂ en A87. En A72 se corrigió la estación del hemisferio sur. Las precisiones de la hoja explican las divergencias de Inglés y de las demás materias.
+- Sin letra en A29 (71 no figura entre las opciones), A57 (vestibular o cenestésico), A58 (varias funciones ajenas al JNE), A65 (cambios sociales o laborales) y A91 (biofísica o fisiología). Buscar original o pronunciamiento que despeje la ambigüedad.
+- Control local de 1 a 100, cinco opciones distintas en cada pregunta, 95 claves propuestas, tres lecturas, 21 SVG, enlaces internos, cursos, etiquetas y 100 vistas previas. La prueba con el código del buscador conservó los 16 284 resultados previos y agregó 100. Física abarca A79–83.
+
+#### Fuentes identificadas para 2024-II
+
+[Archivo de Lumbreras y ADUNI](https://www.elumbreras.com.pe/admision-unmsm-2024-ii/) y [archivo de Saco Oliveros](https://www.sacooliveros.edu.pe/colegios/solucionarios/san-marcos).
+
+| Fecha | Área | Lumbreras | Saco Oliveros por fecha |
+|---|---|---|---|
+| 17 de marzo | Medicina | [respuestas](https://drive.google.com/file/d/1vJ1K_zd7jzCNWno8X6finGs7ZDfYNsur/view) · [cuadernillo](https://drive.google.com/file/d/1_W4LgS82DoN7m2l70JCcoQ9T1LO8VJQt/view) · [solucionario](https://drive.google.com/file/d/1IhUboEpNw9RG1ApD954l3UghSGO-LYfI/view) | [claves](https://drive.google.com/file/d/1m3Pz21MoQX_eIk-gZtT41igJYkbzp-1o/view) · [solucionario](https://drive.google.com/file/d/1u1dHhe5EHUqkS1Wlg5Pp-fphRKiJlUgv/view) |
+| 16 de marzo | A | [respuestas](https://drive.google.com/file/d/1_qxjXlz787uX4zuHK29J53iie5eMiXY_/view) · [cuadernillo](https://drive.google.com/file/d/13VWApWyl6QeJm2yOkoNy9-e8KgaDDYZd/view) · [solucionario](https://drive.google.com/file/d/1uhfENTqhKK38nOOR8myWxDiyYIyG5g2z/view) | [claves](https://drive.google.com/file/d/143sPRn1ilbNykbIW6rPg5VX0Id0pZMpG/view) · [solucionario](https://drive.google.com/file/d/1nWlNsGF88v3FxxT0lC8mMbJYCXngzTTG/view) |
+| 10 de marzo | B | [respuestas](https://drive.google.com/file/d/1Rd5exarijU1QIvfMWwm8bUNMRhwMpmLg/view) · [cuadernillo](https://drive.google.com/file/d/1qxHz8IYQPaUD1dBkHio4Fs8fxHsorkRa/view) · [solucionario](https://drive.google.com/file/d/1tfHSbRuofsik0QXzpMXTK43O_kg4VFEO/view) | [claves](https://drive.google.com/file/d/1I5Aj6VytR46odEfob6G7MmZxYlJR6xV2/view) · [solucionario](https://drive.google.com/file/d/1JTPsbC6NkwEL8ZCP0WUnbwxazhfm5odb/view) |
+| 10 de marzo | C | [respuestas](https://drive.google.com/file/d/16aC6-59bPCdy-UsgDyeEfWmtoYjnxn8F/view) · [enlace rotulado examen](https://drive.google.com/file/d/1cXWccpq3TFg1T0jq674OPqbTrc5jMDBe/view) · [solucionario](https://drive.google.com/file/d/1pc-Ox6SUtFwQfN89rNautmYOkUmbBQsz/view) | Misma fecha que B |
+| 9 de marzo | D | [respuestas](https://drive.google.com/file/d/1JSe7nXGgwF4nvsG5O-3Ejd8AJ7-nqkXE/view) · [cuadernillo](https://drive.google.com/file/d/1Lax_ghKfC691QZQCLnAIBBC-_CUrj4Ln/view) · [solucionario](https://drive.google.com/file/d/1Oh3dJBlQLLNasVoZLvqYzhYESwZNj9Qj/view) | [claves](https://drive.google.com/file/d/1RyB1fIhXX9J_9Tw6vWfFvrnIDIrkgGQ5/view) · [solucionario](https://drive.google.com/file/d/1h0h7G_XJlQ1Ta1ni2eVKD1I7Ha8r8sE1/view) |
+| 9 de marzo | E | [respuestas](https://drive.google.com/file/d/1jvtzd5WrbuNLMz87X-qioI25vBX7B47s/view) · [cuadernillo](https://drive.google.com/file/d/1oOG7QGlxz8AVkT_OBI_pNpnYko27rY1k/view) · [solucionario](https://drive.google.com/file/d/1tN2LYOCtMcDsJGTdh8Hbtf8AFQywuRcd/view) | Misma fecha que D |
+
 ### Siguiente revisión
 
-Continuar por 2024-II. El índice solo ofrece Medicina Humana de esa convocatoria, con 100 preguntas. Buscar y cotejar A, B, C, D y E en [Lumbreras](https://www.elumbreras.com.pe/admision-unmsm-2024-ii/) y [Saco Oliveros](https://www.sacooliveros.edu.pe/colegios/solucionarios/san-marcos). Después verificar 2024-I, 2023 y 2022 y seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. El índice por sí solo no acredita qué convocatorias se realizaron. Queda pendiente buscar fuentes de las preguntas actitudinales no transcritas y contrastar los casos sin clave si aparecen nuevos originales.
+Continuar por 2024-II B/C. Ambos enlaces de C contienen desarrollos. Revisar B91, B100, C52 y C67 primero. Los otros 98 inicios coinciden entre los solucionarios. Confirmar textos completos, figuras y orden antes de agrupar. En D/E coinciden 89 inicios de los cuadernillos. Contrastar D33–34, 37, 40–42, 80–84 y E49–50, 64–65, 69–70, 75, 85–88. Los cotejos preliminares no son una identificación definitiva de exclusivas.
+
+Después verificar 2024-I, 2023 y 2022 y seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. El índice por sí solo no acredita qué convocatorias se realizaron. Queda pendiente buscar fuentes de las preguntas actitudinales no transcritas y contrastar los casos sin clave si aparecen nuevos originales.

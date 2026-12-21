@@ -240,6 +240,15 @@ Se cotejaron los dos exámenes, hojas y desarrollos de Lumbreras del 16 de octub
 
 Por área se comprobaron 100 números, cinco alternativas por pregunta, cuatro lecturas, 20 figuras ampliables, los filtros y 93 claves propuestas. Quedan sin letra B4, 11, 55, 62, 74, 77, 79 y sus equivalentes C4, 11, 56, 63, 76, 79, 81 por discrepancias documentadas. El buscador incorpora 102 entradas, con vista previa y 200 destinos comprobados. Se preservaron los 17 423 resultados anteriores.
 
+### San Marcos 2023-I · Gestión y Humanidades
+
+Se cotejaron las pruebas, hojas y desarrollos de Lumbreras D/E del 15 de octubre de 2022 con Saco Oliveros (orden D). Se corrigió el año de la elección de Bloomberg en la tercera lectura según el [archivo de la ciudad de Nueva York](https://www.nyc.gov/assets/records/pdf/mayoral-collections/michael-r-bloomberg-2002-2013.pdf). En D85–87 y E81–83 se siguieron los dos desarrollos coincidentes. En D94 y E94 no figura Ib, IIc, IIIa entre las alternativas. La hoja abreviada de E permuta las respuestas 61 y 62.
+
+- D tiene 19 figuras y 87 claves propuestas. Pendientes 9, 15, 55, 56, 65, 68, 73, 76, 82, 83, 88, 94 y 96.
+- E tiene 17 figuras y 86 claves propuestas. Pendientes 9, 15, 51, 52, 61, 66, 73, 77, 84, 86, 87, 88, 94 y 96.
+- D aporta 33–34, 37, 40–42 y 80–84. E aporta 49–50, 64–65, 69–70, 75 y 85–88. Se comprobaron las 89 coincidencias, las 22 exclusivas, 200 números, 1000 opciones, filtros, temas, vistas previas, enlaces y conservación de los 17 525 resultados previos.
+- La convocatoria suma siete accesos de 100 preguntas, incluidas las dos versiones documentales de Medicina sin atribuirles un código oficial.
+
 ### Siguiente revisión
 
-Continuar por D/E de 2023-I. Seguir por 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.
+Revisar 2022-II, primero el estado real de C y Medicina, luego las demás áreas y la reprogramación de abril. Seguir por 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.

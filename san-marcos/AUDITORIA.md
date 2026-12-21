@@ -133,6 +133,14 @@ Material de [Lumbreras y ADUNI](https://www.elumbreras.com.pe/admision-unmsm-202
 - Se comprobaron los 100 destinos y casillas, cinco opciones por pregunta, cuatro lecturas y 99 letras. Se corrigieron las categorías de desarrollo moral y aprendizaje y cuatro vistas previas manteniendo las posiciones de los 16 597 resultados.
 - Inventario anterior. 2023-II Medicina y 2023-I A tienen 100 preguntas cada una. En 2022-II C y Medicina hay 100 por cuadernillo con cuatro alternativas. Medicina 80 sigue observada por potencia media frente a instantánea. En 2016-I hay 114 entradas en ADF y 110 en BCE. Se comprobaron numeración, casillas y correspondencia con el índice. Falta cotejar las variantes con los impresos.
 
+Se comprobó en [Pages](https://github.com/aludenah/banco-admision/actions/runs/50709308826) que el filtro de Psicología muestra las seis preguntas y sus casillas, la lectura 56–57, 54 sin clave y 57 E.
+
+### 2024-I · Área A
+
+- Se separó Ciencias de la Salud (9 de diciembre) de Medicina (10 de diciembre). Se siguió la numeración del examen de Lumbreras. Se compararon los desarrollos y las respuestas de la tabla por contenido, dado que cambia el orden de las opciones. Se recuperaron las dos columnas de la lectura 6–10, la portada de la crónica y el pasaje de Aiken para 56–57.
+- Quedan sin clave 1, 4, 5, 6 y 86 por discrepancia, y 35 porque 51 ≤ x ≤ 80 da 1218 soles, ausentes de las alternativas. Se detallaron los criterios de las demás divergencias en la hoja. Se corrigieron el siglo de 63 y el exponente de la rapidez de la luz en 80 con Saco Oliveros. Con los datos del problema se obtiene 3,3 V, alternativa E.
+- Validados los 100 artículos, 500 alternativas, 94 claves propuestas, cuatro lecturas, 18 figuras ampliables, filtros, anclas y las 100 vistas previas. El buscador conserva sus 16 597 resultados previos y llega a 16 697. Física 79–83 se clasificó en movimiento circular uniforme, efecto fotoeléctrico, trabajo mecánico y potencia, ondas electromagnéticas y circuitos.
+
 ### Siguiente revisión
 
-Continuar por 2024-I A, B/C y D/E. Seguir por 2023, 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-II.
+Continuar por 2024-I B/C y D/E. Seguir por 2023, 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-II.

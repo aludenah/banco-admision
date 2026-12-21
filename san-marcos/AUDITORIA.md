@@ -343,6 +343,11 @@ Confirmadas las carátulas de los archivos de Lumbreras y ADUNI. El primer bloqu
 - 97 claves de academia. A76 y A77 quedan sin letra por discrepancia con el [segundo solucionario del día 11](https://es.scribd.com/document/526058719/SAN-MARCOS-2021-SOLUCIONARIO-SABADO-11-SETIEMBRE). En A90 el desarrollo de Lumbreras obtiene 14 enlaces σ y 4 π, ausente en las alternativas.
 - Verificados 100 números, 400 alternativas, 22 figuras en enunciados y lecturas más las cuatro opciones gráficas de A16, seis lecturas o cuadros compartidos, claves, filtros y enlaces internos. Se comprobaron los 100 destinos, temas y vistas previas y las 18 476 fichas del buscador frente a las 18 376 anteriores. Despliegue previo de C confirmado en 50811236328.
 
+### 2021 · Área E
+
+- [ADUNI y Lumbreras, Humanidades y Ciencias Jurídicas y Sociales](https://drive.google.com/file/d/11CV6ZyUY8xsn60O6OMviOExuoKjAYVsD/view). El acta del Consejo Universitario citada en C fija el examen el 5 de septiembre. En E13 se remite al párrafo de la lectura adaptable, en E41 se normaliza «plebiscito» según la solución. E47 conserva la referencia a IV de la alternativa C aunque solo se imprimieron tres afirmaciones. La clave de academia corresponde a II, opción D.
+- Validación de las preguntas 1 a 100, 400 opciones, 100 claves propuestas, 10 lecturas, 21 figuras y tablas, filtros, temas, destinos y vistas previas. Se preservan las 18 476 fichas anteriores y se llega a 18 576. La ejecución 50860731447 confirmó el despliegue previo de Salud.
+
 ### Siguiente revisión
 
-Continuar con Humanidades 2021 y B/D en la [carpeta de Lumbreras](https://drive.google.com/drive/folders/1iYh0izF-DF2Gxjz-x0i4eBwK4goOi35r), después 2020. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.
+Continuar con [B y D del 4 de septiembre de 2021](https://drive.google.com/file/d/137UQfRRnqSJiA0MJxgjcHsMtyA2bTvNw/view), contrastar los rangos del solucionario combinado con los cuadernillos y seguir con 2020. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.

@@ -112,6 +112,27 @@ Tras el [despliegue de 907940d](https://github.com/aludenah/banco-admision/actio
 - Se enlazó el pasaje de Popper a E86–87. En Física se conservaron mΩ y μΩ·m del impreso en 91 y se explicitó en 92 el supuesto de velocidad constante hasta 6 s. Se balanceó la ecuación de 96. Las precisiones se muestran al filtrar las preguntas afectadas.
 - Se validaron ambas series de 1 a 100, 500 opciones por serie, 200 claves propuestas, 16 figuras ampliables en D y 12 en E, además de cinco opciones gráficas por área en 26. Se verificaron lecturas, anclas, cursos, temas, orden, concordancia de los pares, las 200 rutas y las vistas previas. El buscador mantuvo sus 16 486 resultados anteriores y sumó 111.
 
+La [publicación de D y E](https://github.com/aludenah/banco-admision/actions/runs/50674167804) se verificó en Pages. El selector ofreció seis rutas. Se comprobaron 100 preguntas y 500 alternativas por área, filtros de Economía y Filosofía, correspondencia D85/E81 y práctica E86 con el texto de Popper.
+
+### 2024-I · Fuentes
+
+Material de [Lumbreras y ADUNI](https://www.elumbreras.com.pe/admision-unmsm-2024-i/) y [Saco Oliveros](https://www.sacooliveros.edu.pe/colegios/solucionarios/san-marcos). Fechas de diciembre de 2023.
+
+| Área | Día | Lumbreras | Saco Oliveros |
+|---|---|---|---|
+| Medicina | 10 | [Examen](https://drive.google.com/file/d/1ulnsOhSonKfJRax82m_ej_DTzIfYV8AT/view) · [Respuestas](https://drive.google.com/file/d/1ZtegbmZuvsMWj9zcAw53NXB7CBGaoBdF/view) · [Desarrollo](https://drive.google.com/file/d/1czdTmwQC2-0pD9uknkkpMkJTiktedRfU/view) | [Solucionario](https://drive.google.com/file/d/12IrWPdxEXW2PKeC30BLL3gmA4hcM1hXX/view) |
+| A | 9 | [Examen](https://drive.google.com/file/d/17kA6cLPiuzIUOeeaR7SY_rNwLadR_ROp/view) · [Respuestas](https://drive.google.com/file/d/1f6PpNV7pIorqHHEcJTJ68L2azrEzBd6M/view) · [Desarrollo](https://drive.google.com/file/d/1SsZxgqRP4fYUvblc5S0ZMhTLaJXwZ14e/view) | [Solucionario](https://drive.google.com/file/d/1Nl2D98aQ3efCrMknEITZdTqKYnu3iXXc/view) |
+| B | 3 | [Examen](https://drive.google.com/file/d/1SvVyWb83qFaWEChapXwiwgg-SkmPzv8P/view) · [Respuestas](https://drive.google.com/file/d/1IWs30i03QfSvKYrKWSyVDvHhFHv5PwxF/view) · [Desarrollo](https://drive.google.com/file/d/12ulGvMo0ZivpATmWu_l3OfneOVCHXVFX/view) | [Solucionario](https://drive.google.com/file/d/1cpcPPGoTBxj6CcnubMUjcBsvWSX-_Qnm/view) |
+| C | 3 | [Examen](https://drive.google.com/file/d/1IXZ5bB8ZXLt84w5JnO1bjN_mRNkPv2q8/view) · [Respuestas](https://drive.google.com/file/d/1OkamoAlHtFm2HRWJybVx3EeSkNa40flW/view) · [Desarrollo](https://drive.google.com/file/d/1ZUSCEzlKSURRKIrckY0tAfx07FYml8yk/view) | [Solucionario](https://drive.google.com/file/d/1cpcPPGoTBxj6CcnubMUjcBsvWSX-_Qnm/view) |
+| D | 2 | [Examen](https://drive.google.com/file/d/1zejjmqVef4PD_2r9kXJ_1k1cOUefD3Tn/view) · [Respuestas](https://drive.google.com/file/d/12G9kH4i04ao22yQY_8R8xryq8CLpNmoA/view) · [Desarrollo](https://drive.google.com/file/d/1nIDjDMxGpbQEEN1k5YdpzlQvLhRZN6xu/view) | [Solucionario](https://drive.google.com/file/d/1SOJFinSlZJHYPXlVpYUyNFUwVYF8Hlrz/view) |
+| E | 2 | [Examen](https://drive.google.com/file/d/1NyfR924roFvNGe8nyng_yp5ii14ro-6c/view) · [Respuestas](https://drive.google.com/file/d/13Prm3PE7cMzBdstdt5Yso0aTLH2P1ued/view) · [Desarrollo](https://drive.google.com/file/d/1ya7lszLYWqM-Nh3amDwUbDYUotBtpPZv/view) | [Solucionario](https://drive.google.com/file/d/1SOJFinSlZJHYPXlVpYUyNFUwVYF8Hlrz/view) |
+
+### 2024-I · Medicina Humana
+
+- Se restituyó la lectura de Woolfolk de 56 y 57 con el solucionario de Saco Oliveros. Ambos desarrollos respaldan 11 B, 28 B, 53 A, 57 E, 58 D, 65 B y 67 A. Son propuestas de academia. Se anotaron la salvedad sobre II en 58 y los criterios de 45, 52 y 75. En 54 queda pendiente resolver C frente a E. La antigua D no coincide con ninguno de los dos solucionarios.
+- Se comprobaron los 100 destinos y casillas, cinco opciones por pregunta, cuatro lecturas y 99 letras. Se corrigieron las categorías de desarrollo moral y aprendizaje y cuatro vistas previas manteniendo las posiciones de los 16 597 resultados.
+- Inventario anterior. 2023-II Medicina y 2023-I A tienen 100 preguntas cada una. En 2022-II C y Medicina hay 100 por cuadernillo con cuatro alternativas. Medicina 80 sigue observada por potencia media frente a instantánea. En 2016-I hay 114 entradas en ADF y 110 en BCE. Se comprobaron numeración, casillas y correspondencia con el índice. Falta cotejar las variantes con los impresos.
+
 ### Siguiente revisión
 
-Continuar por 2024-I. Verificar el cuadernillo publicado de Medicina y localizar las cinco áreas por fecha y versión. Seguir por 2023, 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. El índice por sí solo no acredita qué convocatorias se realizaron. Buscar además originales para las preguntas actitudinales no transcritas, las casillas sin clave y la discrepancia de C93–94 de 2024-II.
+Continuar por 2024-I A, B/C y D/E. Seguir por 2023, 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-II.

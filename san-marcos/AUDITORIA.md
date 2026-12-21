@@ -405,6 +405,11 @@ La publicación de las cinco áreas de 2021 se confirmó en [Pages 50862875595](
 - Segundo cotejo con los apéndices de [Trilce A/B/D](https://www.trilce.edu.pe/storage/static/upload/1c036330-d759-11e9-927f-89e0fd9a770c.pdf) (101–123) y [Trilce C/E](https://www.trilce.edu.pe/storage/static/upload/44bb1080-d81b-11e9-a5eb-65fd82fe3b1d.pdf) (101–121). Se retiraron cinco claves propuestas por diferencias entre desarrollos en B5, D1, D5, E49 y E56. D80 y E83 también quedan en revisión.
 - Validadas 414 posiciones, 1656 alternativas y 383 claves propuestas. Las 31 casillas pendientes tienen nota. Curso, navegación, filtros, textos y buscador revisados con 203 fichas distintas para 2020-I y 18 891 globales. Se mantuvieron títulos, enlaces y vistas previas anteriores. Despliegue de Historia y Geografía confirmado en 50868974900.
 
+### 2020-I · Recuperación del índice
+
+- La lectura de salida del terminal insertó un marcador de recorte al exceder 1 MiB. La prueba local del buscador había usado el archivo íntegro. Se comprobó la anomalía al parsear de nuevo la copia en GitHub. Restaurado el JSON completo desde la generación local de Economía y Filosofía, con prefijo y sufijo idénticos a ambos lados del recorte.
+- Desde este bloque, lectura por fragmentos y comprobación del JSON que se envía, rechazo explícito de marcadores de omisión y cotejo del archivo íntegro en el commit antes de mover las ramas. El despliegue anterior fue 50869923874.
+
 ### Siguiente revisión
 
-Continuar 2020-I con Física desde A79, B80, C82, D89 y E89. Diferenciar las preguntas comunes y propias en Física, Química y Biología. Mantener la búsqueda del examen virtual de 2020-II. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.
+Continuar 2020-I con Física desde A79, B80, C82, D89 y E89. Completar Química y Biología. Mantener la búsqueda del examen virtual de 2020-II. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.

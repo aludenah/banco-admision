@@ -337,6 +337,12 @@ Confirmadas las carátulas de los archivos de Lumbreras y ADUNI. El primer bloqu
 - 100 preguntas, 400 alternativas, 5 lecturas y 24 figuras y cuadros. 99 claves de academia. Se ordenan por contenido los desarrollos 13 y 14 y se explican los ajustes de 21, 86 y 91. C73 sin letra hasta contrastar la proposición sobre la causa exclusiva de la variación demográfica.
 - Probados numeración, enlaces de ida y vuelta, filtros, 100 vistas previas y temas. El buscador reconoce C en la carpeta anual y pasa de 18 276 a 18 376 fichas sin alterar las anteriores. La ejecución 50810021417 publicó el cierre de las cinco áreas de 2022-I.
 
+### 2021 · Área A
+
+- [ADUNI y Lumbreras, Ciencias de la Salud](https://drive.google.com/file/d/1wDJwkhYb66qt3uPttIFtyB8WxWvQETEz/view), 11 de septiembre. Se mantiene el orden de sus opciones. [Pamer, pp. 10 y 16](https://es.scribd.com/document/728445833/EXAMEN-SAN-MARCOS-11-SET-2021-2) permite restituir S/40 en la alternativa B de A38 y adaptar el pasaje de Bilbeny para A77–78. La adaptación está señalada. A65 corrige VI por IV.
+- 97 claves de academia. A76 y A77 quedan sin letra por discrepancia con el [segundo solucionario del día 11](https://es.scribd.com/document/526058719/SAN-MARCOS-2021-SOLUCIONARIO-SABADO-11-SETIEMBRE). En A90 el desarrollo de Lumbreras obtiene 14 enlaces σ y 4 π, ausente en las alternativas.
+- Verificados 100 números, 400 alternativas, 22 figuras en enunciados y lecturas más las cuatro opciones gráficas de A16, seis lecturas o cuadros compartidos, claves, filtros y enlaces internos. Se comprobaron los 100 destinos, temas y vistas previas y las 18 476 fichas del buscador frente a las 18 376 anteriores. Despliegue previo de C confirmado en 50811236328.
+
 ### Siguiente revisión
 
-Continuar con Salud 2021, luego Humanidades y B/D de la carpeta de Lumbreras indicada arriba. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.
+Continuar con Humanidades 2021 y B/D en la [carpeta de Lumbreras](https://drive.google.com/drive/folders/1iYh0izF-DF2Gxjz-x0i4eBwK4goOi35r), después 2020. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.

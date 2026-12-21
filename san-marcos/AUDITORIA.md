@@ -234,6 +234,12 @@ El [acuerdo del 24 de octubre](https://consejouniversitario.unmsm.edu.pe/wp-cont
 - Se conservan las opciones impresas de 30 pese a que el desarrollo da 3072. En 40 las letras de las dos últimas opciones se cotejaron visualmente. En 79 se obtiene 9,61 m/s² con los datos del enunciado, en 80 VVF se corresponde con I y II y en 88 el diagrama procede del desarrollo del mismo solucionario para restituir el OH. Pendientes de clave 30, 77, 81, 84, 86, 94 y 98.
 - Se comprobaron 100 números y temas, 500 opciones, 93 claves propuestas, 24 figuras, cuatro lecturas, filtros, enlaces internos y 100 vistas previas. Buscador de 17 323 a 17 423 resultados sin alterar los anteriores. [Despliegue de Salud](https://github.com/aludenah/banco-admision/actions/runs/50746655310).
 
+### San Marcos 2023-I · Ciencias Básicas e Ingenierías
+
+Se cotejaron los dos exámenes, hojas y desarrollos de Lumbreras del 16 de octubre con el solucionario B/C de Saco Oliveros enlazado arriba. Este último permite restituir la lectura sobre las islas Feroe omitida en ambos exámenes de Lumbreras. Se conservaron por separado B93 y B100, C52 y C67. Las otras 98 coinciden al alinear la numeración. Se comprobó la superposición de las láminas de la 22 con la hoja gráfica.
+
+Por área se comprobaron 100 números, cinco alternativas por pregunta, cuatro lecturas, 20 figuras ampliables, los filtros y 93 claves propuestas. Quedan sin letra B4, 11, 55, 62, 74, 77, 79 y sus equivalentes C4, 11, 56, 63, 76, 79, 81 por discrepancias documentadas. El buscador incorpora 102 entradas, con vista previa y 200 destinos comprobados. Se preservaron los 17 423 resultados anteriores.
+
 ### Siguiente revisión
 
-Continuar por B/C del 16 de octubre y D/E del 15 de octubre de 2023-I. Seguir por 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.
+Continuar por D/E de 2023-I. Seguir por 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.

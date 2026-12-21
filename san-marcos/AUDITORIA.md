@@ -319,6 +319,12 @@ Confirmadas las carátulas de los archivos de Lumbreras y ADUNI. El primer bloqu
 - E21 según la hoja de respuestas y la serie dibujada. En E34 se explicita el recorrido mínimo. En E79 el PDF distingue L fija de K fija mediante una barra que se pierde en el texto extraído. Se restituyeron ambas. En E94 se corrigió la fórmula con la masa molar del desarrollo.
 - Verificados enlaces internos, cursos, secciones, temas y 100 vistas previas. Los 17 964 resultados anteriores se conservan. Total de 18 064. GitHub Pages confirmó la publicación previa de Salud en la ejecución 50806208328.
 
+### 2022-I · Ciencias Básicas y Ciencias Económicas y de la Gestión
+
+- Confrontados ambos exámenes de Lumbreras del 27 de noviembre, sus dos desarrollos y sus hojas de respuestas. Coinciden íntegramente los enunciados y alternativas de 88 preguntas con sus números respectivos. B tiene 12 propias (38, 42, 45, 84–86, 91–93, 98–100) y D otras 12 (49–50, 59–60, 67, 70, 79–84).
+- Se documentan los porcentajes de la tabla 16 y se restituyen las opciones gráficas de la 18. En B44 y D42, base 4 y altura 2√2 confirman el área del desarrollo, 4√2 cm². Sin letra en B64–67 y D65–70, 80 y 82 por divergencia entre la respuesta breve y la explicación.
+- Se verificaron 200 preguntas, 800 alternativas, lecturas, figuras, claves, anclas, secciones, cursos y 200 vínculos del buscador. Las 112 fichas nuevas conservan las 18 064 anteriores, total 18 176. A, B, D y E suman 400 preguntas y 384 claves de academia. Falta C del 5 de diciembre. El despliegue previo de E finalizó correctamente en la ejecución 50806940130.
+
 ### Siguiente revisión
 
-Continuar con B y D del 27 de noviembre de 2021, 88 preguntas compartidas y 12 propias por área. Mantener abierta la búsqueda de Ingeniería 2022-I y avanzar con 2021. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.
+Contrastar Ingeniería 2022-I con una fuente alternativa si aparece. Seguir con Ingeniería 2021, luego Salud, Humanidades y B/D de la carpeta de Lumbreras indicada arriba. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.

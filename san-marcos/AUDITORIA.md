@@ -186,6 +186,13 @@ El cotejo inicial de los enunciados identifica 98 coincidencias B/C y 89 D/E. Re
 - Hay 93 claves propuestas. Quedan sin letra 1, 10, 15, 52, 65, 66 y 69. En 65 las dos ediciones dicen «inferiores» en A y discrepan en la solución.
 - Comprobados 100 números, 500 opciones, cinco lecturas, 14 gráficos, filtros, anclas, temas, enlaces y vistas previas. El buscador pasa de 16 910 a 17 010 resultados sin cambiar los anteriores. Medicina se desplegó en [Pages](https://github.com/aludenah/banco-admision/actions/runs/50712171374).
 
+### 2023-II · B Ciencias Básicas y C Ingenierías
+
+- La portada de Lumbreras dice 2023-II, aunque algunos encabezados interiores indican 2023-I. Se cotejó con Saco Oliveros del domingo 26 de marzo de 2023, que recoge C. Se conservaron los enunciados y el orden de alternativas del examen de Lumbreras. La lectura de Educación Cívica corresponde a B62–63 y C63–64.
+- Se verificaron 98 coincidencias y cuatro exclusivas. B93 trata del CO₂ y B100 de evolución convergente. C52 evalúa puntuación y C67 el paro de 1977. Las dos exclusivas de B se contrastaron con la tabla y el desarrollo de Lumbreras. En B93 la gráfica abarca 2000 años aunque el enunciado dice 200.
+- En ambas áreas se sigue a Lumbreras en 10 y a Saco Oliveros en 13 por el pasaje de Nadia. Sin letra por discrepancia B2, 6, 9, 54, 57 y 65 y sus equivalentes C2, 6, 9, 55, 58 y 66. Se comprobaron 200 números, 1000 alternativas, 188 claves propuestas, ocho lecturas, 49 gráficos, enlaces, filtros y temas. El buscador pasó de 17 010 a 17 112 resultados con 200 destinos nuevos.
+- Se comprobó [la publicación de Salud](https://github.com/aludenah/banco-admision/actions/runs/50712894005) y en el sitio las 100 preguntas de Salud y las 100 de Medicina, las claves A36 y M76 y el filtro de Física A79–83.
+
 ### Siguiente revisión
 
-Continuar por 2023-II B/C y D/E y cotejar C93–94 de 2024-I con el original. Seguir por 2023, 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-II.
+Continuar por 2023-II D/E y cotejar C93–94 de 2024-I con el original. Seguir por 2023, 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-II.

@@ -278,6 +278,14 @@ Se cotejaron la edición existente y la terna de Lumbreras enlazada arriba. El s
 
 Se comprobaron 100 números, 400 alternativas, tres lecturas, 12 figuras, filtros, anclas y 17 652 resultados del buscador. Quedan 94 claves propuestas. Se documentaron las diferencias de 45, 71, 72, 95 y 98. No se da letra en 9, 10, 63, 64, 80 y 92. En 80 se distinguen la potencia media de 160 kW y la instantánea final de 320 kW. [Despliegue de C y E](https://github.com/aludenah/banco-admision/actions/runs/50750366953) completado.
 
+### 2022-II · Ciencias Básicas y Ciencias Económicas y de la Gestión
+
+Se incorporaron los dos exámenes del 13 de marzo con sus hojas y desarrollos de Lumbreras. Para D y las preguntas compartidas se contrastó el solucionario de Saco Oliveros por contenido de respuesta. Se mantienen las alternativas en el orden de Lumbreras. [Despliegue de Medicina](https://github.com/aludenah/banco-admision/actions/runs/50802424075) completado.
+
+- Coinciden 88 preguntas. Son propias B38, 42, 45, 84–86, 91–93 y 98–100 y D49–50, 59–60, 67, 70, 78 y 80–84. Se corrigieron la preposición de 15, los grados de 21, el vértice D de 37 y la frase de empatía de D59. Se adaptó la lectura de Rorty a B78–79 y D87–88.
+- Quedan sin letra B1, 10, 14, 26, 63, 64, 67 y D1, 10, 14, 26, 59, 64, 65, 69 por divergencias. En D84 se sigue la coincidencia entre la hoja breve, el gráfico y Saco Oliveros.
+- Comprobados 200 números, 800 opciones, filtros de curso y sección, 20 figuras en B y 19 en D más las opciones gráficas de 29. Se verificaron los 200 destinos con sus temas y vistas previas, 112 resultados nuevos y los 17 652 anteriores sin alteraciones.
+
 ### Siguiente revisión
 
-Incorporar B y D del 13 de marzo de 2022 y A del 12 de marzo, con las fuentes anteriores. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.
+Continuar por Ciencias de la Salud del 12 de marzo de 2022, con la terna de Lumbreras enlazada arriba. Después revisar 2022-I. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.

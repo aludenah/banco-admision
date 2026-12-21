@@ -331,6 +331,12 @@ Confirmadas las carátulas de los archivos de Lumbreras y ADUNI. El primer bloqu
 - C15 queda sin letra. El escaneo carece de marca. La respuesta de [Lumbreras y ADUNI](https://www.studocu.com/pe/document/universidad-nacional-mayor-de-san-marcos/examen-de-admision/sol-adm-unmsm-area-c/66821116) corresponde a A al reordenar las alternativas. Trilce opta por C.
 - Comprobados el recorrido del 1 al 100, las 400 alternativas, 99 claves de academia, enlaces internos, filtros, 100 temas y vistas previas y los cinco destinos de la portada. El buscador pasa de 18 176 a 18 276 fichas sin cambios en los resultados anteriores. En 2022-I hay 500 preguntas y 483 claves. El despliegue anterior de B y D se confirmó en la ejecución 50807757781.
 
+### 2021 · Área C
+
+- [Acta del Consejo Universitario, p. 18](https://consejouniversitario.unmsm.edu.pe/wp-content/uploads/2025/12/ACUERDO-DE-ACTA-N%C2%B0-002-2021.pdf#page=18) y [solucionario de Ingenierías de ADUNI y Lumbreras](https://drive.google.com/file/d/1hbBSrVwtIvWGstD6Oibh_vKeCopnqyI_/view). Se conserva la convocatoria anual del 12 de septiembre, sin sufijo semestral.
+- 100 preguntas, 400 alternativas, 5 lecturas y 24 figuras y cuadros. 99 claves de academia. Se ordenan por contenido los desarrollos 13 y 14 y se explican los ajustes de 21, 86 y 91. C73 sin letra hasta contrastar la proposición sobre la causa exclusiva de la variación demográfica.
+- Probados numeración, enlaces de ida y vuelta, filtros, 100 vistas previas y temas. El buscador reconoce C en la carpeta anual y pasa de 18 276 a 18 376 fichas sin alterar las anteriores. La ejecución 50810021417 publicó el cierre de las cinco áreas de 2022-I.
+
 ### Siguiente revisión
 
-Continuar con Ingeniería 2021, luego Salud, Humanidades y B/D de la carpeta de Lumbreras indicada arriba. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.
+Continuar con Salud 2021, luego Humanidades y B/D de la carpeta de Lumbreras indicada arriba. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.

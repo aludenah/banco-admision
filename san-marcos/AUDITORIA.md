@@ -141,6 +141,14 @@ Se comprobó en [Pages](https://github.com/aludenah/banco-admision/actions/runs/
 - Quedan sin clave 1, 4, 5, 6 y 86 por discrepancia, y 35 porque 51 ≤ x ≤ 80 da 1218 soles, ausentes de las alternativas. Se detallaron los criterios de las demás divergencias en la hoja. Se corrigieron el siglo de 63 y el exponente de la rapidez de la luz en 80 con Saco Oliveros. Con los datos del problema se obtiene 3,3 V, alternativa E.
 - Validados los 100 artículos, 500 alternativas, 94 claves propuestas, cuatro lecturas, 18 figuras ampliables, filtros, anclas y las 100 vistas previas. El buscador conserva sus 16 597 resultados previos y llega a 16 697. Física 79–83 se clasificó en movimiento circular uniforme, efecto fotoeléctrico, trabajo mecánico y potencia, ondas electromagnéticas y circuitos.
 
+Se confirmó el [despliegue de Salud](https://github.com/aludenah/banco-admision/actions/runs/50709845735).
+
+### 2024-I · Áreas B y C
+
+- Se usaron los exámenes de Lumbreras del 3 de diciembre y se cotejaron por contenido con los desarrollos de Lumbreras y Saco Oliveros enlazados arriba. Hay 98 preguntas comunes. B91 y B100 son propias de Ciencias Básicas. C52 y C67 son propias de Ingenierías. C93 es el cicloalcano y C94 es la pila según el examen, en orden inverso a Saco Oliveros. El desarrollo de Lumbreras para C incluye la amina de B91 en lugar de la pila. Pendiente el original para zanjar esa diferencia.
+- Se corrigió el segundo extremo de 26 a N con Saco Oliveros. En 38 se siguieron los 50° de los dos desarrollos. Se contrastaron las claves de Química y Biología por contenido porque la hoja breve discrepa en B87–92 y B94–99 y sus equivalentes de C. En ambas áreas se dejaron sin letra 2, 3, 5, 32 y 48, además de B57, B61 y B67 y sus equivalentes C58, C62 y C69. En 32 los datos del descuento son incompatibles. En los otros siete casos no hay acuerdo suficiente entre solucionarios.
+- Se comprobaron 200 artículos, mil alternativas, 184 claves propuestas, 41 figuras, tres lecturas por área, numeración, filtros, anclas, temas y vistas previas. Se ejecutó el agrupamiento real del buscador y se validaron los 200 destinos y 102 resultados nuevos. Se conservaron los 16 697 anteriores.
+
 ### Siguiente revisión
 
-Continuar por 2024-I B/C y D/E. Seguir por 2023, 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-II.
+Continuar por 2024-I D/E y cotejar C93–94 de 2024-I con el original. Seguir por 2023, 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-II.

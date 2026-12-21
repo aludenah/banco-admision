@@ -272,6 +272,12 @@ De [Saco Oliveros](https://sacooliveros.edu.pe/colegios/solucionarios/san-marcos
 - C tiene 19 figuras y 92 letras propuestas. Sin consenso en 9, 55, 56, 64, 71, 73, 76 y 86. E tiene 16 figuras y 93 letras propuestas. Sin consenso en 9, 47, 48, 60, 72, 74 y 78. E49 incluye el grabado de Stradano del impreso, página 13.
 - E aporta las preguntas 44, 49, 50, 55, 56, 64, 65, 68–70, 75, 80 y 85–88. C aporta 33, 34, 37, 38, 41–45, 86–88, 93, 94, 99 y 100. Se comprobaron 84 coincidencias, 200 números, 800 opciones, 200 enlaces, temas y vistas previas. El buscador pasa a 17 652 resultados conservando las posiciones de todos los demás cuadernillos.
 
+### 2022-II · Medicina Humana
+
+Se cotejaron la edición existente y la terna de Lumbreras enlazada arriba. El solucionario de Saco Oliveros del 2 de abril corresponde a Ingeniería. Los cursos de las preguntas 34 y 35 pasan a Álgebra y los de 37 y 38 a Geometría para que coincidan con sus temas reales. Se añadieron las 100 vistas previas sin mover las posiciones del índice.
+
+Se comprobaron 100 números, 400 alternativas, tres lecturas, 12 figuras, filtros, anclas y 17 652 resultados del buscador. Quedan 94 claves propuestas. Se documentaron las diferencias de 45, 71, 72, 95 y 98. No se da letra en 9, 10, 63, 64, 80 y 92. En 80 se distinguen la potencia media de 160 kW y la instantánea final de 320 kW. [Despliegue de C y E](https://github.com/aludenah/banco-admision/actions/runs/50750366953) completado.
+
 ### Siguiente revisión
 
-Completar el cotejo de Medicina de 2022-II (especialmente 9, 10, 45, 63, 64, 72, 80, 92, 95 y 98), e incorporar B, D y A de marzo con las fuentes anteriores. Seguir por 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.
+Incorporar B y D del 13 de marzo de 2022 y A del 12 de marzo, con las fuentes anteriores. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.

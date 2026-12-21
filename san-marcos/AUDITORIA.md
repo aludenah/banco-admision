@@ -149,6 +149,14 @@ Se confirmó el [despliegue de Salud](https://github.com/aludenah/banco-admision
 - Se corrigió el segundo extremo de 26 a N con Saco Oliveros. En 38 se siguieron los 50° de los dos desarrollos. Se contrastaron las claves de Química y Biología por contenido porque la hoja breve discrepa en B87–92 y B94–99 y sus equivalentes de C. En ambas áreas se dejaron sin letra 2, 3, 5, 32 y 48, además de B57, B61 y B67 y sus equivalentes C58, C62 y C69. En 32 los datos del descuento son incompatibles. En los otros siete casos no hay acuerdo suficiente entre solucionarios.
 - Se comprobaron 200 artículos, mil alternativas, 184 claves propuestas, 41 figuras, tres lecturas por área, numeración, filtros, anclas, temas y vistas previas. Se ejecutó el agrupamiento real del buscador y se validaron los 200 destinos y 102 resultados nuevos. Se conservaron los 16 697 anteriores.
 
+Se confirmó el [despliegue de B y C](https://github.com/aludenah/banco-admision/actions/runs/50710669875).
+
+### 2024-I · Áreas D y E
+
+- Se cotejaron los cuadernillos de Lumbreras y los desarrollos de ambas academias del 2 de diciembre. Se conservó la numeración de los exámenes. Las once propias de D son 33–34, 37, 40–42 y 80–84. Las once de E son 49–50, 64–65, 69–70, 75 y 85–88. La lectura de Kubes corresponde a D85–86 y E81–82 pese a la referencia impresa a 92–93. Se corrigieron erratas de la lectura en inglés con Saco Oliveros, símbolos de ángulos y la resistencia de 10 Ω en 91.
+- Sin clave por discrepancias D4, 62, 67, 80, 86 y 87, E4, 58, 63, 82, 83 y 85. En E86–88 se siguieron los desarrollos coincidentes frente a la tabla breve. Se explican las discrepancias al pie de cada hoja.
+- Comprobados 200 artículos, mil alternativas, 188 claves propuestas, cuatro lecturas y 14 figuras por área, filtros, anclas, temas y vistas previas. El buscador incorpora 89 resultados compartidos y 22 exclusivos con sus 200 destinos. Se conservaron los 16 799 anteriores. Total tras la integración, 16 910.
+
 ### Siguiente revisión
 
-Continuar por 2024-I D/E y cotejar C93–94 de 2024-I con el original. Seguir por 2023, 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-II.
+Continuar por las variantes de 2023-II y cotejar C93–94 de 2024-I con el original. Seguir por 2023, 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-II.

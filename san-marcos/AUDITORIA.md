@@ -203,6 +203,26 @@ El cotejo inicial de los enunciados identifica 98 coincidencias B/C y 89 D/E. Re
 
 El [acuerdo del 24 de octubre](https://consejouniversitario.unmsm.edu.pe/wp-content/uploads/2025/12/ACUERDO-DE-ACTA-N%C2%B0-050-2022.pdf) anuló el examen de Salud del 23 de octubre. La UNMSM [aprobó los resultados](https://consejouniversitario.unmsm.edu.pe/wp-content/uploads/2025/12/ACUERDO-DE-ACTA-N%C2%B0-053-2022.pdf) de las pruebas del 10 y 11 de diciembre de 2022. El [informe de gestión](https://consejouniversitario.unmsm.edu.pe/wp-content/uploads/2025/10/INFORME-DE-GESTIO-2023.pdf#page=31) confirma además el 15 y 16 de octubre. El cuadernillo A disponible comienza con Uber. Verificar la jornada por contenido antes de crear la variante.
 
+### 2023-I · Fuentes por cuadernillo
+
+[Índice de Lumbreras](https://www.elumbreras.com.pe/admision-unmsm-2023-i/) y [archivo de Saco Oliveros](https://sacooliveros.edu.pe/colegios/solucionarios/san-marcos). El [solucionario del 23 de octubre](https://drive.google.com/file/d/1Ssr8N0jrYE54f9UlVnN9VF_vlRqaUsNv/view) empieza con mortalidad en el Perú. Se excluye la prueba anulada.
+
+| Edición | Lumbreras y ADUNI | Saco Oliveros |
+| --- | --- | --- |
+| Medicina · Uber | [Examen](https://drive.google.com/file/d/1UQqLOdX0fCpQpL1YSE0fzw2dmgO1CPoI/view) · [Respuestas](https://drive.google.com/file/d/1mnRlbM-EaiOYr72QpKmu-Pjou_T84XTn/view) · [Desarrollo](https://drive.google.com/file/d/1blWR40-WFJieHNR9SbQUUCkjO83QdIVo/view) | Ver variante separada |
+| Salud · Viñetas | [Examen](https://drive.google.com/file/d/16kjfLqu6_QUkEJ-gVW-q088vqVeH_tLa/view) · [Respuestas](https://drive.google.com/file/d/1_0P_kGvhAX3S68pXA-HwYRLR3BYmdCmk/view) · [Desarrollo](https://drive.google.com/file/d/1GuoArZ2TnvfyLrvFq6jREOKwPMh998Go/view) | [Desarrollo](https://drive.google.com/file/d/199Aa4IgLGhS_NW6JsKwtTba-LrQ1NO5f/view) |
+| B | [Examen](https://drive.google.com/file/d/1ixvvlT7OAjvICs6K3KPFpFKSog_U6xvk/view) · [Respuestas](https://drive.google.com/file/d/1ACdELXTkv5yRE6ZjCj59CZ0Mpn8zOSMk/view) · [Desarrollo](https://drive.google.com/file/d/1CvU3Eik7musEULt-BH6friE8H1xYnRJG/view) | [Desarrollo](https://drive.google.com/file/d/1XN0VzSL48_GLARO19JcBwTojjxl_OxS0/view) |
+| D | [Examen](https://drive.google.com/file/d/1sL-1aK3036nEXMzrSMQqBKDfTKhLry3d/view) · [Respuestas](https://drive.google.com/file/d/1eJH1xj3N0IjmgzhDEAVBzWGo9KigJdd_/view) · [Desarrollo](https://drive.google.com/file/d/1kCKCQq3F8Xutbo49sMlMPQl83g0qzl9E/view) | [Desarrollo](https://drive.google.com/file/d/1nxoMC3LM02EQlvDa8ACBt-KF1JlKo0Qb/view) |
+| C | [Examen](https://drive.google.com/file/d/1UT5uzR9ZasHy2TA2IX-aykfyVziVnFc6/view) · [Respuestas](https://drive.google.com/file/d/1TE_UEB1XLWfhJbjqCtw4dSNgxGnCxtxd/view) · [Desarrollo](https://drive.google.com/file/d/1Dzfsc4bp1JKRi9vBP-fg5DbI3tJ-ZK3G/view) | [Desarrollo](https://drive.google.com/file/d/1XN0VzSL48_GLARO19JcBwTojjxl_OxS0/view) |
+| E | [Examen](https://drive.google.com/file/d/1-iqeLcs3dQG_McaqOl4NOG9gGylIb7s5/view) · [Respuestas](https://drive.google.com/file/d/1Qli5yVUvqjOhLldRSyeXchnh6vONTX3p/view) · [Desarrollo](https://drive.google.com/file/d/1A80puiX9RhF77bTEEAbQCml8B9kKBj1I/view) | [Desarrollo](https://drive.google.com/file/d/1nxoMC3LM02EQlvDa8ACBt-KF1JlKo0Qb/view) |
+| Medicina · Turner | Sin correspondencia establecida | [Desarrollo del 11 de diciembre](https://drive.google.com/file/d/18dhMDdPsbwed_RKejGYAtNfys-VoQPQ6/view) |
+
+### 2023-I · Medicina Humana, edición de Lumbreras
+
+- Las 100 preguntas existentes de la ruta 2023-i-a corresponden al cuadernillo que Lumbreras identifica como Medicina Humana del domingo. Se conservan sus enlaces y se identifica la fuente en el selector y el buscador. El otro desarrollo de Medicina comienza con Turner, trata de la viruela símica en inglés y termina en el Parque de las Leyendas. No se trasladan claves entre ambos ni se asigna un código oficial a las versiones.
+- Cambian 3 a B y 77 a B según el desarrollo. Quedan pendientes 2, 7 y 59. Se explican las diferencias en 6, 11, 18, 40, 53, 65, 87, 89 y 100, con enlace al salvoconducto de Trento en 65. Corregida la transcripción de biotina.
+- Comprobados 100 números y temas, 500 opciones, 97 claves propuestas, 19 figuras y enlaces internos. Se conservan las 17 223 posiciones del buscador. [Despliegue de 2023-II D/E](https://github.com/aludenah/banco-admision/actions/runs/50714194403).
+
 ### Siguiente revisión
 
-Continuar por 2023-I, identificar la versión de Salud ya presente y buscar la otra jornada de diciembre, B/C y D/E. Seguir por 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.
+Continuar por 2023-I Salud del sábado, Medicina de Saco Oliveros, B/C y D/E. Seguir por 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.

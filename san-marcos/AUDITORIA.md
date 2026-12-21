@@ -286,6 +286,18 @@ Se incorporaron los dos exámenes del 13 de marzo con sus hojas y desarrollos de
 - Quedan sin letra B1, 10, 14, 26, 63, 64, 67 y D1, 10, 14, 26, 59, 64, 65, 69 por divergencias. En D84 se sigue la coincidencia entre la hoja breve, el gráfico y Saco Oliveros.
 - Comprobados 200 números, 800 opciones, filtros de curso y sección, 20 figuras en B y 19 en D más las opciones gráficas de 29. Se verificaron los 200 destinos con sus temas y vistas previas, 112 resultados nuevos y los 17 652 anteriores sin alteraciones.
 
+### 2022-II · Ciencias de la Salud
+
+Se incorporó A del 12 de marzo con la terna de Lumbreras. El examen de Medicina del mismo día quedó anulado y se conserva únicamente el de la nueva fecha. [Despliegue de B y D](https://github.com/aludenah/banco-admision/actions/runs/50803602603) completado.
+
+- En A27 la cuarta opción está vacía tanto en el examen como en el desarrollo. Se usó como respaldo secundario la [transcripción con los cuatro valores](https://www.studocu.com/pe/document/universidad-nacional-mayor-de-san-marcos/examen-de-admision/claves-a-2022-2-desrrollo/72451513) del mismo marcador de vóley. Su orden es 3, 1, 5, 2. Se conservan las tres primeras de Lumbreras y se restituye el 2 en D. La diferencia mínima es 1. Pendiente confirmar el orden con un original.
+- En A32 y A33 se prefirió el desarrollo a la hoja breve. El crecimiento da 51 200 mosquitos y el ingreso pertenece al intervalo [1500, 2000). Se anotaron las correcciones en la página. Las claves son propuestas de academia, sin carácter oficial.
+- Validados 100 números, 400 alternativas, cuatro lecturas, 17 figuras, anclas, filtros de curso y sección, temas y 100 vistas previas. La portada contiene A, B, C, D, E y Medicina. Se mantienen los 17 764 resultados anteriores y se llega a 17 864.
+
+### 2022-I · Fuentes de partida
+
+Consultar el [reglamento de la UNMSM, anexo 6](https://medicina.unmsm.edu.pe/wp-content/uploads/2021/08/5.-R.R.-N.o-0013043-2021.pdf#page=28) y [Lumbreras](https://www.elumbreras.com.pe/admision-unmsm-2022-i/). La página de esta editorial repite el rótulo Salud. Comprobar cada carátula antes de atribuir un área. El enlace al pie corresponde a 2021.
+
 ### Siguiente revisión
 
-Continuar por Ciencias de la Salud del 12 de marzo de 2022, con la terna de Lumbreras enlazada arriba. Después revisar 2022-I. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.
+Cotejar los cuadernillos de 2022-I, comenzando por las jornadas de diciembre de 2021. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.

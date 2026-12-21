@@ -313,6 +313,12 @@ Confirmadas las carátulas de los archivos de Lumbreras y ADUNI. El primer bloqu
 - Salud. Validadas 100 preguntas, 400 opciones, tres lecturas, 22 figuras, filtros, anclas, temas y vistas previas. Se conservan los 17 864 resultados previos y se llega a 17 964. Las 97 claves son de academia. En A79 se conserva el valor duplicado en B y D sin asignar letra. Pendientes A93 y A94 por discrepancias entre respuestas y desarrollo.
 - En A34 se usa EF de 20 m según el desarrollo. Se ajustaron el vector de A82 y la fórmula del benceno en A89 con el mismo criterio. Se verificó en el sitio la navegación a los seis cuadernillos de 2022-II publicados hasta 20e1f8b.
 
+### 2022-I · Humanidades y Ciencias Jurídicas y Sociales
+
+- Cuadernillo E de Lumbreras y ADUNI del 28 de noviembre, enlazado arriba. Cotejadas 100 preguntas, 400 alternativas, 21 figuras, cuatro lecturas y 99 claves. E55 sin letra por discrepancia entre VVFV en la hoja y VVVF en el desarrollo.
+- E21 según la hoja de respuestas y la serie dibujada. En E34 se explicita el recorrido mínimo. En E79 el PDF distingue L fija de K fija mediante una barra que se pierde en el texto extraído. Se restituyeron ambas. En E94 se corrigió la fórmula con la masa molar del desarrollo.
+- Verificados enlaces internos, cursos, secciones, temas y 100 vistas previas. Los 17 964 resultados anteriores se conservan. Total de 18 064. GitHub Pages confirmó la publicación previa de Salud en la ejecución 50806208328.
+
 ### Siguiente revisión
 
-Continuar con E de 2022-I del 28 de noviembre y B/D del 27. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.
+Continuar con B y D del 27 de noviembre de 2021, 88 preguntas compartidas y 12 propias por área. Mantener abierta la búsqueda de Ingeniería 2022-I y avanzar con 2021. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.

@@ -128,7 +128,7 @@ function more(){
  byId('more').hidden=shown>=filtered.length;
 }
 async function init(){
- const {temas,secciones,examenes,variantes2027={},grupos2026II={},variantes2026I={},variantes2025II={},variantesSM={}}=await getJSON('indice.json?v=sm22ia');
+ const {temas,secciones,examenes,variantes2027={},grupos2026II={},variantes2026I={},variantes2025II={},variantesSM={}}=await getJSON('indice.json?v=sm22ie');
  // Las vistas previas existentes tienen posiciones fijas en textos-N.json.
  // Las áreas pueden compartir un enunciado con distinta numeración.
  const shared=new Map(), groups=new Map();

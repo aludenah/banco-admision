@@ -444,6 +444,13 @@ La publicación de las cinco áreas de 2021 se confirmó en [Pages 50862875595](
 - Se conservaron las formas que deben evaluar los postulantes, los siete subrayados del poema de Espronceda, los nueve segmentos de morfología, el texto sin puntuación y el grabado de Doré. En C49 y E40 discrepan FVV y FFV. En E50 hay respuestas distintas sobre la novela de Vargas Llosa. Las tres casillas quedan en revisión.
 - Se verificaron 58 posiciones con cinco opciones por pregunta, 55 claves, rangos, filtros, temas y navegación. Acumulado de 266 posiciones (51, 55, 56, 54 y 50), 1330 alternativas, 241 claves y 25 casillas en revisión. Las 131 fichas de 2019-II llevan el total a 19 065, con las anteriores intactas.
 
+### 2019-II · Psicología, Educación Cívica, Historia y Geografía
+
+- GitHub Pages completó la ejecución 50877842380. Se contrastaron los dos PDF de Saco Oliveros, los dos de Trilce, los cuadros de ADUNI y las pp. 501–505, 528–534, 989–992 y 1011–1016 de Editorial San Marcos.
+- Sábado, 68–73 salvo B (68–71), 74–77 y 84–87. Historia de A abarca 78–82, B abarca 78–79 y 81–82, D abarca 78–83. Se recuperó la pregunta sobre Homo habilis para D. Domingo, 65–68, 71–77, 80–81 y 85–88 en C. En E se tomaron 65–89.
+- En el ejercicio del juez de paz, Saco Oliveros repite una alternativa. Se usaron todas las opciones de la pregunta 74 del volumen, confirmadas por Trilce. Se cotejaron el dibujo de la estatua, el vaso ceremonial y el mosaico. Las discrepancias de memoria, aprendizaje por descubrimiento, humanismo, prevención de El Niño y arte rupestre se indican en las hojas de claves.
+- Se validaron los filtros y las 97 posiciones adicionales con sus 485 alternativas y 84 claves. Acumulado de 363 posiciones, 1815 alternativas y 325 claves. Se verificaron 176 fichas de 2019-II y las 18 934 previas, con sus enlaces por área.
+
 ### Siguiente revisión
 
-Continuar en 2019-II con Psicología desde A52, B56, C57, D55 y E51. Cotejar las series de Educación Cívica e Historia por área. Sigue sin localizarse el cuadernillo virtual general de 2020-II. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.
+Continuar en 2019-II con Economía y Filosofía desde A71, B72, C74, D75 y E76. Recuperar las seis adicionales de Economía de D. Sigue sin localizarse el cuadernillo virtual general de 2020-II. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.

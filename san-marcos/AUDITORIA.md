@@ -249,6 +249,29 @@ Se cotejaron las pruebas, hojas y desarrollos de Lumbreras D/E del 15 de octubre
 - D aporta 33–34, 37, 40–42 y 80–84. E aporta 49–50, 64–65, 69–70, 75 y 85–88. Se comprobaron las 89 coincidencias, las 22 exclusivas, 200 números, 1000 opciones, filtros, temas, vistas previas, enlaces y conservación de los 17 525 resultados previos.
 - La convocatoria suma siete accesos de 100 preguntas, incluidas las dos versiones documentales de Medicina sin atribuirles un código oficial.
 
+### 2022-II · fechas y fuentes contrastadas
+
+El [acuerdo 029 del Consejo Universitario](https://consejouniversitario.unmsm.edu.pe/wp-content/uploads/2025/12/ACUERDO-DE-ACTA-N%C2%B0-029-2022.pdf) valida Salud salvo Medicina del 12 de marzo y B y D del 13. Reprograma Medicina, C y E al 2 de abril. El [comunicado de la UNMSM](https://industrial.unmsm.edu.pe/wp-content/uploads/2022/03/PRONUNCIAMIENTO-SOBRE-EL-EXAMEN-DE-ADMISION-2022.pdf) confirma la decisión. Se excluyeron la prueba del 19 y la versión invalidada de Medicina.
+
+Se abrieron las seis ternas de [Lumbreras y ADUNI](https://www.elumbreras.com.pe/admision-unmsm-2022-ii/), de 100 números cada una. El cronograma inicial de esa página quedó superado por el acuerdo.
+
+| Área | Prueba | Respuestas | Solucionario |
+| --- | --- | --- | --- |
+| Medicina | [Examen](https://drive.google.com/file/d/10kI-wPU5Sgu29Qn30_IUD6UiZ63omaOH/view) | [Hoja](https://drive.google.com/file/d/1NwGRtk8KAYm443EdKtzeptZx7K3GY7Y9/view) | [Desarrollo](https://drive.google.com/file/d/1-zqmFPuxr8DMwPNDFQUeATcc7T0KkdnH/view) |
+| A | [Examen](https://drive.google.com/file/d/1p5vw_7SkD-95WKYpw3CfDeQUVWuValx2/view) | [Hoja](https://drive.google.com/file/d/13bFbpDVthOTRqEz_obqXsRFGqToGZk4w/view) | [Desarrollo](https://drive.google.com/file/d/11WNPS8sVRnFNU8OgrJRFNamEZj9mvXrl/view) |
+| B | [Examen](https://drive.google.com/file/d/1rMXU60LVL7mY9Vfnus1ploJ_R-TnAHsi/view) | [Hoja](https://drive.google.com/file/d/1TCsvDDQIW1AGjhw54N9z3lz-BaGal4rb/view) | [Desarrollo](https://drive.google.com/file/d/1vmav7zadW4SLR3EG6tqhazWkUGp9qSqb/view) |
+| D | [Examen](https://drive.google.com/file/d/1PCkLBAmntTpQvAlvvgQdPLaUmCUPWIdm/view) | [Hoja](https://drive.google.com/file/d/1jtFramzOck2eRFs4To6ZJ5WbgNIbeVP5/view) | [Desarrollo](https://drive.google.com/file/d/1LuV4JRlEypK7EWRbhPwDbP0n8VaPmYUS/view) |
+| C | [Examen](https://drive.google.com/file/d/1YMrXJmEuM_fMgDXOi0cXfKJTXEShBWum/view) | [Hoja](https://drive.google.com/file/d/11YwI1-EtL8b3eGe39veEavG3Kuv_Omvt/view) | [Desarrollo](https://drive.google.com/file/d/1mLC82a4Mw2O49rjy4aYf2WIkqaIeClU8/view) |
+| E | [Examen](https://drive.google.com/file/d/1eXJNQ2HF4nnGzP-X0pH-ff_jw8sdHWvz/view) | [Hoja](https://drive.google.com/file/d/1JA1CQpvf-wAjvvUCBQTudFrc7FRyrX3S/view) | [Desarrollo](https://drive.google.com/file/d/1Kf_V8VdDR_VLIireHz0tqdDDGzON8m7l/view) |
+
+De [Saco Oliveros](https://sacooliveros.edu.pe/colegios/solucionarios/san-marcos) se consultaron el [desarrollo de Ingeniería del 2 de abril](https://drive.google.com/file/d/1ksh9af8mj7zAGtwy26op7KIHfAu_1iXZ/view) y el [desarrollo del 13 de marzo](https://drive.google.com/file/d/10MVYYH72UiB-G1FDG7iuFPFsJSIHH84q/view). Los accesos del 12 de marzo devolvieron 404 en la consulta de documentos. Queda pendiente una segunda fuente para Salud. [Despliegue de 2023-I](https://github.com/aludenah/banco-admision/actions/runs/50749165318) completado, con los siete accesos comprobados en el sitio.
+
+### 2022-II · C y E del 2 de abril
+
+- Se conservó el orden de la edición escaneada de C y se incorporó E según su impreso de Lumbreras. Se cotejaron alternativas por contenido y se reordenaron 20 juegos en E. La hoja gráfica de C23 coincide con B. Se corrigió la clave de la pregunta 4 a D en ambas versiones y se restituyó el tercer ordinal de C71. Se mantiene D en C37 por el cálculo del volumen que da 108 000π cm³. Se indican las discrepancias en cada hoja.
+- C tiene 19 figuras y 92 letras propuestas. Sin consenso en 9, 55, 56, 64, 71, 73, 76 y 86. E tiene 16 figuras y 93 letras propuestas. Sin consenso en 9, 47, 48, 60, 72, 74 y 78. E49 incluye el grabado de Stradano del impreso, página 13.
+- E aporta las preguntas 44, 49, 50, 55, 56, 64, 65, 68–70, 75, 80 y 85–88. C aporta 33, 34, 37, 38, 41–45, 86–88, 93, 94, 99 y 100. Se comprobaron 84 coincidencias, 200 números, 800 opciones, 200 enlaces, temas y vistas previas. El buscador pasa a 17 652 resultados conservando las posiciones de todos los demás cuadernillos.
+
 ### Siguiente revisión
 
-Revisar 2022-II, primero el estado real de C y Medicina, luego las demás áreas y la reprogramación de abril. Seguir por 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.
+Completar el cotejo de Medicina de 2022-II (especialmente 9, 10, 45, 63, 64, 72, 80, 92, 95 y 98), e incorporar B, D y A de marzo con las fuentes anteriores. Seguir por 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.

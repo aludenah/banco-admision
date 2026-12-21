@@ -298,6 +298,21 @@ Se incorporó A del 12 de marzo con la terna de Lumbreras. El examen de Medicina
 
 Consultar el [reglamento de la UNMSM, anexo 6](https://medicina.unmsm.edu.pe/wp-content/uploads/2021/08/5.-R.R.-N.o-0013043-2021.pdf#page=28) y [Lumbreras](https://www.elumbreras.com.pe/admision-unmsm-2022-i/). La página de esta editorial repite el rótulo Salud. Comprobar cada carátula antes de atribuir un área. El enlace al pie corresponde a 2021.
 
+### 2022-I · Comprobación de fuentes y área A
+
+Confirmadas las carátulas de los archivos de Lumbreras y ADUNI. El primer bloque rotulado Salud en la página de origen es de Ciencias Básicas. Fechas de 2021.
+
+| Área | Jornada | Archivos |
+| --- | --- | --- |
+| A | 4 de diciembre | [Respuestas](https://drive.google.com/file/d/1pBJA8BeCJQ_oazuxUq4YS4woCQG24Nc_/view) · [Preguntas](https://drive.google.com/file/d/1zjQoHPN0a57WzDCnVoJUYRm8OBrYCzR7/view) · [Desarrollo](https://drive.google.com/file/d/1PKZkM0mzTFNw-P8Cq59NLjSU0lZd0tbk/view) |
+| E | 28 de noviembre | [Respuestas](https://drive.google.com/file/d/1ESwjn6CvlZ-SD18AiMCMEi2ZP_-km9TG/view) · [Preguntas](https://drive.google.com/file/d/12alA2q1AKxXU0tByi8UqftW05S7nQr7f/view) · [Desarrollo](https://drive.google.com/file/d/1kYK_aYnYSQNMtiQVtQQpzHmGpl-zOdBh/view) |
+| D | 27 de noviembre | [Respuestas](https://drive.google.com/file/d/1BDjm_1Y_YRk-gRRG5JhSB09ra9s9rACh/view) · [Preguntas](https://drive.google.com/file/d/1cFcDpZ04htYMFs4z__jAvIG0swNBHjcS/view) · [Desarrollo](https://drive.google.com/file/d/1R8hfH4px0-BkiISJqi6_yj3D9EDs4L1S/view) |
+| B | 27 de noviembre | [Respuestas](https://drive.google.com/file/d/1rZwBMKGfUpLaiSyeZ_PHmKh_s__Os9C1/view) · [Preguntas](https://drive.google.com/file/d/1c14eWx99Jaa_q42yCbLt3a7DEb9zt27k/view) · [Desarrollo](https://drive.google.com/file/d/110YLy40KRfd3vo054fxWJ7kEAQXmazBG/view) |
+
+- Ingeniería, 5 de diciembre. Devolvieron 404 los tres archivos enlazados por Lumbreras y la [copia alternativa](https://drive.google.com/file/d/1gMSQHsmwKRIATwYy0Mb-y97hwGS9M8E7/view). Sigue pendiente recuperar C de otra fuente. Para 2021 se localizaron [cuatro solucionarios por jornada](https://drive.google.com/drive/folders/1iYh0izF-DF2Gxjz-x0i4eBwK4goOi35r).
+- Salud. Validadas 100 preguntas, 400 opciones, tres lecturas, 22 figuras, filtros, anclas, temas y vistas previas. Se conservan los 17 864 resultados previos y se llega a 17 964. Las 97 claves son de academia. En A79 se conserva el valor duplicado en B y D sin asignar letra. Pendientes A93 y A94 por discrepancias entre respuestas y desarrollo.
+- En A34 se usa EF de 20 m según el desarrollo. Se ajustaron el vector de A82 y la fórmula del benceno en A89 con el mismo criterio. Se verificó en el sitio la navegación a los seis cuadernillos de 2022-II publicados hasta 20e1f8b.
+
 ### Siguiente revisión
 
-Cotejar los cuadernillos de 2022-I, comenzando por las jornadas de diciembre de 2021. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.
+Continuar con E de 2022-I del 28 de noviembre y B/D del 27. Seguir en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.

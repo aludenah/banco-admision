@@ -128,7 +128,7 @@ window.addEventListener('hashchange',()=>{
   link.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>Buscar por tema</span><b class="breve">Temas</b>';
   control.before(link);
  }
- fetch(new URL('indice.json?v=sm22a',url)).then(r=>r.json()).then(({temas,examenes})=>{
+ fetch(new URL('indice.json?v=sm22ia',url)).then(r=>r.json()).then(({temas,examenes})=>{
   for(const [id,i] of examenes[exam]?.[1]||[]){
    const article=document.getElementById(id);
    if(article)[article.dataset.curso,article.dataset.tema]=temas[i];

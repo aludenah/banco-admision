@@ -223,6 +223,11 @@ El [acuerdo del 24 de octubre](https://consejouniversitario.unmsm.edu.pe/wp-cont
 - Cambian 3 a B y 77 a B según el desarrollo. Quedan pendientes 2, 7 y 59. Se explican las diferencias en 6, 11, 18, 40, 53, 65, 87, 89 y 100, con enlace al salvoconducto de Trento en 65. Corregida la transcripción de biotina.
 - Comprobados 100 números y temas, 500 opciones, 97 claves propuestas, 19 figuras y enlaces internos. Se conservan las 17 223 posiciones del buscador. [Despliegue de 2023-II D/E](https://github.com/aludenah/banco-admision/actions/runs/50714194403).
 
+### 2023-I · Ciencias de la Salud, 10 de diciembre de 2022
+
+- Cuadernillo que comienza con las viñetas de Arrugas. Fuentes de la tabla anterior. Se distinguen la hoja de respuestas, el desarrollo y el facsímil. En 5, 16, 22 y 80–83 se siguen ambos desarrollos ante las erratas de la hoja breve. En 25 se verificó la longitud mínima con los emparejamientos de los vértices impares, 204 + 34 = 238 cm. En 41 se mantiene «mi» sin tilde en C tal como figura en el examen de Lumbreras. En 82 se leyó µF en la página impresa. Se corrigieron «Franz Kafka», «amina» y la letra de la tercera opción de 95.
+- Sin clave única verificable en 11, 14, 34, 48, 49, 54, 56, 63 y 91. En 34, x > 5 es incompatible con 25 + x² < 49. Validados 100 números, 500 alternativas, 91 claves propuestas, 18 figuras, tres lecturas, filtros por sección y curso, enlaces y 100 temas con vista previa. El buscador pasa de 17 223 a 17 323 resultados y conserva los anteriores. [Despliegue de Medicina de Lumbreras](https://github.com/aludenah/banco-admision/actions/runs/50746015608).
+
 ### Siguiente revisión
 
-Continuar por 2023-I Salud del sábado, Medicina de Saco Oliveros, B/C y D/E. Seguir por 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.
+Continuar por Medicina de Saco Oliveros del 11 de diciembre, B/C y D/E de 2023-I. Seguir por 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.

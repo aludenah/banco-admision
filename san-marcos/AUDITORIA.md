@@ -157,6 +157,29 @@ Se confirmó el [despliegue de B y C](https://github.com/aludenah/banco-admision
 - Sin clave por discrepancias D4, 62, 67, 80, 86 y 87, E4, 58, 63, 82, 83 y 85. En E86–88 se siguieron los desarrollos coincidentes frente a la tabla breve. Se explican las discrepancias al pie de cada hoja.
 - Comprobados 200 artículos, mil alternativas, 188 claves propuestas, cuatro lecturas y 14 figuras por área, filtros, anclas, temas y vistas previas. El buscador incorpora 89 resultados compartidos y 22 exclusivos con sus 200 destinos. Se conservaron los 16 799 anteriores. Total tras la integración, 16 910.
 
+Se verificó el [despliegue de D y E](https://github.com/aludenah/banco-admision/actions/runs/50711210942) y en el sitio el selector de seis cuadernillos, Física A79–83 con A80 E, Química B87–93 y C89–94, ampliación del cicloalcano de C93, lectura de D85–86 y E81–82 y vista previa con enlace de E86 en Filosofía.
+
+### 2023-II · Fuentes y control de variantes
+
+Se abrieron los 18 documentos enlazados por [Lumbreras](https://www.elumbreras.com.pe/admision-unmsm-2023-ii/) y los cuatro desarrollos de [Saco Oliveros](https://sacooliveros.edu.pe/colegios/solucionarios/san-marcos). Se identificaron por título y contenido de los documentos. La tabla de fechas al pie de la página de Lumbreras mezcla convocatorias.
+
+| Cuadernillo | Lumbreras y ADUNI | Saco Oliveros |
+|---|---|---|
+| A | [Examen](https://drive.google.com/file/d/157pJkcBqidzq6aLXHA9NI_bMkRCglKRC/view) · [Respuestas](https://drive.google.com/file/d/1IqBarLycGNKblY3EKDlDh40YCJtVHp84/view) · [Solucionario](https://drive.google.com/file/d/1S_PPGJzfrLh1KVsGkPyJOP4HXl3THWsp/view) | [1 de abril](https://drive.google.com/file/d/1XpYym3BDQKAw8FxvhcwN-r9XouZw45eG/view) |
+| Medicina | [Examen](https://drive.google.com/file/d/1kqVVOAcPJlP2FP2-fWlz5rb2lX1JQnWR/view) · [Respuestas](https://drive.google.com/file/d/1bOebM9nAGKKxMstSUGySnEpOtno29ja2/view) · [Solucionario](https://drive.google.com/file/d/12Ax-Yukap4OnAH4YgRLsbwIVzddmBgKY/view) | [2 de abril](https://drive.google.com/file/d/1PP9opX5Hd6jR1AdaApR84idK9ACA67DZ/view) |
+| B | [Examen](https://drive.google.com/file/d/1vjQ07UERCFM4Xeb6cd8nVmhGghSD5M7c/view) · [Respuestas](https://drive.google.com/file/d/18JbK4Fmo4J52nlig6Zf0hDU8KEbaezrt/view) · [Solucionario](https://drive.google.com/file/d/1b_J13vn47s9qYfumcGrMt2GV8Bo6GnRQ/view) | [26 de marzo](https://drive.google.com/file/d/1SNJ7A4Xwu2FeweYwq9eQG2ByiE13ebte/view) |
+| D | [Examen](https://drive.google.com/file/d/10kL5LP4vhVXCNhtCatub5G3eJqWlaCEh/view) · [Respuestas](https://drive.google.com/file/d/1y32ap9usZAKO2nuV0fuwvuGVhP8wKYhV/view) · [Solucionario](https://drive.google.com/file/d/1TuRboEnl26_zcfxqdfBpSOKO2CdqMjJB/view) | [25 de marzo](https://drive.google.com/file/d/1-hPaH2Yg4_qJmRPk706L91lIio2vlTNz/view) |
+| C | [Examen](https://drive.google.com/file/d/1HJ2LLYcOqXGzaJwApTIiTpBuVTxVe1or/view) · [Respuestas](https://drive.google.com/file/d/1AdbvkeT_PGkoJdj_YToXlK9J8WpRl2mN/view) · [Solucionario](https://drive.google.com/file/d/1AMQpsJUdKVDb79PWxL0m0I3_b_lKp2lq/view) | [26 de marzo](https://drive.google.com/file/d/1SNJ7A4Xwu2FeweYwq9eQG2ByiE13ebte/view) |
+| E | [Examen](https://drive.google.com/file/d/17vs2SjLtcIkTx2bdVY5N25CnwJTz_og_/view) · [Respuestas](https://drive.google.com/file/d/133YlhdLQpKT0uL3k-IxA9LzU6ZMl2kdt/view) · [Solucionario](https://drive.google.com/file/d/1ZFG-Sbvao6iUmBsN4Hwo36VA_SgFiuX0/view) | [25 de marzo](https://drive.google.com/file/d/1-hPaH2Yg4_qJmRPk706L91lIio2vlTNz/view) |
+
+El cotejo inicial de los enunciados identifica 98 coincidencias B/C y 89 D/E. Revisar en detalle B93 y 100, C52 y 67, D33–34, 37, 40–42 y 80–84, E49–50, 64–65, 69–70, 75 y 85–88. No reutilizar letras entre impresos.
+
+### 2023-II · Medicina
+
+- Cotejo de la hoja con los desarrollos por contenido. Se corrige 76 a C (VVFF) con Saco Oliveros. En 67 el [anuario de PRODUCE](https://www.producempresarial.pe/wp-content/uploads/2024/01/Anuario_Estadistico_de_Industria_2021_4.pdf#page=9) respalda I, II y III, opción B. En 71–74 se conserva el orden de los desarrollos. En 82 se conserva la propuesta editorial E, pues ambos solucionarios omiten la masa efectiva indicada de 3m.
+- Se dejaron sin letra 54, 55, 63, 78, 85 y 95 por discrepancia. Las notas conservan las diferencias de criterio. Se corrigieron erratas en las lecturas y en 61, 63, 67 y 84. Se revisaron cinco vistas previas y los temas de 61, 71 y 85.
+- Validados los 100 artículos, 500 opciones, 100 casillas, seis lecturas, 22 figuras y anclas. Se ejecutó la agrupación del buscador sin alterar ninguna de las 16 910 posiciones.
+
 ### Siguiente revisión
 
-Continuar por las variantes de 2023-II y cotejar C93–94 de 2024-I con el original. Seguir por 2023, 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-II.
+Continuar por 2023-II A, B/C y D/E. Seguir por 2023-I, 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.

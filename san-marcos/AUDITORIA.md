@@ -180,6 +180,12 @@ El cotejo inicial de los enunciados identifica 98 coincidencias B/C y 89 D/E. Re
 - Se dejaron sin letra 54, 55, 63, 78, 85 y 95 por discrepancia. Las notas conservan las diferencias de criterio. Se corrigieron erratas en las lecturas y en 61, 63, 67 y 84. Se revisaron cinco vistas previas y los temas de 61, 71 y 85.
 - Validados los 100 artículos, 500 opciones, 100 casillas, seis lecturas, 22 figuras y anclas. Se ejecutó la agrupación del buscador sin alterar ninguna de las 16 910 posiciones.
 
+### 2023-II · A Ciencias de la Salud
+
+- Se integra el examen del 1 de abril de 2023 según los cuatro documentos de la tabla. Se usó Saco Oliveros para el pasaje de inglés y se cotejaron las respuestas por contenido. En 5 la infografía y Saco Oliveros dicen 100, en 16 se restituyó «candidatos» y en 17 «secuencia». En 36 ambos desarrollos dan D, 988 dm², pese al error en la hoja breve. En 8 se sigue a Lumbreras y en 12 a Saco Oliveros con sustento en el texto.
+- Hay 93 claves propuestas. Quedan sin letra 1, 10, 15, 52, 65, 66 y 69. En 65 las dos ediciones dicen «inferiores» en A y discrepan en la solución.
+- Comprobados 100 números, 500 opciones, cinco lecturas, 14 gráficos, filtros, anclas, temas, enlaces y vistas previas. El buscador pasa de 16 910 a 17 010 resultados sin cambiar los anteriores. Medicina se desplegó en [Pages](https://github.com/aludenah/banco-admision/actions/runs/50712171374).
+
 ### Siguiente revisión
 
-Continuar por 2023-II A, B/C y D/E. Seguir por 2023-I, 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-I y 2024-II.
+Continuar por 2023-II B/C y D/E y cotejar C93–94 de 2024-I con el original. Seguir por 2023, 2022 y en orden descendente hasta 2000, incluidas las variantes de 2016 y los años observados por Mauricio. Contrastar las ausencias con las convocatorias realizadas. Buscar originales para las preguntas actitudinales no transcritas, las casillas sin clave y C93–94 de 2024-II.

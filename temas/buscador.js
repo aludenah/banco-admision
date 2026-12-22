@@ -132,7 +132,7 @@ async function init(){
  // Suplemento de San Marcos 2019-I. Respetar los registros ya integrados al índice.
  if(!examenes['san-marcos/2019-i-a']){
   try{
-   const extra=await getJSON('../san-marcos/2019-i/indice.json?v=sm19ic');
+   const extra=await getJSON('../san-marcos/2019-i/indice.json?v=sm19is');
    for(const area of 'abcde'){
     const path='san-marcos/2019-i-'+area;
     if(!examenes[path]&&extra.examenes[path]&&extra.variantesSM[path]){

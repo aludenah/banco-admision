@@ -129,6 +129,19 @@ function more(){
 }
 async function init(){
  const {temas,secciones,examenes,variantes2027={},grupos2026II={},variantes2026I={},variantes2025II={},variantesSM={}}=await getJSON('indice.json?v=sm19iiz');
+ // Suplemento de San Marcos 2019-I. Respetar los registros ya integrados al índice.
+ if(!examenes['san-marcos/2019-i-a']){
+  try{
+   const extra=await getJSON('../san-marcos/2019-i/indice.json?v=sm19im');
+   for(const area of 'abcde'){
+    const path='san-marcos/2019-i-'+area;
+    if(!examenes[path]&&extra.examenes[path]&&extra.variantesSM[path]){
+     variantesSM[path]=extra.variantesSM[path];
+     examenes[path]=extra.examenes[path];
+    }
+   }
+  }catch(error){console.warn('No se pudo cargar San Marcos 2019-I',error)}
+ }
  // Las vistas previas existentes tienen posiciones fijas en textos-N.json.
  // Las áreas pueden compartir un enunciado con distinta numeración.
  const shared=new Map(), groups=new Map();

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>San Marcos 2019-I · Áreas A a E</title>
+<meta name="description" content="Preguntas de Habilidad Verbal y Habilidad Matemática por área y claves de referencia de San Marcos 2019-I.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%232750dd'/%3E%3Cpath fill='white' d='M5 8q7 0 12 4v17q-5-4-12-4zm26 0q-7 0-12 4v17q5-4 12-4z'/%3E%3C/svg%3E">
+<script>try { if(localStorage.getItem('banco-tema')==='oscuro') document.documentElement.dataset.theme='dark' } catch {}</script>
+<link rel="stylesheet" href="../coleccion-v1.css">
+<link rel="stylesheet" href="../../banco-v2.css?v=libro1">
+<style>
+.areas{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));margin:26px 0}
+.areas a{display:grid;gap:10px;align-content:start;text-decoration:none;border:1px solid #8297b76b;border-radius:16px;padding:21px;color:inherit}
+.areas a:hover,.areas a:focus-visible{border-color:currentColor;background:#758bef13}
+.areas b{font-size:1.15rem}.areas small{opacity:.78}
+</style></head>
+<body data-institution="sm" data-period="2019-i">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="docs" viewBox="0 0 24 24"><path d="M14 2.8H6a2 2 0 0 0-2 2V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h6M8 9h2"/></symbol>
+ <symbol id="magnify" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+</svg>
+<header>
+ <div class="bar flex wrap">
+  <a class="brand" href="../../#examenes" aria-label="Banco de exámenes, inicio">
+   <svg class="mark" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M5 5q8 0 14 5v22Q13 27 5 27zM35 5q-8 0-14 5v22q6-5 14-5z"/><path d="M1 10h2v20q10 0 16 5v2Q11 33 1 33zM39 10h-2v20q-10 0-16 5v2q8-4 18-4z"/><path d="M25 4v13l3-2 3 1V3z" fill="var(--paper)"/></svg>
+   <span>Banco de <b>exámenes</b></span>
+  </a>
+  <nav class="flex" aria-label="Secciones">
+   <a class="tab" href="../../#examenes" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#docs"/></svg>Exámenes</a>
+  </nav>
+  <button class="square" id="theme" aria-label="Activar modo oscuro">
+   <svg viewBox="0 0 24 24" class="icon moon" aria-hidden="true"><path d="M20.8 14a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg>
+   <svg viewBox="0 0 24 24" class="icon sun" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+  </button>
+ </div>
+</header>
+<main class="wrap">
+ <a id="return" class="link" href="../../#san-marcos">← Cambiar examen</a>
+ <section class="introduction"><div><div class="overline">Admisión ordinaria</div><h1>San Marcos 2019-I</h1><p>15 y 16 de septiembre de 2018</p></div></section>
+ <p>Preguntas 1 a 30 de cada área · Habilidad Verbal y Habilidad Matemática</p>
+ <nav class="areas" aria-label="Elegir área">
+<a href="../2019-i-a/?area=A"><span class="overline">Área A</span><b>Ciencias de la Salud</b><small>30 de 100 preguntas →</small></a>
+<a href="../2019-i-b/?area=B"><span class="overline">Área B</span><b>Ciencias Básicas</b><small>30 de 100 preguntas →</small></a>
+<a href="../2019-i-c/?area=C"><span class="overline">Área C</span><b>Ingenierías</b><small>30 de 100 preguntas →</small></a>
+<a href="../2019-i-d/?area=D"><span class="overline">Área D</span><b>Ciencias Económicas y de la Gestión</b><small>30 de 100 preguntas →</small></a>
+<a href="../2019-i-e/?area=E"><span class="overline">Área E</span><b>Humanidades y Ciencias Jurídicas y Sociales</b><small>30 de 100 preguntas →</small></a>
+ </nav>
+ <p>Las claves con respuestas discrepantes se muestran con una raya y una nota en la hoja de claves.</p>
+ <p><a class="link" href="../../temas/?examen=san-marcos&amp;anio=2019">Buscar por tema en San Marcos 2019 →</a></p>
+</main>
+<script>
+'use strict';
+const $ = selector => document.querySelector(selector);
+const root = document.documentElement;
+function read(key, fallback) {
+  try {return JSON.parse(localStorage.getItem('banco-'+key)) ?? fallback}
+  catch {return fallback}
+}
+function remember(key, value) {
+  try {localStorage.setItem('banco-'+key, value)} catch {}
+}
+function labelTheme(){
+  const label = root.dataset.theme === 'dark' ? 'Activar modo claro' : 'Activar modo oscuro';
+  $('#theme').setAttribute('aria-label', label);
+  $('#theme').title = label;
+}
+$('#theme').onclick = () => {
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  remember('tema', root.dataset.theme === 'dark' ? 'oscuro' : 'claro');
+  labelTheme();
+};
+labelTheme();
+
+</script>
+<script src="../../autor.js"></script></body></html>

@@ -130,7 +130,7 @@ function more(){
 async function init(){
  const {temas,secciones,examenes,variantes2027={},grupos2026II={},variantes2026I={},variantes2025II={},variantesSM={}}=await getJSON('indice.json?v=sm19iiz');
  // Incorporar solo las áreas que aún no forman parte del índice principal.
- const suplementos=[['2019-i','sm19iz'],['2018-ii','sm18iih']];
+ const suplementos=[['2019-i','sm19iz'],['2018-ii','sm18iim']];
  const pendientes=suplementos.filter(([periodo])=>[...'abcde'].some(a=>!examenes['san-marcos/'+periodo+'-'+a]));
  const extras=await Promise.all(pendientes.map(async ([periodo,version])=>{
   try{return await getJSON('../san-marcos/'+periodo+'/indice.json?v='+version)}

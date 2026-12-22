@@ -135,7 +135,7 @@ window.addEventListener('hashchange',()=>{
   link.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>Buscar por tema</span><b class="breve">Temas</b>';
   control.before(link);
  }
- if(cohort==='2019-i')return; // Las preguntas ya incluyen el curso y tema en el HTML.
+ if(cohort==='2019-i'||cohort==='2018-ii')return; // Las preguntas ya incluyen el curso y tema en el HTML.
  fetch(new URL('indice.json?v=sm19iiz',url)).then(r=>r.json()).then(({temas,examenes})=>{
   for(const [id,i] of examenes[exam]?.[1]||[]){
    const article=document.getElementById(id);
